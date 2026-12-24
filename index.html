@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wellspring</title>
-<meta name="claude:search" content="A bilingual English and Spanish community website for Wellspring, a 125-home new-home community near Wylie, Texas. Visitors take a home-match quiz, estimate monthly payments, scrub a 2027 to 2031 time-lapse over the real site plan, x-ray a home's systems, preview virtual tours, see a buyer portal, an Instagram feed and notices for neighbors. Maroon and white real estate site with aerial renders and animated ribbons.">
+<title>Wellspring · Lakeside homes near Wylie, TX</title>
+<meta name="claude:search" content="A bilingual English and Spanish community website for Wellspring, a 125-home new-home community near Wylie, Texas. Visitors take a home-match quiz, estimate monthly payments, scrub a 2027 to 2031 time-lapse over the real site plan, step inside each home, preview virtual tours, see a buyer portal, an Instagram feed and notices for neighbors. Maroon and white real estate site with aerial renders and animated ribbons.">
 
 <link rel="icon" type="image/png" href="img/favicon.png">
 <meta name="description" content="Wellspring: 125 all-electric, ENERGY STAR homes around a private lake near Wylie, Texas. Homes from $434K in Wylie ISD with the lower St. Paul ETJ tax rate.">
@@ -16,6 +16,8 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#8B1A1A">
+<link rel="preload" as="image" href="img/hero_hd.webp" imagesrcset="img/hero_hd_s.webp 720w, img/hero_hd.webp 1800w" imagesizes="(max-width:860px) 92vw, 50vw" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Place","name":"Wellspring","description":"Concept community of 125 all-electric homes around a private lake near Wylie, Texas. Student competition project by Team INTEC.","url":"https://abelvallejo0309-svg.github.io/Wrightslanding/","image":"https://abelvallejo0309-svg.github.io/Wrightslanding/img/og.jpg","address":{"@type":"PostalAddress","streetAddress":"Parker Road at Pecan Drive","addressLocality":"Wylie","addressRegion":"TX","addressCountry":"US"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -344,7 +346,7 @@ select,.f{min-height:48px}
 .post .ty{position:absolute;top:8px;right:8px;width:26px;height:26px;color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
 .post.txt{background:var(--red);color:#fff;display:grid;place-items:center;padding:14px;text-align:center}
 .post.txt b{font-family:"Rubik Mono One";font-size:clamp(13px,1.9vw,22px);line-height:1.1;text-shadow:.07em .07em 0 rgba(0,0,0,.25)}
-@media(max-width:560px){.post .ov{display:none}.igg{gap:3px}}
+@media(max-width:560px){.post .ov{display:none}.igg{gap:3px}.post.txt{padding:6px;align-content:center}.post.txt b{font-size:11px}.post.txt span{font-size:11px!important;margin-top:4px!important}}
 /* join */
 .join{background:var(--red);color:#fff;overflow:hidden}
 .join .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;position:relative;z-index:1}
@@ -527,13 +529,72 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 .pphotos figure{margin:0}.pphotos svg{width:100%;height:auto;border-radius:12px;display:block}
 .pphotos figcaption{font-size:12.5px;color:var(--mute);margin-top:4px}
 
+/* round 7 */
+[hidden]{display:none!important}
+@media(min-width:861px){.hero .w{grid-template-columns:minmax(0,1fr) minmax(0,1.02fr)}}
+.frame{max-height:82svh}.frame .ph{border-radius:min(46vw,340px) min(46vw,340px) 28px 28px}
+.mini{position:absolute;right:26px;bottom:-26px;width:min(210px,44%);background:#fff;border-radius:18px;padding:8px 8px 12px;box-shadow:0 18px 44px rgba(58,11,16,.26);text-decoration:none;color:var(--ink);transition:transform .25s;z-index:2}
+.mini:hover{transform:translateY(-5px)}.frame .mini img{height:auto;aspect-ratio:16/10;border-radius:12px;animation:none;object-position:50% 50%}
+.mini b{display:block;font:650 16px/1.2 Fraunces,serif;margin:9px 6px 1px}.mini em{font:700 13px Inter;color:var(--red);margin:0 6px}
+.qcard{display:flex;flex-direction:column}#quiz{flex:1;display:flex;flex-direction:column}.qopts{flex:1;grid-auto-rows:minmax(56px,1fr)}.qopts button{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px}
+.qopts button::after{content:"→";color:var(--pink);transition:transform .2s}.qopts button:hover::after{transform:translateX(4px)}.qopts button[aria-pressed=true]::after{content:"✓";color:var(--red)}
+.qback{align-self:flex-start}.qres{scroll-margin-top:100px}.qans{display:grid;gap:10px;flex:1;grid-auto-rows:minmax(64px,1fr)}.qans button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;gap:2px 12px;text-align:left;border:1.5px solid rgba(255,255,255,.18);background:transparent;color:#fff;border-radius:14px;padding:12px 18px;cursor:pointer;font:16px Inter}.qans button:hover{border-color:var(--pink)}.qans small{font-size:13px;color:#e3c9cb}.qans b{grid-column:1}.qans span{grid-column:2;grid-row:1/3;align-self:center;font-size:13px;font-weight:700;color:var(--pink);text-decoration:underline}.why3{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px;font-size:15px}.why3 li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px}.why3 li::before{content:"✓";color:var(--green);font-weight:800}
+.stk{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:14px 0 2px;gap:2px}.stk i{display:block;height:100%;transition:width .4s}
+.home dt i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:7px;background:var(--k)}
+.home dl hr{grid-column:1/-1;width:100%;border:0;border-top:1px solid var(--line);margin:3px 0}
+.etj{font-size:13.5px;color:#f3d6d8;margin-top:8px;display:block}
+.hoa{margin-top:16px;border:1px solid var(--line);border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:22px;align-items:center}
+.hoa .k{font:650 44px/1 Fraunces,serif;color:var(--red);display:block}.hoa .k small{font:600 16px Inter;color:var(--mute)}
+.hoa ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.hoa li{background:var(--blush);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.hoa p{margin:12px 0 0;font-size:14px;color:var(--mute)}
+@media(min-width:901px){.ctl{align-self:start;position:sticky;top:92px}.igg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.xr2{aspect-ratio:4/3.3}.xpand{width:44px;padding:0;justify-content:center}.xpand span{display:none!important}}
+@media(max-width:700px){.hoa{grid-template-columns:minmax(0,1fr);gap:12px}}
+.xpand{position:absolute;right:14px;bottom:14px;z-index:3;border:0;border-radius:999px;background:#fff;color:var(--red);font:700 13px Inter;min-height:44px;padding:0 16px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);display:flex;gap:8px;align-items:center}
+.xpand svg{width:16px;height:16px}
+#gal{max-width:none;width:100vw;height:100dvh;max-height:none;border-radius:0;background:#120607;color:#fff;margin:0}
+#gal .gw{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px;padding:16px clamp(12px,3vw,36px) 20px}
+#gal .gt{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px}
+#gal .gi{position:relative;display:grid;place-items:center;min-height:0}#galI{position:absolute;inset:0;display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr)}#gal .gi img{max-width:100%;max-height:100%;object-fit:contain;border-radius:14px;animation:gin .35s ease}
+@keyframes gin{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}
+#gal button{border:0;border-radius:50%;width:48px;height:48px;background:rgba(255,255,255,.94);color:var(--deep);font:700 20px Inter;cursor:pointer}
+#gal .gp,#gal .gn{position:absolute;top:50%;margin-top:-24px;z-index:2}#gal .gp{left:6px}#gal .gn{right:6px}
+#gal .gc{text-align:center;font-size:16px;min-height:52px}#gal .gc b{display:block;font:650 22px Fraunces,serif}#gal .gc span{color:#d9c5c7;font-size:14.5px}
+.cmpw{margin-top:44px;border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.cmpw h3{font-size:26px;margin:0;padding:24px 24px 4px}.cmpw>p{padding:0 24px;margin:0 0 14px;color:var(--mute);font-size:15px}
+.cmp{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+.cmp th,.cmp td{padding:12px 24px;text-align:left;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.cmp thead th{font:650 20px Fraunces,serif;color:var(--red);background:var(--blush)}.cmp tbody th{font-weight:600;color:var(--mute);font-size:14.5px}
+.cmp td b{font-size:16px}.cmp tbody tr:hover{background:#fdf8f8}
+@media(max-width:700px){.cmp thead th:first-child{display:none}.cmp tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.cmp tbody th{grid-column:1/-1;border-top:1px solid var(--line);padding:10px 14px 0;font-size:13px}.cmp td{border:0;padding:3px 6px 11px 14px;font-size:14px;overflow-wrap:normal}.cmp td b{font-size:14.5px}.cmp thead th{padding:10px 6px 10px 14px;font-size:17px;border:0}.cmpw h3{padding:20px 14px 4px}.cmpw>p{padding:0 14px}}
+.life figure{cursor:pointer}.life figcaption{padding:54px 18px 18px;background:linear-gradient(transparent,rgba(20,5,7,.72) 45%,rgba(20,5,7,.94))}.life figcaption b,.life figcaption span{text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.life figure::after{content:"⤢";position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--red);display:grid;place-items:center;font-size:17px;opacity:0;transition:opacity .2s}.life figure:hover::after,.life figure:focus-visible::after{opacity:1}
+@media(max-width:560px){.life{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:200px;gap:10px}.life figure.a,.life figure.b,.life figure.e{grid-column:span 2!important}.life figcaption{padding:44px 12px 12px}.life figcaption b{font-size:18px;line-height:1.15}.life figcaption span{font-size:13px;line-height:1.35;display:block;margin-top:3px}}
+.pphotos img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:12px;display:block}
+.track div{font-size:12px;flex-basis:70px;padding:0 3px}@media(max-width:760px){.track div{flex-basis:92px}}.track i{color:var(--mute)}.track .d i,.track .n i{color:#fff}.ring small{font-size:12px}
+.ms .done .dot,.track .d i{background:#257548;border-color:#257548}
+.perk{margin-top:26px;background:#fff;color:var(--ink);border-radius:20px;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.perk .p{font:650 38px/1 Fraunces,serif;color:var(--red);text-align:center}.perk .p small{display:block;font:700 12.5px Inter;color:var(--mute);margin-bottom:3px}
+.perk b{display:block;font-size:16.5px}.perk b span{color:var(--ink)!important;font-size:inherit!important}.steps b span{color:#fff}.perk span{color:var(--mute);font-size:14.5px}
+.lpick{background:var(--blush);border:1.5px solid var(--pink);border-radius:14px;padding:12px 14px;font-size:14.5px;display:flex;justify-content:space-between;align-items:center;gap:10px}.lpick b{color:var(--red)}
+.lpick button{border:0;background:none;color:var(--red);font:700 13px Inter;cursor:pointer;min-height:36px;text-decoration:underline}
+.evh{font-size:26px;margin:52px 0 4px}.evs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:14px;margin-top:18px}
+.ev{background:var(--blush);border-radius:20px;padding:20px}.ev svg{width:30px;height:30px;color:var(--red);margin-bottom:12px}.ev b{display:block;font:650 18px/1.2 Fraunces,serif;margin-bottom:6px}.ev small{display:inline-block;color:var(--red);font-weight:700;font-size:13px;margin-bottom:6px}.ev p{margin:0;font-size:14.5px;color:var(--mute)}
+@media(max-width:560px){.ev{display:grid;grid-template-columns:44px minmax(0,1fr);padding:16px}.ev svg{grid-row:span 3}}
+footer .w a{display:inline-block;padding:5px 0}
+.places button{min-height:36px}
+.mbar{display:none}
+@media(max-width:700px){.fab{display:none}.mbar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 -1px 0 var(--line),0 -10px 30px rgba(58,11,16,.10);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}.mbar.on{transform:none;visibility:visible}.mbar a{min-height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:7px;font:700 14px Inter;text-decoration:none;color:var(--red);background:var(--blush)}.mbar a.p{background:var(--red);color:#fff}.mbar svg{width:18px;height:18px}footer{padding-bottom:110px}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:16px}.views button{padding:4px 6px;font-size:13px;border-radius:12px;line-height:1.2}.hero .w{gap:28px}.mini{right:auto;left:8px;bottom:-34px;width:140px}.frame .pin:nth-of-type(4){top:57%!important;right:2%!important}.badge360{bottom:22px;left:auto;right:6px;padding:10px 12px;font-size:12.5px}.badge360 b{font-size:20px}.frame{margin-bottom:30px}}
+@media print{header,.fab,.mbar,.marq{display:none!important}.rv{opacity:1!important;transform:none!important}}
+
 #prog{position:fixed;top:0;left:0;height:3px;background:var(--red);z-index:50;width:0}
 </style>
 </head>
 <body>
 <div id="prog"></div>
 <header id="hdr"><div class="w">
-  <a class="brand" href="#top" aria-label="Wellspring"><img class="bemb" src="img/logo_emblem.png" alt=""><span class="logo">Well<br>Spring</span></a>
+  <a class="brand" href="#top" aria-label="Wellspring"><img class="bemb" src="img/logo_emblem.webp" alt=""><span class="logo">Well<br>Spring</span></a>
   <nav class="links" aria-label="Sections">
     <a href="#match"><span class="en">Find your home</span><span class="es">Tu casa ideal</span></a>
     <a href="#payment"><span class="en">Payments</span><span class="es">Pagos</span></a>
@@ -555,7 +616,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <div class="w">
     <div>
       <div class="kick"><span class="en">St. Paul ETJ · Wylie ISD · Collin County, TX</span><span class="es">ETJ de St. Paul · Wylie ISD · Collin County, TX</span></div>
-      <img class="hemb" src="img/logo_emblem.png" alt="Wellspring emblem: Texas star over a stone home">
+      <img class="hemb" src="img/logo_emblem.webp" alt="Wellspring emblem: Texas star over a stone home">
       <h1 class="logo"><span><i>Well</i></span><span><i>Spring</i></span></h1>
       <p class="tag"><span class="en">Lakeside living with a <b>lower monthly payment</b>: 125 all-electric homes around a private lake, trails and courts.</span><span class="es">Vida junto al lago con una <b>mensualidad más baja</b>: 125 casas totalmente eléctricas alrededor de un lago privado, senderos y canchas.</span></p>
       <div class="cta">
@@ -567,14 +628,15 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
         <div><b data-count="434" data-pre="$" data-suf="K">0</b><span class="en">homes from</span><span class="es">casas desde</span></div>
         <div><b data-count="2808" data-pre="$">0</b><span class="en">yearly tax savings vs in-city</span><span class="es">ahorro anual en impuestos</span></div>
       </div>
-      <div class="byba"><span class="en">A community by</span><span class="es">Una comunidad de</span><img src="img/logo_blueamber.png" alt="Blue Amber Development"></div>
+      <div class="byba"><span class="en">A community by</span><span class="es">Una comunidad de</span><img loading="lazy" src="img/logo_blueamber.webp" alt="Blue Amber Development"></div>
     </div>
     <div class="frame">
-      <div class="ph"><img id="heroImg" src="img/hero_hd.jpg" alt="Aerial render of Wellspring with the lake, courts and homes"></div>
+      <div class="ph"><img id="heroImg" src="img/hero_hd.webp" srcset="img/hero_hd_s.webp 720w, img/hero_hd.webp 1800w" sizes="(max-width:860px) 92vw, 50vw" fetchpriority="high" alt="Aerial render of Wellspring with the lake, courts and homes"></div>
       <div class="pin" style="top:22%;right:6%"><i></i><span class="en">Lake &amp; trails</span><span class="es">Lago y senderos</span></div>
       <div class="pin" style="top:46%;left:8%"><i></i><span class="en">Service center</span><span class="es">Centro de servicios</span></div>
       <div class="pin" style="top:66%;right:10%"><i></i><span class="en">Courts &amp; playground</span><span class="es">Canchas y juegos</span></div>
       <div class="badge360"><b>HERS 55</b><span class="en">ENERGY STAR v3.2</span><span class="es">ENERGY STAR v3.2</span></div>
+      <a class="mini" href="#tours"><img src="img/pre_s.webp" alt=""><b><span class="en">Three home designs</span><span class="es">Tres diseños de casa</span></b><em><span class="en">See them →</span><span class="es">Verlos →</span></em></a>
     </div>
   </div>
 </section>
@@ -607,11 +669,12 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><div class="xtabs" id="xtabs"></div></div>
   <div class="xsum" id="xsum"></div>
   <div class="xr2 rv" id="xr">
-    <img id="xbase" src="img/eco.jpg" alt="" draggable="false">
-    <div class="in"><img id="xroom" src="img/int_eco_k.jpg" alt="" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+    <img id="xbase" alt="" loading="lazy" draggable="false">
+    <div class="in"><img id="xroom" alt="" loading="lazy" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
     <span class="lab" style="left:14px;background:#fff;color:var(--red)"><span class="en">Outside</span><span class="es">Afuera</span></span>
     <span class="lab" style="right:14px;background:var(--red);color:#fff"><span class="en">Inside</span><span class="es">Adentro</span></span>
     <div class="handle" role="slider" tabindex="0" aria-label="Reveal inside" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="xh"><b>⇆</b></div>
+    <button class="xpand" id="xpand" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 3H3v6M15 21h6v-6M3 3l7 7M21 21l-7-7"/></svg><span class="en">Full screen</span><span class="es">Pantalla completa</span></button>
   </div>
   <div class="rooms" id="rooms"></div>
   <div class="xfl" id="xfl"></div>
@@ -636,8 +699,13 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
     <div>
       <div class="homes" id="homes"></div>
       <div class="taxbar rv">
-        <div><span class="en">The St. Paul ETJ saves about</span><span class="es">El ETJ de St. Paul ahorra cerca de</span><b class="k" id="saveYr"></b><span class="en">a year in property taxes vs a home inside Wylie city limits (Mid-size).</span><span class="es">al año en impuestos vs una casa dentro de Wylie (Mediana).</span></div>
+        <div><span class="en">The St. Paul ETJ saves about</span><span class="es">El ETJ de St. Paul ahorra cerca de</span><b class="k" id="saveYr"></b><span class="en">a year in property taxes vs a home inside Wylie city limits (Mid-size).</span><span class="es">al año en impuestos vs una casa dentro de Wylie (Mediana).</span><small class="etj"><span class="en">ETJ: the area just outside the city limits, with a lower tax rate.</span><span class="es">ETJ: la zona justo fuera de los límites de la ciudad, con una tasa más baja.</span></small></div>
         <div class="bars" id="taxBars"></div>
+      </div>
+      <div class="hoa rv">
+        <div><span class="k">$80<small> /<span class="en">mo</span><span class="es">mes</span></small></span><b><span class="en">What your HOA covers</span><span class="es">Qué cubre tu HOA</span></b></div>
+        <div><ul><li><span class="en">Lake &amp; ponds</span><span class="es">Lago y lagunas</span></li><li><span class="en">Trails</span><span class="es">Senderos</span></li><li><span class="en">Sports courts</span><span class="es">Canchas</span></li><li><span class="en">Landscaping</span><span class="es">Jardinería</span></li><li><span class="en">Common area lighting</span><span class="es">Iluminación de áreas comunes</span></li><li><span class="en">Entry sign</span><span class="es">Letrero de entrada</span></li><li><span class="en">Insurance &amp; management</span><span class="es">Seguro y administración</span></li><li><span class="en">Reserve fund for major repairs</span><span class="es">Fondo de reserva para reparaciones mayores</span></li></ul>
+        <p><span class="en">At closing, each buyer also makes a one-time contribution equal to two months of dues ($160) to the reserve fund. Once most homes are sold, an owner-elected board takes over the HOA.</span><span class="es">Al cierre, cada comprador hace además un aporte único igual a dos meses de cuota ($160) al fondo de reserva. Cuando se venda la mayoría de las casas, una junta elegida por los dueños toma el HOA.</span></p></div>
       </div>
       <p class="note"><span class="en">Estimates only, not a loan offer. ETJ rate 1.41% vs 1.95% inside Wylie; PMI (0.5%/yr) below 20% down.</span><span class="es">Solo estimados, no es una oferta de préstamo. Tasa ETJ 1.41% vs 1.95% dentro de Wylie; PMI (0.5%/año) con menos de 20% inicial.</span></p>
     </div>
@@ -686,6 +754,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <h2><span class="en">Three homes for three stages of life</span><span class="es">Tres casas para tres etapas de vida</span></h2>
   <p class="lead"><span class="en">Every home is two stories on a post-tensioned slab designed for North Texas clay. Walk through each one in 3D before you visit.</span><span class="es">Todas son de dos plantas sobre losa postensada diseñada para la arcilla del norte de Texas. Recórrelas en 3D antes de visitarnos.</span></p>
   <div class="tours" id="tourCards"></div>
+  <div class="cmpw rv"><h3><span class="en">Compare the three homes</span><span class="es">Compara las tres casas</span></h3><p><span class="en">Monthly cost and tax savings follow the numbers you set in the Payment Finder.</span><span class="es">La mensualidad y el ahorro usan los números que pusiste en la calculadora.</span></p><table class="cmp" id="cmp"></table></div>
 </div></section>
 
 <!-- LIFE -->
@@ -702,7 +771,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <div class="portal2">
     <div class="pfeat rv" id="pfeat" role="tablist"></div>
     <div class="dash2 rv">
-      <div class="dtop"><img src="img/mid.jpg" alt=""><div><small><span class="en">Sample buyer page · García family</span><span class="es">Página de muestra · familia García</span></small><b><span class="en">Lot 1-14 · Mid-size home</span><span class="es">Lote 1-14 · Casa Mediana</span></b><small><span class="en">Superintendent: Phase 1 team · Closing Aug 2028</span><span class="es">Superintendente: equipo Fase 1 · Cierre ago 2028</span></small></div><div class="ring" id="pring"></div></div>
+      <div class="dtop"><img src="img/mid_s.webp" alt="" loading="lazy"><div><small><span class="en">Sample buyer page · García family</span><span class="es">Página de muestra · familia García</span></small><b><span class="en">Lot 1-14 · Mid-size home</span><span class="es">Lote 1-14 · Casa Mediana</span></b><small><span class="en">Superintendent: Phase 1 team · Closing Aug 2028</span><span class="es">Superintendente: equipo Fase 1 · Cierre ago 2028</span></small></div><div class="ring" id="pring"></div></div>
       <div class="nextc"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#8B1A1A" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b id="pnext"></b><span id="pnext2"></span></div></div>
       <div class="track" id="ptrack"></div>
       <div class="tp" id="ppanel" role="tabpanel"></div>
@@ -737,7 +806,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <p class="lead"><span class="en">Follow one home from foundation to closing, plus model home events and community life, in English and Spanish.</span><span class="es">Sigue una casa desde la fundación hasta el cierre, además de eventos y vida en comunidad, en inglés y español.</span></p>
   <div class="igp rv">
     <div class="igh">
-      <div class="av"><div><img src="img/logo_emblem_w.jpg" alt="" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div></div>
+      <div class="av"><div><img src="img/logo_emblem_w.webp" alt="" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div></div>
       <div><h3>@wellspringtx</h3>
         <div class="meta"><span class="en">New homes · Wylie, TX</span><span class="es">Casas nuevas · Wylie, TX</span><span>EN | ES</span></div>
         <p><span class="en">Lakeside homes in the St. Paul ETJ. All-electric, ENERGY STAR. Join the interest list ↓</span><span class="es">Casas junto al lago en el ETJ de St. Paul. Totalmente eléctricas, ENERGY STAR. Únete a la lista ↓</span></p></div>
@@ -754,7 +823,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <div class="ribbons" aria-hidden="true" style="opacity:.5"><svg viewBox="0 0 1600 300" style="bottom:-40px"><g class="drift" id="rb3"></g></svg></div>
   <div class="w">
   <div>
-    <div class="flogo"><img class="embw" src="img/logo_emblem_w.jpg" alt=""><div class="logo">Well<br>Spring</div></div>
+    <div class="flogo"><img loading="lazy" class="embw" src="img/logo_emblem_w.webp" alt=""><div class="logo">Well<br>Spring</div></div>
     <h2><span class="en">Join the list. Choose your lot first.</span><span class="es">Únete a la lista. Elige tu lote primero.</span></h2>
     <p class="lead"><span class="en">Interest list members get one week of early access before presales open to the public on September 24, 2027.</span><span class="es">Quienes estén en la lista tienen una semana de acceso anticipado antes de que la preventa abra al público el 24 de septiembre de 2027.</span></p>
     <div class="count" id="cd"></div>
@@ -763,8 +832,10 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
       <li><span class="n">2</span><div><b><span class="en">Reserve with a refundable deposit</span><span class="es">Reserva con un depósito reembolsable</span></b><span><span class="en">Hold your lot while you get prequalified.</span><span class="es">Aparta tu lote mientras te precalificas.</span></span></div></li>
       <li><span class="n">3</span><div><b><span class="en">Sign and design</span><span class="es">Firma y diseña</span></b><span><span class="en">Pick finishes in our Digital Design Studio and follow your home in the portal.</span><span class="es">Elige acabados en el Estudio de Diseño Digital y sigue tu casa en el portal.</span></span></div></li>
     </ol>
+    <div class="perk"><div class="p"><small><span class="en">up to</span><span class="es">hasta</span></small>3%</div><div><b><span class="en">Early buyer credit</span><span class="es">Crédito por comprar en preventa</span></b><span><span class="en">Presale buyers receive a closing-cost or design credit, up to 3% of the home price. Premium buyers can reserve from day one with plans and the virtual tour.</span><span class="es">Quienes compran en preventa reciben un crédito para gastos de cierre o diseño, de hasta 3% del precio de la casa. La Premium se puede reservar desde el primer día con los planos y el tour virtual.</span></span></div></div>
   </div>
   <form class="form rv" id="leadF" novalidate>
+    <div class="lpick" id="leadPick" hidden></div>
     <div class="two">
       <label><span class="en">First name</span><span class="es">Nombre</span><input class="f" name="fn" autocomplete="given-name"></label>
       <label><span class="en">Last name</span><span class="es">Apellido</span><input class="f" name="ln" autocomplete="family-name"></label>
@@ -788,18 +859,27 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <p class="lead"><span class="en">Our bilingual team answers in English and Spanish. Sales trailer opens September 2027; Economy and Mid-size models open April 2028, Premium in May 2029.</span><span class="es">Equipo bilingüe en inglés y español. La oficina de ventas abre en septiembre de 2027; los modelos Económica y Mediana abren en abril de 2028 y la Premium en mayo de 2029.</span></p>
   <div class="contact">
     <a class="card" href="tel:+19725550127"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><strong><span class="en">Call</span><span class="es">Llamar</span></strong><span>(972) 555-0127</span></a>
-    <a class="card" href="#" id="chatL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><strong><span class="en">Live chat</span><span class="es">Chat en vivo</span></strong><span><span class="en">Reply within one business hour</span><span class="es">Respuesta en una hora hábil</span></span></a>
+    <a class="card" href="#contact" id="chatL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><strong><span class="en">Live chat</span><span class="es">Chat en vivo</span></strong><span><span class="en">Reply within one business hour</span><span class="es">Respuesta en una hora hábil</span></span></a>
     <a class="card" href="https://wa.me/19725550127"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg><strong>WhatsApp</strong><span>+1 (972) 555-0127</span></a>
     <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><strong><span class="en">Visit</span><span class="es">Visítanos</span></strong><span>Parker Road at Pecan Drive, Wylie, TX</span></div>
   </div>
   <p class="demo"><span class="en">Phone numbers are placeholders for this concept site.</span><span class="es">Los teléfonos son de ejemplo para este sitio conceptual.</span></p>
+  <h3 class="evh"><span class="en">Come see it before you buy</span><span class="es">Ven a verlo antes de comprar</span></h3>
+  <p class="lead" style="margin:0"><span class="en">Bilingual events, from the first slab to the last phase.</span><span class="es">Eventos bilingües, desde la primera losa hasta la última fase.</span></p>
+  <div class="evs">
+    <div class="ev rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M5 18v-3a7 7 0 0 1 14 0v3M10 8V5h4v3"/></svg><b><span class="en">Hard Hat Tours</span><span class="es">Hard Hat Tours</span></b><small><span class="en">Monthly</span><span class="es">Cada mes</span></small><p><span class="en">Guided visits to homes under construction, to see the framing, insulation and systems before the walls close.</span><span class="es">Visitas guiadas a casas en obra para ver la estructura, el aislamiento y los sistemas antes de cerrar las paredes.</span></p></div>
+    <div class="ev rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4zM8 21l4-5 4 5M8 9h8M8 12h5"/></svg><b><span class="en">Homebuyer Workshops</span><span class="es">Talleres para compradores</span></b><small><span class="en">Evenings</span><span class="es">De noche</span></small><p><span class="en">Sessions with a partner lender on credit, down payment and monthly costs, for renters buying their first home.</span><span class="es">Sesiones con un banco aliado sobre crédito, pago inicial y costo mensual, para quienes dejan de rentar.</span></p></div>
+    <div class="ev rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3zM9 20v-6h6v6"/></svg><b><span class="en">Phase Launch Events</span><span class="es">Lanzamientos de fase</span></b><small><span class="en">Every phase</span><span class="es">En cada fase</span></small><p><span class="en">An open house for each phase release, including the opening of the Premium model home.</span><span class="es">Una casa abierta con cada fase que sale a la venta, incluida la apertura de la casa modelo Premium.</span></p></div>
+    <div class="ev rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M15 14c3 0 6 2 6 5"/></svg><b><span class="en">Neighbor Nights</span><span class="es">Noches de vecinos</span></b><small><span class="en">At the pavilion</span><span class="es">En el pabellón</span></small><p><span class="en">Buyers and new owners meet the community before it is finished.</span><span class="es">Compradores y nuevos dueños conocen a la comunidad antes de que esté terminada.</span></p></div>
+    <div class="ev rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><b><span class="en">Around Wylie</span><span class="es">En la comunidad de Wylie</span></b><small><span class="en">Festivals &amp; school events</span><span class="es">Festivales y eventos escolares</span></small><p><span class="en">Find our booth at local festivals and Wylie ISD family events, with the virtual tours on a tablet.</span><span class="es">Busca nuestro puesto en festivales locales y eventos familiares de Wylie ISD, con los tours virtuales en una tableta.</span></p></div>
+  </div>
 </div></section>
 </main>
 
 <footer><div class="w">
-  <div><div class="flogo"><img class="embw" src="img/logo_emblem_w.jpg" alt=""><div class="logo">Well<br>Spring</div></div>
+  <div><div class="flogo"><img loading="lazy" class="embw" src="img/logo_emblem_w.webp" alt=""><div class="logo">Well<br>Spring</div></div>
     <p><span class="en">125 homes in the St. Paul ETJ, Wylie ISD. All-electric, ENERGY STAR v3.2 and NGBS Silver certified, around a private lake.</span><span class="es">125 casas en el ETJ de St. Paul, Wylie ISD. Totalmente eléctricas, certificadas ENERGY STAR v3.2 y NGBS Silver, alrededor de un lago privado.</span></p>
-    <div class="bacard"><span class="en">Developed by</span><span class="es">Desarrollado por</span><img src="img/logo_blueamber.png" alt="Blue Amber Development"></div>
+    <div class="bacard"><span class="en">Developed by</span><span class="es">Desarrollado por</span><img loading="lazy" src="img/logo_blueamber.webp" alt="Blue Amber Development"></div>
     <p style="opacity:.7;margin-top:16px">© 2027 Blue Amber Development · Wellspring · <span class="en">Concept by Team INTEC, NAHB Student Competition</span><span class="es">Concepto del Equipo INTEC, Competencia Estudiantil NAHB</span></p></div>
   <div><b style="color:#fff"><span class="en">Explore</span><span class="es">Explorar</span></b><br><a href="#match"><span class="en">Home match</span><span class="es">Tu casa ideal</span></a><br><a href="#why"><span class="en">Why Wellspring</span><span class="es">Por qué Wellspring</span></a><br><a href="#inside"><span class="en">Step inside</span><span class="es">Entra a la casa</span></a><br><a href="#payment"><span class="en">Payment Finder</span><span class="es">Calculadora</span></a><br><a href="#lots"><span class="en">Lot map</span><span class="es">Mapa de lotes</span></a><br><a href="#tours"><span class="en">Homes &amp; tours</span><span class="es">Casas y tours</span></a></div>
   <div><b style="color:#fff"><span class="en">Community</span><span class="es">Comunidad</span></b><br><a href="#portal"><span class="en">Buyer portal</span><span class="es">Portal</span></a><br><a href="#neighbors"><span class="en">Neighbors &amp; storage</span><span class="es">Vecinos y storage</span></a><br><a href="#instagram">Instagram</a><br><span><span class="en">HOA $80/month</span><span class="es">HOA $80/mes</span></span></div>
@@ -809,18 +889,24 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <a href="https://wa.me/19725550127" style="background:#1f9d55" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6z"/></svg></a>
   <a href="#contact" style="background:var(--red)" aria-label="Book a visit"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></a>
 </div>
+<div class="mbar" id="mbar">
+  <a href="tel:+19725550127"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span class="en">Call</span><span class="es">Llamar</span></a>
+  <a href="https://wa.me/19725550127"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6z"/></svg><span class="en">Chat</span><span class="es">Chat</span></a>
+  <a class="p" href="#contact"><span class="en">Book a visit</span><span class="es">Agendar visita</span></a>
+</div>
+<dialog id="gal" aria-label="Photo viewer"><div class="gw"><div class="gt"><span id="galT"></span><button id="galX">×</button></div><div class="gi"><button class="gp">←</button><div id="galI"></div><button class="gn">→</button></div><div class="gc" id="galC" aria-live="polite"></div></div></dialog>
 <dialog id="dlg"><div style="padding:24px" id="dlgBody"></div></dialog>
 
 <script>
 {
 const H={
- eco:{hex:'#5e1119',img:'img/eco.jpg',en:'Economy',es:'Económica',price:434000,sf:2031,bd:3,ba:2,cars:2,
+ eco:{hex:'#5e1119',img:'img/eco.webp',en:'Economy',es:'Económica',price:434000,sf:2031,bd:3,ba:2,cars:2,
   who:{en:'First home for young families moving from renting',es:'Primera casa para familias jóvenes que dejan de rentar'},
   f:{en:['Open kitchen with peninsula and pantry','Two living areas','Primary suite with private bath and closet','Covered terrace and 2-car garage'],es:['Cocina abierta con península y despensa','Dos áreas de estar','Suite principal con baño y clóset','Terraza techada y garaje para 2 autos']}},
- mid:{hex:'#d9857b',img:'img/mid.jpg',en:'Mid-size',es:'Mediana',price:520000,sf:2252,bd:4,ba:3,cars:2,
+ mid:{hex:'#d9857b',img:'img/mid.webp',en:'Mid-size',es:'Mediana',price:520000,sf:2252,bd:4,ba:3,cars:2,
   who:{en:'Growing families who work from home',es:'Familias en crecimiento que trabajan desde casa'},
   f:{en:['Study for remote work','Kitchen with peninsula and dining for six','Upstairs hall with flex space','Exterior patio and 2-car garage'],es:['Estudio para trabajo remoto','Cocina con península y comedor para seis','Pasillo superior con espacio flexible','Patio exterior y garaje para 2 autos']}},
- pre:{hex:'#b3302c',img:'img/pre.jpg',en:'Premium',es:'Premium',price:586000,sf:2713,bd:5,ba:4,cars:2,
+ pre:{hex:'#b3302c',img:'img/pre.webp',en:'Premium',es:'Premium',price:586000,sf:2713,bd:5,ba:4,cars:2,
   who:{en:'Multigenerational and move-up households',es:'Hogares multigeneracionales y de mayor ingreso'},
   f:{en:['First-floor guest suite for multigenerational living','Largest lots near the pond and courts','Open living and dining','Covered patio and 2-car garage'],es:['Suite de huéspedes en planta baja','Lotes más amplios junto a la laguna y canchas','Sala y comedor abiertos','Patio techado y garaje para 2 autos']}}
 };
@@ -828,6 +914,9 @@ const K=['eco','mid','pre'];
 let lang='en';try{const s=localStorage.getItem('wl-lang');if(s==='es'||s==='en')lang=s}catch(e){}
 const L=(en,es)=>lang==='es'?es:en;
 const $=s=>document.querySelector(s);
+/* photos: _s is the 720 px version written by build_pages.py */
+const sm=u=>u.replace(/\.\w+$/,'_s.webp'),ss=(u,z)=>`src="${u}" srcset="${sm(u)} 720w, ${u} 1800w" sizes="${z}"`;
+const setImg=(e,u,z)=>{e.sizes=z;e.srcset=`${sm(u)} 720w, ${u} 1800w`;e.src=u};
 const money=n=>'$'+Math.round(n).toLocaleString('en-US');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -851,6 +940,36 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 function renderMq(){const items=lang==='es'?['ICC 700 NGBS Silver','ENERGY STAR v3.2','HERS 55','Totalmente eléctricas','Listas para auto eléctrico','Wylie ISD','Impuesto ETJ 1.41%','Garantía 1-2-10','Lago privado y senderos','Farmacia y atención primaria']:['ICC 700 NGBS Silver','ENERGY STAR v3.2','HERS 55','All-electric','EV-ready','Wylie ISD','1.41% ETJ tax rate','1-2-10 warranty','Private lake & trails','Pharmacy & primary care'];
  const row=`<span>${items.join('</span><span>')}</span>`;$('#mq').innerHTML=row+row}
 
+function renderCmp(){const T=[
+ [L('Price from','Precio desde'),k=>`<b>${money(H[k].price)}</b>`],
+ [L('Estimated monthly cost','Mensualidad estimada'),k=>`<b>${money(calc(k).total)}</b>`],
+ [L('Size','Tamaño'),k=>H[k].sf.toLocaleString('en-US')+' sf'],
+ [L('Price per sq ft','Precio por pie²'),k=>money(H[k].price/H[k].sf)],
+ [L('Bedrooms · baths','Habitaciones · baños'),k=>H[k].bd+' · '+H[k].ba],
+ [L('Dining table for','Comedor para'),k=>({eco:4,mid:6,pre:8})[k]+' '+L('people','personas')],
+ [L('What makes it different','Qué la hace diferente'),k=>({eco:L('Lowest monthly cost','La mensualidad más baja'),mid:L('Study for remote work','Estudio para trabajo remoto'),pre:L('First-floor guest suite','Suite de huéspedes en planta baja')})[k]],
+ [L('Outdoor space','Espacio exterior'),k=>({eco:L('Covered terrace','Terraza techada'),mid:L('Family patio','Patio familiar'),pre:L('Pergola patio','Patio con pérgola')})[k]],
+ [L('Garage','Garaje'),()=>L('2 cars + EV outlet','2 autos + toma EV')],
+ [L('Tax savings per year','Ahorro anual en impuestos'),k=>'~'+money(calc(k).save)],
+ [L('Homes in the community','Casas en la comunidad'),k=>lots.filter(l=>l.t===k).length],
+ [L('Model home opens','Abre la casa modelo'),k=>k==='pre'?L('May 2029','Mayo 2029'):L('April 2028','Abril 2028')]];
+ $('#cmp').innerHTML=`<thead><tr><th scope="col"></th>${K.map(k=>`<th scope="col">${H[k][lang]}</th>`).join('')}</tr></thead><tbody>${T.map(t=>`<tr><th scope="row">${t[0]}</th>${K.map(k=>`<td>${t[1](k)}</td>`).join('')}</tr>`).join('')}</tbody>`}
+/* photo viewer */
+let gI=[],gN=0;const gal=$('#gal');
+function openGal(items,i,title){gI=items;gN=i||0;$('#galT').textContent=title||'Wellspring';drawGal();gal.showModal()}
+function drawGal(){const x=gI[gN];$('#galI').innerHTML=`<img src="${x[0]}" alt="${x[1]}">`;$('#galC').innerHTML=`<b>${x[1]}</b><span>${x[2]?x[2]+' · ':''}${gN+1} / ${gI.length}</span>`;const m=gI.length<2;$('.gp').hidden=$('.gn').hidden=m;$('.gp').setAttribute('aria-label',L('Previous photo','Foto anterior'));$('.gn').setAttribute('aria-label',L('Next photo','Foto siguiente'));$('#galX').setAttribute('aria-label',L('Close','Cerrar'))}
+const stepGal=d=>{gN=(gN+d+gI.length)%gI.length;drawGal()};
+$('.gp').addEventListener('click',()=>stepGal(-1));$('.gn').addEventListener('click',()=>stepGal(1));$('#galX').addEventListener('click',()=>gal.close());
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')stepGal(-1);if(e.key==='ArrowRight')stepGal(1)});
+{let x0=null;gal.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});gal.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>45&&gI.length>1)stepGal(d<0?1:-1);x0=null})}
+$('#xpand').addEventListener('pointerdown',e=>e.stopPropagation());
+$('#xpand').addEventListener('click',()=>openGal(ROOMS[xk].map(x=>[x[0],lang==='es'?x[2]:x[1],L('AI concept image','Imagen conceptual con IA')]),xroom,H[xk][lang]));
+/* what the visitor picked, carried into the interest form */
+const lead={k:null,lot:null};
+function setLead(k,lot){lead.k=k;lead.lot=lot||null;$('#leadHome').selectedIndex=K.indexOf(k);drawPick()}
+function drawPick(){const b=$('#leadPick');b.hidden=!lead.lot;b.innerHTML=lead.lot?`<span>${L('Your lot','Tu lote')}: <b>${lead.lot} · ${H[lead.k][lang]}</b></span><button type="button">${L('Remove','Quitar')}</button>`:''}
+$('#leadPick').addEventListener('click',e=>{if(e.target.closest('button')){lead.lot=null;drawPick()}});
+
 /* payment core */
 const P={rate:6.5,down:10,term:30,ins:0.7,opts:false};
 try{Object.assign(P,JSON.parse(localStorage.getItem('wl-pay')||'{}'))}catch(e){}
@@ -866,12 +985,14 @@ function renderPay(){
   <div class="t">${h.bd} ${L('bd','hab')} · ${h.ba} ${L('ba','baños')} · ${h.sf.toLocaleString('en-US')} sf</div>
   <h3 style="margin:4px 0 0">${h[lang]}</h3><div class="t">${money(c.price)}</div>
   <div class="big">${money(c.total)}</div><div class="t">${L('per month','al mes')}</div>
-  <dl><dt>${L('Principal & interest','Capital e interés')}</dt><dd>${money(c.pi)}</dd><dt>${L('Property tax (ETJ)','Impuesto (ETJ)')}</dt><dd>${money(c.tax)}</dd><dt>${L('Insurance','Seguro')}</dt><dd>${money(c.ins)}</dd>${c.pmi?`<dt>PMI</dt><dd>${money(c.pmi)}</dd>`:''}<dt>HOA</dt><dd>${money(HOA)}</dd><dt>${L('Down payment','Pago inicial')}</dt><dd>${money(c.price-c.loan)}</dd></dl>
+  <div class="stk" role="img" aria-label="${L('Monthly cost breakdown','Desglose mensual')}">${[[c.pi,'#8B1A1A'],[c.tax,'#d9857b'],[c.ins,'#e7b04a'],[c.pmi,'#9a9190'],[HOA,'#2f8a57']].map(x=>x[0]?`<i style="width:${x[0]/c.total*100}%;background:${x[1]}"></i>`:'').join('')}</div>
+  <dl><dt><i style="--k:#8B1A1A"></i>${L('Principal & interest','Capital e interés')}</dt><dd>${money(c.pi)}</dd><dt><i style="--k:#d9857b"></i>${L('Property tax (ETJ)','Impuesto (ETJ)')}</dt><dd>${money(c.tax)}</dd><dt><i style="--k:#e7b04a"></i>${L('Insurance','Seguro')}</dt><dd>${money(c.ins)}</dd>${c.pmi?`<dt><i style="--k:#9a9190"></i>PMI</dt><dd>${money(c.pmi)}</dd>`:''}<dt><i style="--k:#2f8a57"></i>HOA</dt><dd>${money(HOA)}</dd><hr><dt>${L('Down payment','Pago inicial')}</dt><dd>${money(c.price-c.loan)}</dd></dl>
   <div class="save">${L('Save ~'+money(c.save)+'/yr vs in-city','Ahorra ~'+money(c.save)+'/año vs la ciudad')}</div></div>`}).join('');
  const m=calc('mid');$('#saveYr').textContent=money(m.save);
  $('#taxBars').innerHTML=`<div class="bar c">${L('Inside Wylie city (1.95%)','Dentro de Wylie (1.95%)')}<div style="width:100%">${money(m.city)}/${L('mo','mes')}</div></div><div class="bar">Wellspring (1.41%)<div style="width:${(m.tax/m.city*100).toFixed(1)}%">${money(m.tax)}/${L('mo','mes')}</div></div><div style="font-size:14px">${L('About '+money(m.save/12)+' more each month for your family.','Cerca de '+money(m.save/12)+' más cada mes para tu familia.')}</div>`;
  try{localStorage.setItem('wl-pay',JSON.stringify(P))}catch(e){}
  if(quizDone)renderQuiz();
+ document.querySelectorAll('[data-mo]').forEach(e=>e.textContent=money(calc(e.dataset.mo).total)+'/'+L('mo','mes'));renderCmp();
 }
 $('#rate').addEventListener('input',e=>{P.rate=+e.target.value;renderPay()});
 $('#down').addEventListener('input',e=>{P.down=+e.target.value;renderPay()});
@@ -885,33 +1006,34 @@ const QS=[
  {en:'Who is moving in with you?',es:'¿Quién se muda contigo?',o:[['1–2 people','1–2 personas',0],['3–4 people','3–4 personas',1],['5 or more, or parents/grandparents','5 o más, o padres/abuelos',2]]},
  {en:'Does someone work from home?',es:'¿Alguien trabaja desde casa?',o:[['No, we commute','No, salimos a trabajar',0],['Yes, we need a study','Sí, necesitamos un estudio',1],['Yes, and we host family often','Sí, y recibimos familia seguido',2]]},
  {en:'What monthly budget feels right?',es:'¿Qué presupuesto mensual te funciona?',o:[['Up to $3,500','Hasta $3,500',0],['$3,500 to $4,200','$3,500 a $4,200',1],['$4,200 or more','$4,200 o más',2]]}];
-let qi=0,qa=[],quizDone=false;
+let qi=0,qa=[],quizDone=false,qedit=false;
 function renderQuiz(){
  $('#qbar').style.width=(Math.min(qi,3)/3*100)+'%';
  if(qi<3){const q=QS[qi];$('#quiz').innerHTML=`<div class="qstep">${L('Question','Pregunta')} ${qi+1} / 3</div><div class="qq">${q[lang]}</div><div class="qopts">${q.o.map((o,i)=>`<button data-a="${o[2]}" aria-pressed="${qa[qi]===o[2]}">${lang==='es'?o[1]:o[0]}</button>`).join('')}</div>${qi?`<button class="qback" id="qb">← ${L('Back','Atrás')}</button>`:''}`}
- else $('#quiz').innerHTML=`<div class="qstep">${L('Done','Listo')}</div><div class="qq">${L('Here is your match.','Esta es tu casa ideal.')}</div><p style="color:#e3c9cb">${L('Change the rate or down payment in the Payment Finder and this updates too.','Cambia la tasa o el inicial en la calculadora y esto se actualiza.')}</p><button class="qback" id="qr">↺ ${L('Start again','Empezar de nuevo')}</button>`;
+ else $('#quiz').innerHTML=`<div class="qstep">${L('Done','Listo')}</div><div class="qq">${L('Here is your match.','Esta es tu casa ideal.')}</div><p style="color:#e3c9cb">${L('Change the rate or down payment in the Payment Finder and this updates too.','Cambia la tasa o el inicial en la calculadora y esto se actualiza.')}</p><div class="qans">${QS.map((q,i)=>`<button type="button" data-q="${i}"><small>${q[lang]}</small><b>${q.o[qa[i]][lang==='es'?1:0]}</b><span>${L('Change','Cambiar')}</span></button>`).join('')}</div><button class="qback" id="qr">↺ ${L('Start again','Empezar de nuevo')}</button>`;
  let k='mid';
  if(qi>=3){const sz=qa[0],wk=qa[1],bg=qa[2];k=(sz===2||wk===2)?'pre':(sz===1||wk===1)?'mid':'eco';const order=['eco','mid','pre'];while(order.indexOf(k)>bg&&order.indexOf(k)>0&&calc(k).total>[3500,4200,1e9][bg])k=order[order.indexOf(k)-1];}
+ const why=[[['Right-sized for one or two people','Tamaño justo para una o dos personas'],['Bedrooms for the whole family','Habitaciones para toda la familia'],['Room for five or more, or for parents to stay','Espacio para cinco o más, o para los abuelos']][qa[0]||0],[['Low upkeep and a quick start to the day','Poco mantenimiento y salida rápida por la mañana'],['A study for remote work','Un estudio para trabajo remoto'],['A first-floor guest suite for visits','Una suite de huéspedes en planta baja']][{eco:0,mid:1,pre:2}[k]]];
  const h=H[k],c=calc(k),avail=lots.filter(l=>l.t===k&&stat(l,tm)==='av').length;
- $('#qres').innerHTML=qi<3?`<img src="img/match_hd.jpg" alt=""><div class="b"><div class="muted">${L('Your match appears here','Tu casa aparecerá aquí')}</div><div class="big" style="font-size:30px">${L('Economy, Mid-size or Premium?','¿Económica, Mediana o Premium?')}</div><div class="muted">${L('Three homes from $434K, all with ENERGY STAR and the lower ETJ tax rate.','Tres casas desde $434K, todas ENERGY STAR y con la tasa ETJ más baja.')}</div></div>`:
- `<img src="${h.img}" alt="${h[lang]} home render"><div class="b"><div class="muted">${L('Your best match','Tu mejor opción')}</div><h3 style="font-size:30px;margin:0">${h[lang]} · ${h.bd} ${L('bd','hab')} / ${h.ba} ${L('ba','baños')}</h3><div class="big">${money(c.total)}<span style="font-size:18px;color:var(--mute)"> /${L('mo','mes')}</span></div><div class="muted">${h.who[lang]} · ${h.sf.toLocaleString('en-US')} sf · ${L('from','desde')} ${money(h.price)}</div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn" href="#lots" id="qLots">${L('See '+avail+' available lots','Ver '+avail+' lotes disponibles')}</a><a class="btn o" href="#tours">${L('Tour this home','Ver esta casa')}</a></div></div>`;
- const ql=$('#qLots');if(ql)ql.addEventListener('click',()=>{filt=k;renderTools();drawMap()});
+ $('#qres').innerHTML=qi<3?`<img ${ss('img/match_hd.webp','(max-width:860px) 92vw, 575px')} alt="" loading="lazy"><div class="b"><div class="muted">${L('Your match appears here','Tu casa aparecerá aquí')}</div><div class="big" style="font-size:30px">${L('Economy, Mid-size or Premium?','¿Económica, Mediana o Premium?')}</div><div class="muted">${L('Three homes from $434K, all with ENERGY STAR and the lower ETJ tax rate.','Tres casas desde $434K, todas ENERGY STAR y con la tasa ETJ más baja.')}</div></div>`:
+ `<img ${ss(h.img,'(max-width:860px) 92vw, 575px')} alt="${h[lang]} home render"><div class="b"><div class="muted">${L('Your best match','Tu mejor opción')}</div><h3 style="font-size:30px;margin:0">${h[lang]} · ${h.bd} ${L('bd','hab')} / ${h.ba} ${L('ba','baños')}</h3><div class="big">${money(c.total)}<span style="font-size:18px;color:var(--mute)"> /${L('mo','mes')}</span></div><div class="muted">${h.who[lang]} · ${h.sf.toLocaleString('en-US')} sf · ${L('from','desde')} ${money(h.price)}</div><ul class="why3">${why.map(x=>`<li>${lang==='es'?x[1]:x[0]}</li>`).join('')}<li>${L('About '+money(c.save)+' a year less in property tax than in the city','Cerca de '+money(c.save)+' menos al año en impuestos que en la ciudad')}</li></ul><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn" href="#lots" id="qLots">${avail?L('See '+avail+' available lots','Ver '+avail+' lotes disponibles'):L('See '+h.en+' lots','Ver lotes '+h.es)}</a><a class="btn o" href="#tours">${L('Tour this home','Ver esta casa')}</a></div></div>`;
+ const ql=$('#qLots');if(ql)ql.addEventListener('click',()=>{filt=k;renderTools();drawMap()});if(qi>=3&&!lead.lot)setLead(k);
 }
 $('#quiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.id==='qb'){qi--;renderQuiz();return}if(b.id==='qr'){qi=0;qa=[];quizDone=false;renderQuiz();return}
- qa[qi]=+b.dataset.a;qi++;if(qi===3)quizDone=true;renderQuiz()});
+ if(b.id==='qb'){qi--;renderQuiz();return}if(b.dataset.q){qi=+b.dataset.q;qedit=true;renderQuiz();return}if(b.id==='qr'){qi=0;qa=[];quizDone=false;renderQuiz();return}
+ qa[qi]=+b.dataset.a;qi=qedit?3:qi+1;qedit=false;if(qi===3)quizDone=true;renderQuiz();if(qi===3&&innerWidth<861)$('#qres').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})});
 
 /* bento */
 const BX=[
  {c:'dk',n:'55',en:['HERS target','ENERGY STAR v3.2, verified with blower door and duct tests.'],es:['Meta HERS','ENERGY STAR v3.2, verificada con blower door y pruebas de ductos.']},
  {i:'<path d="M12 2l3 6 6.5 1-4.7 4.6 1.1 6.4L12 17l-5.9 3 1.1-6.4L2.5 9 9 8z"/>',en:['ICC 700 NGBS Silver','Third-party green certification for every home.'],es:['ICC 700 NGBS Silver','Certificación verde de terceros en cada casa.']},
- {c:'im',img:'img/lake.jpg',en:['Private lake & trails','Walk the loop, fish the pond, meet neighbors at the pavilion.'],es:['Lago privado y senderos','Camina el circuito, pesca y conoce a tus vecinos en el pabellón.']},
+ {c:'im',img:'img/lake.webp',en:['Private lake & trails','Walk the loop, fish the pond, meet neighbors at the pavilion.'],es:['Lago privado y senderos','Camina el circuito, pesca y conoce a tus vecinos en el pabellón.']},
  {i:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',en:['All-electric','Heat pump HVAC and water heating: one predictable bill.'],es:['Totalmente eléctrica','Bomba de calor para clima y agua: una sola factura predecible.']},
  {i:'<rect x="3" y="9" width="14" height="8" rx="2"/><path d="M6 17v2M14 17v2M17 12h2a2 2 0 0 1 2 2v1M7 9l2-4h4l2 4"/>',en:['EV-ready','NEMA 14-50 outlet in every garage.'],es:['Listo para auto eléctrico','Toma NEMA 14-50 en cada garaje.']},
- {c:'im',img:'img/cafe_r.jpg',en:['Walkable service center','Café, market, pharmacy and primary care inside the community.'],es:['Centro de servicios a pie','Café, mercado, farmacia y atención primaria dentro de la comunidad.']},
+ {c:'im',img:'img/cafe_r.webp',en:['Walkable service center','Café, market, pharmacy and primary care inside the community.'],es:['Centro de servicios a pie','Café, mercado, farmacia y atención primaria dentro de la comunidad.']},
  {i:'<path d="M12 22V12M12 12c0-5 4-8 8-8 0 5-3 8-8 8zM12 15c0-4-3-6-7-6 0 4 3 6 7 6z"/>',en:['Native landscaping','Drought-tolerant yards that need less water and mowing.'],es:['Paisajismo nativo','Jardines resistentes a la sequía, con menos agua y corte.']},
  {c:'dk',n:'1-2-10',en:['Year warranty','Workmanship, systems and structure, with Wylie ISD schools.'],es:['Años de garantía','Mano de obra, sistemas y estructura, con escuelas de Wylie ISD.']}];
-function renderBento(){$('#bento').innerHTML=BX.map((b,bi)=>{const t=b[lang];return `<div class="bx rv ${b.c||''}" role="button" tabindex="0" data-b="${bi}" aria-label="${t[0]}: ${L('learn more','ver más')}"${b.img?` style="background-image:url(${b.img})"`:''}><span class="plus" aria-hidden="true">+</span>${b.n?`<div class="num">${b.n}</div>`:''}${b.i?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">${b.i}</svg>`:''}<h3>${t[0]}</h3><p>${t[1]}</p><span class="more">${L('Tap to learn more','Toca para ver más')} →</span></div>`}).join('');watch()}
+function renderBento(){$('#bento').innerHTML=BX.map((b,bi)=>{const t=b[lang];return `<div class="bx rv ${b.c||''}" role="button" tabindex="0" data-b="${bi}" aria-label="${t[0]}: ${L('learn more','ver más')}"${b.img?` style="background-image:url(${sm(b.img)})"`:''}><span class="plus" aria-hidden="true">+</span>${b.n?`<div class="num">${b.n}</div>`:''}${b.i?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">${b.i}</svg>`:''}<h3>${t[0]}</h3><p>${t[1]}</p><span class="more">${L('Tap to learn more','Toca para ver más')} →</span></div>`}).join('');watch()}
 $('#bento').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(b)bentoDlg(+b.dataset.b)});
 $('#bento').addEventListener('keydown',e=>{const b=e.target.closest('[data-b]');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();bentoDlg(+b.dataset.b)}});
 
@@ -927,16 +1049,16 @@ const FLOORS={eco:[['Garage · Kitchen & dining · Living','Garaje · Cocina y c
  mid:[['Garage · Study · Kitchen · Family room','Garaje · Estudio · Cocina · Sala familiar'],['Primary suite · Bedroom 2 · Bedroom 3 · Flex hall · Bedroom 4','Suite principal · Habitación 2 · Habitación 3 · Pasillo flexible · Habitación 4']],
  pre:[['Garage · Guest suite · Kitchen · Family room','Garaje · Suite de huéspedes · Cocina · Sala familiar'],['Primary suite · Bedroom 2 · Bedroom 3 · Loft · Bedroom 4','Suite principal · Habitación 2 · Habitación 3 · Loft · Habitación 4']]};
 let xk='eco',xon=-1,xroom=0;
-const ROOMS={eco:[['img/int_eco_k.jpg','Kitchen & living','Cocina y sala'],['img/int_eco_b.jpg','Primary suite','Suite principal'],['img/eco_patio.jpg','Covered terrace','Terraza techada'],['img/eco_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
- mid:[['img/int_mid_k.jpg','Kitchen & dining for six','Cocina y comedor para seis'],['img/mid_study.jpg','Study for remote work','Estudio para teletrabajo'],['img/mid_primary.jpg','Primary suite with tub','Suite principal con bañera'],['img/mid_patio.jpg','Family patio','Patio familiar'],['img/mid_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
- pre:[['img/int_pre_l.jpg','Great room & fireplace','Gran salón con chimenea'],['img/int_pre_d.jpg','Dining for eight','Comedor para ocho'],['img/pre_guest.jpg','First-floor guest suite','Suite de huéspedes en planta baja'],['img/pre_primary.jpg','Primary suite','Suite principal'],['img/pre_patio.jpg','Pergola patio','Patio con pérgola'],['img/pre_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']]};
+const ROOMS={eco:[['img/int_eco_k.webp','Kitchen & living','Cocina y sala'],['img/int_eco_b.webp','Primary suite','Suite principal'],['img/eco_patio.webp','Covered terrace','Terraza techada'],['img/eco_garage.webp','2-car garage + EV','Garaje de 2 autos + EV']],
+ mid:[['img/int_mid_k.webp','Kitchen & dining for six','Cocina y comedor para seis'],['img/mid_study.webp','Study for remote work','Estudio para teletrabajo'],['img/mid_primary.webp','Primary suite with tub','Suite principal con bañera'],['img/mid_patio.webp','Family patio','Patio familiar'],['img/mid_garage.webp','2-car garage + EV','Garaje de 2 autos + EV']],
+ pre:[['img/int_pre_l.webp','Great room & fireplace','Gran salón con chimenea'],['img/int_pre_d.webp','Dining for eight','Comedor para ocho'],['img/pre_guest.webp','First-floor guest suite','Suite de huéspedes en planta baja'],['img/pre_primary.webp','Primary suite','Suite principal'],['img/pre_patio.webp','Pergola patio','Patio con pérgola'],['img/pre_garage.webp','2-car garage + EV','Garaje de 2 autos + EV']]};
 function renderX(){
  $('#xtabs').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${xk===k}">${H[k][lang]}</button>`).join('');
- const h=H[xk];$('#xbase').src=h.img;
+ const h=H[xk];setImg($('#xbase'),h.img,'(max-width:1240px) 94vw, 1176px');
  $('#xsum').innerHTML=`<span><b>${h.sf.toLocaleString('en-US')} sf</b></span><span><b>${h.bd}</b> ${L('beds','hab.')} · <b>${h.ba}</b> ${L('baths','baños')}</span><span><b>2</b> ${L('stories','plantas')}</span><span>${L('From','Desde')} <b>${money(h.price)}</b></span><span>HERS <b>55</b> · ENERGY STAR v3.2</span>`;
  $('#xfl').innerHTML=FLOORS[xk].map((f,i)=>`<div><b>${i?L('Second floor','Planta alta'):L('First floor','Planta baja')}</b><span>${f[lang==='es'?1:0]}</span></div>`).join('');
- const R=ROOMS[xk][Math.min(xroom,ROOMS[xk].length-1)];$('#xroom').src=R[0];$('#xroom').alt=lang==='es'?R[2]:R[1];
- $('#rooms').innerHTML=ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${r[0]}" alt="">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('AI concept images · final renders by our architects coming soon','Imágenes conceptuales con IA · pronto los renders finales de nuestros arquitectos')}</span>`;
+ const R=ROOMS[xk][Math.min(xroom,ROOMS[xk].length-1)];setImg($('#xroom'),R[0],'(max-width:1240px) 94vw, 1176px');$('#xroom').alt=lang==='es'?R[2]:R[1];
+ $('#rooms').innerHTML=ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${sm(r[0])}" alt="" loading="lazy">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('AI concept images · final renders by our architects coming soon','Imágenes conceptuales con IA · pronto los renders finales de nuestros arquitectos')}</span>`;
  $('#xspec').innerHTML=XS.map((p,i)=>`<button data-i="${i}" class="${xon===i?'on':''}"><i>${i+1}</i><div><b>${lang==='es'?p[3]:p[2]}</b><span>${lang==='es'?p[5]:p[4]}</span></div><span class="go">${L('Learn more','Ver más')} →</span></button>`).join('')+`<button data-i="7"><i>✓</i><div><b>${L('Same quality in all 3 homes','Misma calidad en las 3 casas')}</b><span>${L('Brick front facade, fiber cement sides, granite countertops and low-flow fixtures.','Fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo.')}</span></div></button>`;
 }
 $('#xtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;xroom=0;renderX()}});
@@ -989,14 +1111,14 @@ const ST={av:{en:'Available to reserve',es:'Disponible para reservar',c:'#22a05a
 const PHC={1:'#2563eb',2:'#f08c1a',3:'#8b3fc0'},TYC={eco:'#f08c1a',mid:'#2563eb',pre:'#8b3fc0'};
 const MS_T=[[0,'Mar 2027','Website live','Sale el website','Website and interest list go live.','Salen el website y la lista de interés.'],[6,'Sep 2027','Presales','Preventa','Presales open September 24. Phase 1 lots are released in small groups.','La preventa abre el 24 de septiembre. Los lotes de Fase 1 se liberan en grupos pequeños.'],[13,'Apr 2028','Models open','Abren modelos','Economy and Mid-size model homes open; first homes under construction.','Abren las casas modelo Económica y Mediana; primeras casas en construcción.'],[15,'Jun 2028','Phase 2','Fase 2','Phase 2 lots are released, including Premium lots on the north side.','Se liberan los lotes de Fase 2, incluidos los Premium del norte.'],[26,'May 2029','Phase 3','Fase 3','Self-storage closed; Phase 3 is released and the Premium model opens.','El self-storage cerró; se libera la Fase 3 y abre el modelo Premium.'],[46,'Jan 2031','Complete','Completa','Last homes delivered: 125 families at home.','Últimas casas entregadas: 125 familias en casa.']];
 const AMN=[
- {k:1,pts:[[840,556]],en:'Lake & pavilions',es:'Lago y pabellones',den:'The heart of Wellspring: a walking loop, benches and shaded pavilions on the water.',des:'El corazón de Wellspring: circuito para caminar, bancos y pabellones con sombra junto al agua.',img:'img/lake.jpg'},
- {k:2,pts:[[878,405]],en:'Service center',es:'Centro de servicios',den:'Café & neighborhood market, pharmacy and clinic, flex offices and the HOA office.',des:'Café y mercado de barrio, farmacia y clínica, oficinas flexibles y la oficina del HOA.',img:'img/cafe_r.jpg'},
- {k:3,pts:[[945,378],[1030,135]],en:'Pools',es:'Piscinas',den:'Two resort-style pools with sun decks, steps from the service center.',des:'Dos piscinas tipo resort con terraza, a pasos del centro de servicios.',img:'img/center_r.jpg'},
- {k:4,pts:[[1022,262],[957,455]],en:'Sports courts',es:'Canchas deportivas',den:'Basketball and pickleball courts.',des:'Canchas de baloncesto y pickleball.',img:'img/play_r.jpg'},
- {k:5,pts:[[762,664],[1005,212]],en:'Nature playgrounds',es:'Parques infantiles',den:'Two playgrounds with wood play structures and shade trees.',des:'Dos parques infantiles con juegos de madera y árboles de sombra.',img:'img/play_r.jpg'},
- {k:6,pts:[[692,318],[562,492]],en:'Pocket parks',es:'Parques de bolsillo',den:'Small green spaces between the homes, so every street has a park nearby.',des:'Pequeñas áreas verdes entre las casas, para que cada calle tenga un parque cerca.',img:'img/street_r.jpg'},
- {k:7,pts:[[905,705]],en:'Linear park & trail',es:'Parque lineal y sendero',den:'Native landscaping and a trail that links every block to the lake.',des:'Paisajismo nativo y un sendero que une cada cuadra con el lago.',img:'img/hero_hd.jpg'},
- {k:'E',pts:[[132,452],[345,948]],en:'Entrances',es:'Entradas',den:'One entrance from Pecan Drive (west) and one from Parker Road (south).',des:'Una entrada por Pecan Drive (oeste) y otra por Parker Road (sur).',img:'img/street_r.jpg'}];
+ {k:1,pts:[[840,556]],en:'Lake & pavilions',es:'Lago y pabellones',den:'The heart of Wellspring: a walking loop, benches and shaded pavilions on the water.',des:'El corazón de Wellspring: circuito para caminar, bancos y pabellones con sombra junto al agua.',img:'img/lake.webp'},
+ {k:2,pts:[[878,405]],en:'Service center',es:'Centro de servicios',den:'Café & neighborhood market, pharmacy and clinic, flex offices and the HOA office.',des:'Café y mercado de barrio, farmacia y clínica, oficinas flexibles y la oficina del HOA.',img:'img/cafe_r.webp'},
+ {k:3,pts:[[945,378],[1030,135]],en:'Pools',es:'Piscinas',den:'Two resort-style pools with sun decks, steps from the service center.',des:'Dos piscinas tipo resort con terraza, a pasos del centro de servicios.',img:'img/center_r.webp'},
+ {k:4,pts:[[1022,262],[957,455]],en:'Sports courts',es:'Canchas deportivas',den:'Basketball and pickleball courts.',des:'Canchas de baloncesto y pickleball.',img:'img/play_r.webp'},
+ {k:5,pts:[[762,664],[1005,212]],en:'Nature playgrounds',es:'Parques infantiles',den:'Two playgrounds with wood play structures and shade trees.',des:'Dos parques infantiles con juegos de madera y árboles de sombra.',img:'img/play_r.webp'},
+ {k:6,pts:[[692,318],[562,492]],en:'Pocket parks',es:'Parques de bolsillo',den:'Small green spaces between the homes, so every street has a park nearby.',des:'Pequeñas áreas verdes entre las casas, para que cada calle tenga un parque cerca.',img:'img/street_r.webp'},
+ {k:7,pts:[[905,705]],en:'Linear park & trail',es:'Parque lineal y sendero',den:'Native landscaping and a trail that links every block to the lake.',des:'Paisajismo nativo y un sendero que une cada cuadra con el lago.',img:'img/hero_hd.webp'},
+ {k:'E',pts:[[132,452],[345,948]],en:'Entrances',es:'Entradas',den:'One entrance from Pecan Drive (west) and one from Parker Road (south).',des:'Una entrada por Pecan Drive (oeste) y otra por Parker Road (sur).',img:'img/street_r.webp'}];
 let showAm=true,selAm=null;
 const VB0={x:20,y:20,w:1170,h:1050};let vb={...VB0};
 function setVB(){$('#map').setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);$('#mapbox').classList.toggle('zoomed',vb.w<VB0.w-1)}
@@ -1006,7 +1128,7 @@ function clampVB(){vb.x=Math.min(VB0.x+VB0.w-vb.w,Math.max(VB0.x,vb.x));vb.y=Mat
 let tm=9,view='status',filt=null,sel=null,playing=null;
 function drawMap(){
  const svg=$('#map');
- let g=`<image href="img/siteplan_hd.jpg" x="1.5" y="12.7" width="1181.8" height="1060.6" preserveAspectRatio="none"/>
+ let g=`<image href="img/siteplan_hd.webp" x="1.5" y="12.7" width="1181.8" height="1060.6" preserveAspectRatio="none"/>
  <g font-family="Inter" font-weight="800" letter-spacing="3" fill="#6b5a5c" font-size="17" pointer-events="none">
  <text transform="translate(66 700) rotate(-90)" text-anchor="middle">PECAN DRIVE</text>
  <text x="700" y="997" text-anchor="middle">PARKER ROAD · FM 2514</text></g>
@@ -1053,7 +1175,7 @@ function lotInfo(){
  <dt style="color:var(--mute)">${L('Home','Casa')}</dt><dd style="margin:0">${h.sf.toLocaleString('en-US')} sf · ${h.bd} ${L('bd','hab')} / ${h.ba} ${L('ba','baños')}</dd>
  <dt style="color:var(--mute)">${L('From','Desde')}</dt><dd style="margin:0;font-weight:800">${money(h.price)} · ${money(calc(l.t).total)}/${L('mo','mes')}</dd></dl>
  ${s==='av'?`<button class="btn" id="resB" style="width:100%">${L('Reserve this lot','Reservar este lote')}</button>`:`<a class="btn o" href="#join" style="width:100%">${L('Notify me about similar lots','Avísame de lotes similares')}</a>`}</div>`;
- const b=$('#resB');if(b)b.addEventListener('click',()=>openDlg(`<h3>${L('Reserve lot','Reservar lote')} ${l.id}</h3><p>${L('A small refundable deposit holds this lot for a few weeks while you get prequalified. A sales agent will contact you to complete it.','Un pequeño depósito reembolsable aparta este lote unas semanas mientras te precalificas. Un agente te contactará para completarlo.')}</p><a class="btn" href="#join" data-close>${L('Continue','Continuar')}</a>`));
+ const b=$('#resB');if(b)b.addEventListener('click',()=>{setLead(l.t,l.id);openDlg(`<h3>${L('Reserve lot','Reservar lote')} ${l.id}</h3><p>${L('A small refundable deposit holds this lot for a few weeks while you get prequalified. A sales agent will contact you to complete it.','Un pequeño depósito reembolsable aparta este lote unas semanas mientras te precalificas. Un agente te contactará para completarlo.')}</p><a class="btn" href="#join" data-close>${L('Continue','Continuar')}</a>`)});
 }
 function renderTL(){
  $('#tlO').textContent=mname(tm);
@@ -1098,42 +1220,46 @@ $('#map').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.prev
 /* homes */
 function renderTours(){
  $('#tourCards').innerHTML=K.map(k=>{const h=H[k];const badge=k==='pre'?L('3D tour online before the model opens','Tour 3D antes de abrir el modelo'):L('3D tour coming soon','Tour 3D muy pronto');
- return `<article class="tour rv"><div class="pic"><img src="${h.img}" alt="${h[lang]} home render" loading="lazy"><span class="bdg">${badge}</span><button class="play" data-t="${k}"><span><svg width="16" height="16" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></span>${L('Virtual tour','Tour virtual')}</button></div>
+ return `<article class="tour rv"><div class="pic"><img ${ss(h.img,'(max-width:980px) 92vw, 380px')} alt="${h[lang]} home render" loading="lazy"><span class="bdg">${badge}</span><button class="play" data-t="${k}"><span><svg width="16" height="16" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></span>${L('Virtual tour','Tour virtual')}</button></div>
  <div class="body"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap"><h3 style="margin:0;font-size:26px">${h[lang]}</h3><b style="color:var(--red)">${L('From','Desde')} ${money(h.price)}</b></div>
  <p class="who">${h.who[lang]}</p>
  <div class="specs"><div><b>${h.sf.toLocaleString('en-US')}</b><span>sf</span></div><div><b>${h.bd}</b><span>${L('beds','hab.')}</span></div><div><b>${h.ba}</b><span>${L('baths','baños')}</span></div><div><b>2</b><span>${L('stories','plantas')}</span></div></div>
  <ul>${h.f[lang].map(x=>`<li>${x}</li>`).join('')}</ul>
- <div style="margin-top:auto;display:flex;gap:8px;flex-wrap:wrap"><a class="btn o" href="#inside" data-in="${k}">${L('See inside','Ver interior')}</a><a class="btn o" href="#lots" data-show="${k}">${L('See lots','Ver lotes')}</a><span style="align-self:center;font-size:14px;color:var(--mute)">${money(calc(k).total)}/${L('mo','mes')}</span></div></div></article>`}).join('');watch()}
+ <div style="margin-top:auto;display:flex;gap:8px;flex-wrap:wrap"><a class="btn o" href="#inside" data-in="${k}">${L('See inside','Ver interior')}</a><a class="btn o" href="#lots" data-show="${k}">${L('See lots','Ver lotes')}</a><span data-mo="${k}" style="align-self:center;font-size:14px;color:var(--mute)">${money(calc(k).total)}/${L('mo','mes')}</span></div></div></article>`}).join('');watch()}
 $('#tourCards').addEventListener('click',e=>{const p=e.target.closest('.play');if(p){const h=H[p.dataset.t];openDlg(`<img src="${h.img}" alt="" style="width:100%;border-radius:12px;margin-bottom:12px"><h3>${L('Virtual tour','Tour virtual')}: ${h[lang]}</h3><p>${L('The full 3D walkthrough goes live here and on our YouTube channel. Join the interest list and we’ll send it the day it launches.','El recorrido 3D completo se publicará aquí y en YouTube. Únete a la lista y te lo enviamos el día que salga.')}</p><a class="btn" href="#join" data-close>${L('Join the list','Unirme a la lista')}</a>`)}
  const ins=e.target.closest('[data-in]');if(ins){xk=ins.dataset.in;xroom=0;renderX()}
  const s=e.target.closest('[data-show]');if(s){filt=s.dataset.show;renderTools();drawMap()}});
-const AM=[['img/center_r.jpg','a','Service center, pools & courts','Centro de servicios, piscinas y canchas','The heart of the community, steps from every street.','El corazón de la comunidad, a pasos de cada calle.','Amenity','Amenidad'],
- ['img/cafe_r.jpg','b','Café & neighborhood market','Café y mercado de barrio','Morning coffee and groceries on the lake, without the car.','Café y compras junto al lago, sin usar el carro.','Service center','Centro de servicios'],
- ['img/play_r.jpg','c','Playground & sports courts','Parque infantil y canchas','Basketball, pickleball and a nature playground.','Baloncesto, pickleball y un parque natural.','Recreation','Recreación'],
- ['img/lake.jpg','d','Lake trail','Sendero del lago','A loop trail through native gardens.','Un sendero entre jardines nativos.','Trails','Senderos'],
- ['img/street_r.jpg','e','Tree-lined streets','Calles arboladas','Sidewalks connect every home to trails and services.','Aceras que conectan cada casa con senderos y servicios.','Neighborhood','Vecindario'],
- ['img/int_pre_l.jpg','','Bright interiors','Interiores luminosos','Open kitchens and flexible living areas. Concept image.','Cocinas abiertas y áreas flexibles. Imagen conceptual.','Homes','Casas'],
- ['img/spec_6.jpg','','Native gardens','Jardines nativos','Drought-tolerant yards on drip irrigation. Concept image.','Jardines resistentes a la sequía con riego por goteo. Imagen conceptual.','Landscaping','Paisajismo']];
-function renderAmen(){$('#life').innerHTML=AM.map(a=>`<figure class="${a[1]} rv"><img src="${a[0]}" alt="" loading="lazy"${a[0].includes('/c_')?' class="cc"':''}><span class="tg">${lang==='es'?a[7]:a[6]}</span><figcaption><b>${lang==='es'?a[3]:a[2]}</b><span>${lang==='es'?a[5]:a[4]}</span></figcaption></figure>`).join('');watch()}
+const AM=[['img/center_r.webp','a','Service center, pools & courts','Centro de servicios, piscinas y canchas','The heart of the community, steps from every street.','El corazón de la comunidad, a pasos de cada calle.','Amenity','Amenidad'],
+ ['img/cafe_r.webp','b','Café & neighborhood market','Café y mercado de barrio','Morning coffee and groceries on the lake, without the car.','Café y compras junto al lago, sin usar el carro.','Service center','Centro de servicios'],
+ ['img/play_r.webp','c','Playground & sports courts','Parque infantil y canchas','Basketball, pickleball and a nature playground.','Baloncesto, pickleball y un parque natural.','Recreation','Recreación'],
+ ['img/lake.webp','d','Lake trail','Sendero del lago','A loop trail through native gardens.','Un sendero entre jardines nativos.','Trails','Senderos'],
+ ['img/street_r.webp','e','Tree-lined streets','Calles arboladas','Sidewalks connect every home to trails and services.','Aceras que conectan cada casa con senderos y servicios.','Neighborhood','Vecindario'],
+ ['img/int_pre_l.webp','','Bright interiors','Interiores luminosos','Open kitchens and flexible living areas. Concept image.','Cocinas abiertas y áreas flexibles. Imagen conceptual.','Homes','Casas'],
+ ['img/spec_6.webp','','Native gardens','Jardines nativos','Drought-tolerant yards on drip irrigation. Concept image.','Jardines resistentes a la sequía con riego por goteo. Imagen conceptual.','Landscaping','Paisajismo']];
+function renderAmen(){$('#life').innerHTML=AM.map((a,i)=>`<figure class="${a[1]} rv" data-l="${i}" tabindex="0" role="button"><img ${ss(a[0],'(max-width:800px) 92vw, 580px')} alt="" loading="lazy"><span class="tg">${lang==='es'?a[7]:a[6]}</span><figcaption><b>${lang==='es'?a[3]:a[2]}</b><span>${lang==='es'?a[5]:a[4]}</span></figcaption></figure>`).join('');watch()}
+
+{const go=e=>{const f=e.target.closest('[data-l]');if(!f||(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();openGal(AM.map(a=>[a[0],lang==='es'?a[3]:a[2],lang==='es'?a[5]:a[4]]),+f.dataset.l,L('Life at Wellspring','La vida en Wellspring'))};$('#life').addEventListener('click',go);$('#life').addEventListener('keydown',go)}
 
 /* instagram */
-const HLs=[['img/eco.jpg','Homes','Casas'],['img/lake.jpg','Lake','Lago'],['img/int_eco_b.jpg','Interiors','Interiores'],['img/spec_6.jpg','Gardens','Jardines'],['img/center_r.jpg','Amenities','Amenidades'],['img/mid.jpg','Slab→Keys','Losa→Llaves'],['img/hero_hd.jpg','Drone','Dron']];
-const IG=[['img/hero_hd.jpg','Drone flight: the lake, courts and service center at the heart of Wellspring. #WylieTX','Vuelo de dron: el lago, las canchas y el centro de servicios en el corazón de Wellspring. #WylieTX','r'],
+const STO=[['img/eco.webp','img/mid.webp','img/pre.webp'],['img/lake.webp','img/cafe_r.webp','img/hero_hd.webp'],['img/int_eco_k.webp','img/int_mid_k.webp','img/int_pre_l.webp','img/int_eco_b.webp','img/mid_primary.webp','img/pre_primary.webp'],['img/spec_6.webp','img/lake.webp'],['img/center_r.webp','img/play_r.webp','img/cafe_r.webp'],['img/spec_5.webp','img/prog_frame.webp','img/prog_dry.webp','img/mid.webp'],['img/hero_hd.webp','img/center_r.webp','img/street_r.webp']];
+const HLs=[['img/eco.webp','Homes','Casas'],['img/lake.webp','Lake','Lago'],['img/int_eco_b.webp','Interiors','Interiores'],['img/spec_6.webp','Gardens','Jardines'],['img/center_r.webp','Amenities','Amenidades'],['img/mid.webp','Slab→Keys','Losa→Llaves'],['img/hero_hd.webp','Drone','Dron']];
+const IG=[['img/hero_hd.webp','Drone flight: the lake, courts and service center at the heart of Wellspring. #WylieTX','Vuelo de dron: el lago, las canchas y el centro de servicios en el corazón de Wellspring. #WylieTX','r'],
  [null,'From Slab to Keys · Episode 1','De la Losa a las Llaves · Episodio 1','t'],
- ['img/mid.jpg','Meet the Mid-size: a study for remote work and 4 bedrooms from $520K.','Conoce la Mediana: estudio para trabajo remoto y 4 habitaciones desde $520K.','c'],
- ['img/int_eco_k.jpg','Open kitchen with a peninsula: the heart of every home. Which finish would you choose?','Cocina abierta con península: el corazón de cada casa. ¿Qué acabado elegirías?','c'],
- ['img/play_r.jpg','Courts and a nature playground, steps from your door.','Canchas y parque infantil a pasos de tu puerta.','i'],
- ['img/pre.jpg','Premium: a first-floor suite so grandparents live with you, not far away.','Premium: suite en planta baja para que los abuelos vivan contigo.','c'],
- ['img/center_r.jpg','Neighbor Nights at the pavilion start with Phase 1. Save the date.','Las Noches de Vecinos en el pabellón empiezan con la Fase 1. Reserva la fecha.','i'],
- ['img/eco.jpg','Renting in Wylie? The Economy could cost about the same each month. Run the numbers on our site.','¿Rentas en Wylie? La Económica podría costar casi lo mismo cada mes. Haz los números en el sitio.','r'],
- ['img/cafe_r.jpg','Coffee by the water: the café & neighborhood market opens with Phase 1.','Café junto al agua: el café y mercado de barrio abre con la Fase 1.','i'],
- ['img/spec_6.jpg','Native gardens: less water, less mowing, more weekends.','Jardines nativos: menos agua, menos corte, más fines de semana.','i'],
- ['img/mid_patio.jpg','Evenings on the Mid-size patio, made for family dinners.','Tardes en el patio de la Mediana, hecho para cenas en familia.','i'],
- ['img/pre_primary.jpg','Wake up to the lake: the Premium primary suite.','Despierta frente al lago: la suite principal de la Premium.','c']];
+ ['img/mid.webp','Meet the Mid-size: a study for remote work and 4 bedrooms from $520K.','Conoce la Mediana: estudio para trabajo remoto y 4 habitaciones desde $520K.','c'],
+ ['img/int_eco_k.webp','Open kitchen with a peninsula: the heart of every home. Which finish would you choose?','Cocina abierta con península: el corazón de cada casa. ¿Qué acabado elegirías?','c'],
+ ['img/play_r.webp','Courts and a nature playground, steps from your door.','Canchas y parque infantil a pasos de tu puerta.','i'],
+ ['img/pre.webp','Premium: a first-floor suite so grandparents live with you, not far away.','Premium: suite en planta baja para que los abuelos vivan contigo.','c'],
+ ['img/center_r.webp','Neighbor Nights at the pavilion start with Phase 1. Save the date.','Las Noches de Vecinos en el pabellón empiezan con la Fase 1. Reserva la fecha.','i'],
+ ['img/eco.webp','Renting in Wylie? The Economy could cost about the same each month. Run the numbers on our site.','¿Rentas en Wylie? La Económica podría costar casi lo mismo cada mes. Haz los números en el sitio.','r'],
+ ['img/cafe_r.webp','Coffee by the water: the café & neighborhood market opens with Phase 1.','Café junto al agua: el café y mercado de barrio abre con la Fase 1.','i'],
+ ['img/spec_6.webp','Native gardens: less water, less mowing, more weekends.','Jardines nativos: menos agua, menos corte, más fines de semana.','i'],
+ ['img/mid_patio.webp','Evenings on the Mid-size patio, made for family dinners.','Tardes en el patio de la Mediana, hecho para cenas en familia.','i'],
+ ['img/pre_primary.webp','Wake up to the lake: the Premium primary suite.','Despierta frente al lago: la suite principal de la Premium.','c']];
 const ico={r:'<svg class="ty" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>',c:'<svg class="ty" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>',i:'',t:''};
 function renderIG(){
- $('#igHl').innerHTML=HLs.map(h=>`<button type="button"><span><img src="${h[0]}" alt=""></span>${lang==='es'?h[2]:h[1]}</button>`).join('');
- $('#igGrid').innerHTML=IG.map((p,i)=>p[3]==='t'?`<button class="post txt" data-p="${i}"><b>${L('From Slab to Keys','De la Losa a las Llaves')}</b><span style="font-size:13px;margin-top:6px">${L('Weekly series','Serie semanal')} ▶</span></button>`:`<button class="post" data-p="${i}"><img src="${p[0]}" alt="" loading="lazy">${ico[p[3]]}<span class="ov">${lang==='es'?p[2]:p[1]}</span></button>`).join('')}
+ $('#igHl').innerHTML=HLs.map((h,i)=>`<button type="button" data-h="${i}"><span><img src="${sm(h[0])}" alt="" loading="lazy"></span>${lang==='es'?h[2]:h[1]}</button>`).join('');
+ $('#igGrid').innerHTML=IG.map((p,i)=>p[3]==='t'?`<button class="post txt" data-p="${i}"><b>${L('From Slab to Keys','De la Losa a las Llaves')}</b><span style="font-size:13px;margin-top:6px">${L('Weekly series','Serie semanal')} ▶</span></button>`:`<button class="post" data-p="${i}"><img src="${sm(p[0])}" alt="" loading="lazy">${ico[p[3]]}<span class="ov">${lang==='es'?p[2]:p[1]}</span></button>`).join('')}
+$('#igHl').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b){const i=+b.dataset.h,n=lang==='es'?HLs[i][2]:HLs[i][1];openGal(STO[i].map(x=>[x,n,'@wellspringtx']),0,n)}});
 $('#igGrid').addEventListener('click',e=>{const b=e.target.closest('.post');if(!b)return;const p=IG[+b.dataset.p];openDlg(`${p[0]?`<img src="${p[0]}" alt="" style="width:100%;border-radius:12px;margin-bottom:12px">`:''}<b>@wellspringtx</b><p style="margin-top:6px">${lang==='es'?p[2]:p[1]}</p><p class="demo">${L('Planned post for the launch calendar.','Publicación planificada para el calendario de lanzamiento.')}</p><button class="btn" data-close>${L('Close','Cerrar')}</button>`)});
 
 /* countdown to presales */
@@ -1153,9 +1279,7 @@ const TABS=[['ms','Construction milestones','Hitos de construcción','See every 
  ['sel','Selection center','Centro de selecciones','Choose finishes and upgrades and see the price right away.','Elige acabados y mejoras y ve el precio al instante.','<path d="M4 20h16M6 16l9-9 3 3-9 9H6z"/>'],
  ['war','Warranty service','Servicio de garantía','1-2-10 warranty and service requests in one tap.','Garantía 1-2-10 y solicitudes de servicio en un toque.','<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'],
  ['doc','Documents','Documentos','Contract, plans, certificates and HOA papers.','Contrato, planos, certificados y documentos del HOA.','<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/>']];
-function photo(stage,i){const sky=['#cfe3ee','#d9e6ef','#e3ecf1','#cfe3ee'][i%4];
- const parts=[`<rect x="40" y="110" width="160" height="14" fill="#a8a29a"/>`,`<rect x="40" y="110" width="160" height="14" fill="#a8a29a"/>${Array.from({length:9},(_,j)=>`<rect x="${44+j*19}" y="56" width="3" height="54" fill="#c9a06a"/>`).join('')}<path d="M36 56 120 22 204 56" fill="none" stroke="#c9a06a" stroke-width="4"/>`,`<rect x="40" y="110" width="160" height="14" fill="#a8a29a"/><rect x="44" y="56" width="152" height="54" fill="#f1c9c9"/><path d="M36 58 120 22 204 58Z" fill="#7a6a5a"/>`,`<rect x="40" y="110" width="160" height="14" fill="#a8a29a"/><rect x="44" y="56" width="152" height="54" fill="#e7ddd2"/><path d="M36 58 120 22 204 58Z" fill="#3f2a2a"/><rect x="60" y="70" width="22" height="18" fill="#a9cbe0"/><rect x="150" y="70" width="22" height="18" fill="#a9cbe0"/><rect x="108" y="80" width="18" height="30" fill="#2f6f95"/>`][stage];
- return `<svg viewBox="0 0 240 150"><rect width="240" height="150" fill="${sky}"/><rect y="118" width="240" height="32" fill="#b59a7a"/>${parts}</svg>`}
+const PPH=['img/spec_5.webp','img/prog_frame.webp','img/prog_dry.webp','img/mid.webp'];
 function renderPortal(){
  const done=MS.filter(m=>m[3]===1).length,pct=Math.round((done+.5)/MS.length*100);
  $('#pring').style.setProperty('--p',pct);$('#pring').innerHTML=`<span>${pct}%<br><small>${L('done','listo')}</small></span>`;
@@ -1165,7 +1289,7 @@ function renderPortal(){
  $('#pfeat').innerHTML=TABS.map(t=>`<button role="tab" data-t="${t[0]}" aria-selected="${tab===t[0]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${t[5]}</svg><div><b>${lang==='es'?t[2]:t[1]}</b><span>${lang==='es'?t[4]:t[3]}</span></div></button>`).join('');
  const T=TABS.find(t=>t[0]===tab);let h=`<div class="ptitle"><h3>${lang==='es'?T[2]:T[1]}</h3></div>`;
  if(tab==='ms')h+=`<ol class="ms">${MS.map(m=>`<li class="${m[3]===1?'done':m[3]===2?'now':''}"><span class="dot">${m[3]===1?'✓':''}</span><div><b>${lang==='es'?m[1]:m[0]}</b>${m[3]===2?`<small>${L('This week','Esta semana')}</small>`:''}</div><time>${m[2]}</time></li>`).join('')}</ol>`;
- if(tab==='ph')h+=`<div class="pphotos">${[[0,'Apr 18, 2028',L('Slab poured','Losa vaciada')],[1,'May 9, 2028',L('Framing complete','Estructura lista')],[2,'Jun 6, 2028',L('Roof and windows','Techo y ventanas')],[3,L('Next','Próximo'),L('Exterior finishes','Acabados exteriores')]].map((p,i)=>`<figure>${photo(p[0],i)}<figcaption><b>${p[1]}</b><br>${p[2]}</figcaption></figure>`).join('')}</div><p class="demo">${L('Illustrations stand in for the weekly field photos.','Las ilustraciones representan las fotos semanales de campo.')}</p>`;
+ if(tab==='ph')h+=`<div class="pphotos">${[[0,'Apr 18, 2028',L('Slab poured','Losa vaciada')],[1,'May 9, 2028',L('Framing complete','Estructura lista')],[2,'Jun 6, 2028',L('Roof and windows','Techo y ventanas')],[3,L('Next','Próximo'),L('Exterior finishes','Acabados exteriores')]].map((p,i)=>`<figure><img src="${sm(PPH[p[0]])}" alt="" loading="lazy"><figcaption><b>${p[1]}</b><br>${p[2]}</figcaption></figure>`).join('')}</div><p class="demo">${L('AI concept images stand in for the weekly field photos.','Imágenes conceptuales con IA representan las fotos semanales de campo.')}</p>`;
  if(tab==='sel'){const base=H.mid.price,cap=base*0.06,tot=[...pSel].reduce((s,i)=>s+OPT[i][2],0);
   h+=`<p style="color:var(--mute);font-size:15px">${L('Standard finishes are included. Upgrades are priced and paid by the buyer; buyers typically choose about 6% of the base price.','Los acabados estándar están incluidos. Las mejoras las paga el comprador; en promedio se elige cerca del 6% del precio base.')}</p>
   <div style="display:flex;justify-content:space-between;font-weight:700"><span>${L('Your upgrades','Tus mejoras')}: ${money(tot)}</span><span style="color:var(--mute)">${L('Typical','Típico')}: ${money(cap)}</span></div><div class="meter"><i style="width:${Math.min(100,tot/cap*100)}%"></i></div>
@@ -1198,9 +1322,9 @@ $('#concernB').addEventListener('click',()=>openDlg(`<h3>${L('Report a concern',
 
 
 /* lead form */
-function renderLeadOpts(){
+function renderLeadOpts(){const h0=$('#leadHome').selectedIndex,t0=$('#leadTime').selectedIndex;
  $('#leadHome').innerHTML=K.map(k=>`<option>${H[k][lang]} · ${money(H[k].price)}</option>`).join('')+`<option>${L('Not sure yet','Aún no sé')}</option>`;
- $('#leadTime').innerHTML=[L('Within 6 months','En 6 meses'),L('6–12 months','6–12 meses'),L('12+ months','Más de 12 meses')].map(x=>`<option>${x}</option>`).join('')}
+ $('#leadTime').innerHTML=[L('Within 6 months','En 6 meses'),L('6–12 months','6–12 meses'),L('12+ months','Más de 12 meses')].map(x=>`<option>${x}</option>`).join('');if(h0>=0)$('#leadHome').selectedIndex=h0;if(t0>=0)$('#leadTime').selectedIndex=t0;$('#leadF').lg.selectedIndex=lang==='es'?1:0;drawPick()}
 $('#leadF').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.fn.value.trim()||!/\S+@\S+\.\S+/.test(f.em.value)){$('#leadMsg').innerHTML=`<div style="color:#b3261e;font-weight:600">${L('Please add your first name and a valid email.','Agrega tu nombre y un correo válido.')}</div>`;return}
  try{const a=JSON.parse(localStorage.getItem('wl-leads')||'[]');a.push({fn:f.fn.value,em:f.em.value,t:Date.now()});localStorage.setItem('wl-leads',JSON.stringify(a))}catch(x){}
  $('#leadMsg').innerHTML=`<div class="ok">${L('Thanks, '+esc(f.fn.value)+'! You’d now be on the list with early access to Phase 1 lots. (Preview: saved on this device only.)','¡Gracias, '+esc(f.fn.value)+'! Ya estarías en la lista con acceso anticipado a los lotes de la Fase 1. (Vista previa: guardado solo en este dispositivo.)')}</div>`;f.reset()});
@@ -1219,10 +1343,10 @@ function bentoDlg(i){let h='';
  ${why(L('Lower bills every month, and a certified number you can show an appraiser or a future buyer.','Facturas más bajas cada mes y un número certificado que puedes mostrar a un tasador o a un futuro comprador.'))}<p class="demo">${L('Estimate for comparison only; actual use depends on the household.','Estimado solo para comparar; el consumo real depende de cada familia.')}</p></div>`}
  if(i===1){h=dh(L('Green certification','Certificación verde'),'ICC 700 NGBS Silver')+`<div class="dbody"><p>${L('The National Green Building Standard is checked by an independent verifier on every home, in six areas:','El National Green Building Standard lo revisa un verificador independiente en cada casa, en seis áreas:')}</p><ul class="chk">
  <li>${L('Energy efficiency: ENERGY STAR v3.2 and HERS 55','Eficiencia energética: ENERGY STAR v3.2 y HERS 55')}</li><li>${L('Water efficiency: low-flow fixtures and drip irrigation','Eficiencia de agua: grifería de bajo consumo y riego por goteo')}</li><li>${L('Indoor air: fresh-air ventilation and MERV-13 filters','Aire interior: ventilación con aire fresco y filtros MERV-13')}</li><li>${L('Resource efficiency: durable materials and less job-site waste','Uso de recursos: materiales durables y menos desperdicio en obra')}</li><li>${L('Site design: native plants, trees and stormwater control','Diseño del sitio: plantas nativas, árboles y control pluvial')}</li><li>${L('Owner education: a home manual and walk-through at closing','Educación del dueño: manual de la casa y recorrido al cierre')}</li></ul>${why(L('Proof from a third party, not just a promise from the builder.','Prueba de un tercero, no solo una promesa del constructor.'))}</div>`}
- if(i===2){h=dh(L('Amenity','Amenidad'),L('Private lake & trails','Lago privado y senderos'),'','img/lake.jpg')+`<div class="dbody"><div class="dgrid"><div><b>${L('3 min','3 min')}</b>${L('average walk from your door to the lake','caminata promedio de tu puerta al lago')}</div><div><b>2</b>${L('pools next to the service center','piscinas junto al centro de servicios')}</div><div><b>2</b>${L('playgrounds and sports courts','parques infantiles y canchas')}</div><div><b>${L('Loop','Circuito')}</b>${L('trail through native gardens','sendero entre jardines nativos')}</div></div>${why(L('Your weekend plan is a short walk away, with no car and no club fees beyond the $80/month HOA.','Tu plan de fin de semana está a una caminata, sin carro y sin cuotas extra más allá del HOA de $80/mes.'))}${mapBtn(0)}</div>`}
+ if(i===2){h=dh(L('Amenity','Amenidad'),L('Private lake & trails','Lago privado y senderos'),'','img/lake.webp')+`<div class="dbody"><div class="dgrid"><div><b>${L('3 min','3 min')}</b>${L('average walk from your door to the lake','caminata promedio de tu puerta al lago')}</div><div><b>2</b>${L('pools next to the service center','piscinas junto al centro de servicios')}</div><div><b>2</b>${L('playgrounds and sports courts','parques infantiles y canchas')}</div><div><b>${L('Loop','Circuito')}</b>${L('trail through native gardens','sendero entre jardines nativos')}</div></div>${why(L('Your weekend plan is a short walk away, with no car and no club fees beyond the $80/month HOA.','Tu plan de fin de semana está a una caminata, sin carro y sin cuotas extra más allá del HOA de $80/mes.'))}${mapBtn(0)}</div>`}
  if(i===3){h=dh(L('No gas line','Sin línea de gas'),L('All-electric homes','Casas totalmente eléctricas'))+`<div class="dbody"><p>${L('Heat pumps move heat instead of burning fuel to make it, so they deliver about 2 to 3 units of heating or cooling for every unit of electricity.','Las bombas de calor mueven el calor en vez de quemar combustible para producirlo, así que entregan cerca de 2 a 3 unidades de clima por cada unidad de electricidad.')}</p><ul class="chk"><li>${L('One utility bill instead of two','Una sola factura en vez de dos')}</li><li>${L('No combustion inside the home: cleaner indoor air','Sin combustión dentro de la casa: aire interior más limpio')}</li><li>${L('Ready for rooftop solar when you want it','Lista para paneles solares cuando quieras')}</li></ul>${why(L('A simpler, more predictable monthly budget.','Un presupuesto mensual más simple y predecible.'))}</div>`}
  if(i===4){h=dh(L('Every garage','Cada garaje'),L('EV-ready: NEMA 14-50 outlet','Listo para auto eléctrico: toma NEMA 14-50'))+`<div class="dbody"><p>${L('A 240-volt outlet lets you charge at Level 2 overnight, several times faster than a normal wall outlet.','Una toma de 240 voltios permite cargar en Nivel 2 durante la noche, varias veces más rápido que un enchufe normal.')}</p><div class="rng"><label for="evh">${L('Hours plugged in overnight','Horas conectado en la noche')}: <b id="evhv"></b></label><input id="evh" type="range" min="2" max="10" value="8" style="accent-color:var(--red)"><div>${L('Range added, about','Autonomía agregada, cerca de')} <output id="evo"></output> ${L('miles','millas')}</div></div>${why(L('Wake up with a full battery. No adapter, no electrician visit after you move in.','Despierta con la batería llena. Sin adaptadores ni electricista después de mudarte.'))}<p class="demo">${L('Estimate: about 25 miles of range per hour; depends on the car.','Estimado: unas 25 millas de autonomía por hora; depende del carro.')}</p></div>`}
- if(i===5){h=dh(L('Inside the community','Dentro de la comunidad'),L('Walkable service center','Centro de servicios a pie'),'','img/cafe_r.jpg')+`<div class="dbody"><div class="dgrid"><div><b>${L('Café','Café')}</b>${L('and neighborhood market on the water','y mercado de barrio junto al agua')}</div><div><b>${L('Clinic','Clínica')}</b>${L('pharmacy and primary care','farmacia y atención primaria')}</div><div><b>${L('Flex','Flex')}</b>${L('offices for remote workers','oficinas para trabajo remoto')}</div><div><b>HOA</b>${L('office and community events','oficina y eventos comunitarios')}</div></div>${why(L('Coffee, a prescription or a quiet desk without getting in the car.','Café, una receta o un escritorio tranquilo sin subirte al carro.'))}${mapBtn(1)}</div>`}
+ if(i===5){h=dh(L('Inside the community','Dentro de la comunidad'),L('Walkable service center','Centro de servicios a pie'),'','img/cafe_r.webp')+`<div class="dbody"><div class="dgrid"><div><b>${L('Café','Café')}</b>${L('and neighborhood market on the water','y mercado de barrio junto al agua')}</div><div><b>${L('Clinic','Clínica')}</b>${L('pharmacy and primary care','farmacia y atención primaria')}</div><div><b>${L('Flex','Flex')}</b>${L('offices for remote workers','oficinas para trabajo remoto')}</div><div><b>HOA</b>${L('office and community events','oficina y eventos comunitarios')}</div></div>${why(L('Coffee, a prescription or a quiet desk without getting in the car.','Café, una receta o un escritorio tranquilo sin subirte al carro.'))}${mapBtn(1)}</div>`}
  if(i===6){h=dh(L('Landscaping','Paisajismo'),L('Native and adapted plants','Plantas nativas y adaptadas'))+`<div class="dbody"><p>${L('The team chose species that handle North Texas heat, drought and clay soil:','El equipo eligió especies que aguantan el calor, la sequía y el suelo arcilloso del norte de Texas:')}</p><div class="dgrid"><div><b>${L('Shade','Sombra')}</b>Bur oak · Cedar elm · Chinkapin oak</div><div><b>${L('Evergreen','Perennes')}</b>Eastern red cedar · Yaupon holly · Wax myrtle</div><div><b>${L('Color','Color')}</b>Crape myrtle · Redbud · Lantana</div><div><b>${L('Grasses','Pastos')}</b>${L('Native prairie grasses','Pastos de pradera nativa')}</div></div>${why(L('Less watering and mowing, more shade, and yards that stay green in August.','Menos riego y corte, más sombra y jardines que siguen verdes en agosto.'))}</div>`}
  if(i===7){h=dh(L('Peace of mind','Tranquilidad'),L('1-2-10 year warranty','Garantía 1-2-10 años'),'1-2-10')+`<div class="dbody"><div class="wbar"><div style="background:var(--gold);color:var(--deep)">1</div><div style="background:var(--mid)">2</div><div style="background:var(--red)">10 ${L('years','años')}</div></div><ul class="chk"><li>${L('1 year: workmanship and materials','1 año: mano de obra y materiales')}</li><li>${L('2 years: plumbing, electrical and HVAC systems','2 años: sistemas de plomería, electricidad y clima')}</li><li>${L('10 years: structural elements, including the post-tensioned slab','10 años: estructura, incluida la losa postensada')}</li></ul>${why(L('Requests go through your buyer portal, and Wylie ISD schools come with the address.','Las solicitudes se hacen en tu portal del comprador, y la dirección incluye escuelas de Wylie ISD.'))}</div>`}
  openDlg(h,1)}
@@ -1244,7 +1368,7 @@ const SPECf=()=>[
  [L('North Texas clay swells when wet and shrinks when dry. The soil is conditioned first, then steel cables inside the slab are pulled tight after the concrete cures, so the foundation acts as one strong plate.','La arcilla del norte de Texas se hincha con agua y se encoge al secarse. Primero se acondiciona el suelo y luego se tensan cables de acero dentro de la losa, para que la fundación trabaje como una sola placa.'),L('Fewer cracks in floors and drywall over the years, backed by the 10-year structural warranty.','Menos grietas en pisos y paredes con los años, con garantía estructural de 10 años.')],
  [L('Front yards use native prairie plants and adapted shrubs. A drip system delivers water at the roots, where sprinklers lose much of it to wind and evaporation.','Los jardines usan plantas de pradera nativa y arbustos adaptados. El riego por goteo lleva el agua a las raíces, mientras los aspersores pierden mucha por viento y evaporación.'),L('Lower water bills and a yard that looks good with little work.','Factura de agua más baja y un jardín que se ve bien con poco trabajo.')],
  [L('Every home type gets the same envelope and systems. The difference between them is size and layout, not quality: brick front facades, fiber cement sides, granite countertops and low-flow fixtures in all three.','Las tres casas tienen la misma envolvente y sistemas. La diferencia es tamaño y distribución, no calidad: fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo en las tres.'),L('The Economy home is not a lesser home, just a smaller one.','La Económica no es una casa de menor calidad, solo más pequeña.')]];
-const SPIMG=['img/spec_0.jpg','img/spec_1.jpg','img/spec_2.jpg','img/spec_3.jpg','img/spec_4.jpg','img/spec_5.jpg','img/spec_6.jpg','img/spec_7.jpg'];
+const SPIMG=['img/spec_0.webp','img/spec_1.webp','img/spec_2.webp','img/spec_3.webp','img/spec_4.webp','img/spec_5.webp','img/spec_6.webp','img/spec_7.webp'];
 const SST=()=>[
  [['R-49',L('attic insulation','aislamiento del ático')],['R-19',L('walls','paredes')],['~16 in',L('of blown-in insulation','de aislamiento soplado')]],
  [['Class 4',L('highest impact rating (UL 2218)','máxima resistencia al impacto (UL 2218)')],[L('Hail','Granizo'),L('built for North Texas storms','hecho para las tormentas del norte de Texas')],['$',L('possible insurance discount','posible descuento en el seguro')]],
@@ -1271,6 +1395,9 @@ function setLang(l){lang=l;document.documentElement.lang=l;$('#bEN').setAttribut
 $('#bEN').addEventListener('click',()=>setLang('en'));$('#bES').addEventListener('click',()=>setLang('es'));
 setLang(lang);
 }
+
+/* phone action bar: shows after the hero, hides next to the form and contact cards */
+{const mb=document.querySelector('#mbar'),hs=new Set();const ob=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?hs.add(e.target):hs.delete(e.target));mb.classList.toggle('on',!hs.size)});['.hero','#leadF','.contact'].forEach(q=>ob.observe(document.querySelector(q)))}
 
 /* scrollspy: highlight the section you are reading */
 (()=>{const links=[...document.querySelectorAll('nav.links a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
