@@ -407,9 +407,6 @@ dialog[open]{animation:dlgIn .28s cubic-bezier(.2,.8,.2,1)}
 .bx{cursor:pointer}.bx .plus{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--red);font:700 18px Inter;box-shadow:0 2px 8px rgba(0,0,0,.12);transition:transform .3s}
 .bx:hover .plus{transform:rotate(90deg)}.bx.dk .plus{background:rgba(255,255,255,.2);color:#fff}
 .bx .more{font-size:13px;font-weight:700;color:var(--red);margin-top:6px}.bx.dk .more,.bx.im .more{color:var(--pink)}
-.xmode{display:inline-flex;background:#fff;border-radius:999px;padding:4px;margin-left:auto;box-shadow:0 2px 8px rgba(58,11,16,.08)}
-.xmode button{border:0;background:none;border-radius:999px;padding:0 16px;min-height:38px;font:700 14px Inter;color:var(--red);cursor:pointer}
-.xmode button[aria-pressed=true]{background:var(--red);color:#fff}
 .rooms{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center}
 .rooms button{display:flex;gap:10px;align-items:center;border:2px solid transparent;background:#fff;border-radius:14px;padding:6px 14px 6px 6px;cursor:pointer;font:600 14px Inter;color:var(--ink);box-shadow:0 2px 8px rgba(58,11,16,.06)}
 .rooms button img{width:64px;height:40px;object-fit:cover;border-radius:9px}
@@ -434,6 +431,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 .xr2 .in{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%));background:#fff}
 .xr2 .in img{width:100%;height:100%;object-fit:cover}
 .xr2 .hs{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--red);color:#fff;font:800 14px Inter;display:grid;place-items:center;box-shadow:0 0 0 5px rgba(139,26,26,.25);transition:transform .2s}
+@media(max-width:560px){.xr2 .hs{width:20px;height:20px;margin:-10px 0 0 -10px;font-size:11px;box-shadow:0 0 0 2px rgba(139,26,26,.25)}.xr2 .handle b{width:42px;height:42px}}
 .xr2 .hs.on{transform:scale(1.35);background:var(--gold);color:var(--deep)}
 .xr2 .handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:var(--red)}
 .xr2 .handle b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--red);color:#fff;box-shadow:0 6px 20px rgba(0,0,0,.3);display:grid;place-items:center;font-size:20px}
@@ -445,6 +443,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 .xspec b{display:block}.xspec span{color:var(--mute);font-size:14px}
 .xsum{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:14px;font-size:15px;color:var(--mute)}
 .xsum b{color:var(--ink)}
+.xrhead{margin-top:56px;scroll-margin-top:90px}.xrhead h3{font-size:clamp(26px,3vw,34px);margin:0}.xrhead .lead{margin-top:8px}
 /* v4: map */
 .views{display:inline-flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px;margin-top:22px;flex-wrap:wrap}
 .views button{min-height:42px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:#fff;font:700 14px Inter;cursor:pointer}
@@ -595,17 +594,27 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 <section id="inside" class="xray"><div class="w">
   <div class="kick"><span class="en">Behind the walls</span><span class="es">Detrás de las paredes</span></div>
   <h2><span class="en">Step inside your future home</span><span class="es">Entra a tu futura casa</span></h2>
-  <p class="lead"><span class="en">Pick a home and drag the red handle to walk from the street into the rooms. Switch to the x-ray to see the systems that keep bills low for decades.</span><span class="es">Elige una casa y arrastra el control rojo para pasar de la calle a sus espacios. Cambia a rayos X para ver los sistemas que mantienen las facturas bajas por décadas.</span></p>
-  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><div class="xtabs" id="xtabs"></div><div class="xmode" id="xmode" role="group" aria-label="View"><button data-m="room" aria-pressed="true"><span class="en">Rooms</span><span class="es">Espacios</span></button><button data-m="xray" aria-pressed="false"><span class="en">X-ray</span><span class="es">Rayos X</span></button></div></div>
+  <p class="lead"><span class="en">Pick a home and drag the red handle to walk from the street into the rooms. Scroll down for the x-ray of the same home.</span><span class="es">Elige una casa y arrastra el control rojo para pasar de la calle a sus espacios. Más abajo está la radiografía de la misma casa.</span></p>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><div class="xtabs" id="xtabs"></div></div>
   <div class="xsum" id="xsum"></div>
   <div class="xr2 rv" id="xr">
     <img id="xbase" src="img/eco.jpg" alt="" draggable="false">
-    <div class="in"><img id="xroom" src="img/int_eco_k.jpg" alt="" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><svg id="xsec" viewBox="0 0 1000 438" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;display:none" role="img" aria-label="X-ray section of the selected home"></svg><div id="xhs"></div></div>
+    <div class="in"><img id="xroom" src="img/int_eco_k.jpg" alt="" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
     <span class="lab" style="left:14px;background:#fff;color:var(--red)"><span class="en">Outside</span><span class="es">Afuera</span></span>
     <span class="lab" style="right:14px;background:var(--red);color:#fff"><span class="en">Inside</span><span class="es">Adentro</span></span>
     <div class="handle" role="slider" tabindex="0" aria-label="Reveal inside" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="xh"><b>⇆</b></div>
   </div>
   <div class="rooms" id="rooms"></div>
+  <div class="xrhead" id="xray"><h3><span class="en">X-ray your future home</span><span class="es">Mira tu futura casa en rayos X</span></h3>
+  <p class="lead"><span class="en">The outside is the real render; the inside is an x-ray of that home's rooms and the systems that keep bills low for decades. Each number on the house matches a card below.</span><span class="es">Afuera ves el render real; adentro, una radiografía de los espacios de esa casa y de los sistemas que mantienen bajas las facturas por décadas. Cada número de la casa corresponde a una tarjeta de abajo.</span></p>
+  <div class="xtabs" id="xtabs2"></div></div>
+  <div class="xr2 rv" id="xr2">
+    <img id="xbase2" src="img/eco.jpg" alt="" draggable="false">
+    <div class="in"><svg id="xsec" viewBox="0 0 1000 438" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%" role="img" aria-label="X-ray section of the selected home"></svg><div id="xhs"></div></div>
+    <span class="lab" style="left:14px;background:#fff;color:var(--red)"><span class="en">Outside</span><span class="es">Afuera</span></span>
+    <span class="lab" style="right:14px;background:var(--red);color:#fff"><span class="en">X-ray</span><span class="es">Rayos X</span></span>
+    <div class="handle" role="slider" tabindex="0" aria-label="Reveal x-ray" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="xh2"><b>⇆</b></div>
+  </div>
   <h3 style="margin:34px 0 0;font-size:22px"><span class="en">What every home hides behind the walls</span><span class="es">Lo que cada casa esconde detrás de las paredes</span> <small style="font:600 14px Inter;color:var(--mute)"><span class="en">· tap a feature</span><span class="es">· toca una característica</span></small></h3>
   <div class="xspec" id="xspec"></div>
 </div></section>
@@ -962,33 +971,32 @@ function sec(k){const P=SEC[k],h=H[k],x0=P.x0,x1=P.x1,W=x1-x0,G=385,T=P.top,M=P.
  const pts=[[x0+W*.35,T-14],[x0+W*.7,(P.roof==='gable'?T-70:T-48)],win1,[hx+26,G-60],[gx+gw*.55,G-58],[x0+W*.62,G+12],[935,G-40]];
  return {svg:s,pts:pts.map(p=>[p[0]/1000,p[1]/438])}}
 
-let xk='eco',xon=-1,XP=[],xmode='room',xroom=0;
+let xk='eco',xon=-1,XP=[],xroom=0;
 const ROOMS={eco:[['img/int_eco_k.jpg','Kitchen & living','Cocina y sala'],['img/int_eco_b.jpg','Primary suite','Suite principal'],['img/eco_patio.jpg','Covered terrace','Terraza techada'],['img/eco_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
  mid:[['img/int_mid_k.jpg','Kitchen & dining for six','Cocina y comedor para seis'],['img/mid_study.jpg','Study for remote work','Estudio para teletrabajo'],['img/mid_primary.jpg','Primary suite with tub','Suite principal con bañera'],['img/mid_patio.jpg','Family patio','Patio familiar'],['img/mid_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
  pre:[['img/int_pre_l.jpg','Great room & fireplace','Gran salón con chimenea'],['img/int_pre_d.jpg','Dining for eight','Comedor para ocho'],['img/pre_guest.jpg','First-floor guest suite','Suite de huéspedes en planta baja'],['img/pre_primary.jpg','Primary suite','Suite principal'],['img/pre_patio.jpg','Pergola patio','Patio con pérgola'],['img/pre_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']]};
 function renderX(){
- $('#xtabs').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${xk===k}">${H[k][lang]}</button>`).join('');
- const h=H[xk];$('#xbase').src=h.img;
+ $('#xtabs').innerHTML=$('#xtabs2').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${xk===k}">${H[k][lang]}</button>`).join('');
+ const h=H[xk];$('#xbase').src=$('#xbase2').src=h.img;
  $('#xsum').innerHTML=`<span><b>${h.sf.toLocaleString('en-US')} sf</b></span><span><b>${h.bd}</b> ${L('beds','hab.')} · <b>${h.ba}</b> ${L('baths','baños')}</span><span><b>2</b> ${L('stories','plantas')}</span><span>${L('From','Desde')} <b>${money(h.price)}</b></span><span>HERS <b>55</b> · ENERGY STAR v3.2</span>`;
- const S=sec(xk);XP=S.pts;$('#xsec').innerHTML=S.svg;const xr=xmode==='xray';
- $('#xsec').style.display=xr?'':'none';$('#xroom').style.display=xr?'none':'';const R=ROOMS[xk][Math.min(xroom,ROOMS[xk].length-1)];$('#xroom').src=R[0];$('#xroom').alt=lang==='es'?R[2]:R[1];
- document.querySelectorAll('#xmode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===xmode)));
- $('#xhs').innerHTML=xr?XP.map((p,i)=>`<span class="hs${xon===i?' on':''}" style="left:${p[0]*100}%;top:${p[1]*100}%">${i+1}</span>`).join(''):'';
- $('#rooms').innerHTML=xr?'':ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${r[0]}" alt="">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('AI concept images · final renders by our architects coming soon','Imágenes conceptuales con IA · pronto los renders finales de nuestros arquitectos')}</span>`;
+ const S=sec(xk);XP=S.pts;$('#xsec').innerHTML=S.svg;
+ const R=ROOMS[xk][Math.min(xroom,ROOMS[xk].length-1)];$('#xroom').src=R[0];$('#xroom').alt=lang==='es'?R[2]:R[1];
+ $('#xhs').innerHTML=XP.map((p,i)=>`<span class="hs${xon===i?' on':''}" style="left:${p[0]*100}%;top:${p[1]*100}%">${i+1}</span>`).join('');
+ $('#rooms').innerHTML=ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${r[0]}" alt="">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('AI concept images · final renders by our architects coming soon','Imágenes conceptuales con IA · pronto los renders finales de nuestros arquitectos')}</span>`;
  $('#xspec').innerHTML=XS.map((p,i)=>`<button data-i="${i}" class="${xon===i?'on':''}"><i>${i+1}</i><div><b>${lang==='es'?p[3]:p[2]}</b><span>${lang==='es'?p[5]:p[4]}</span></div><span class="go">${L('Learn more','Ver más')} →</span></button>`).join('')+`<button data-i="7"><i>✓</i><div><b>${L('Same quality in all 3 homes','Misma calidad en las 3 casas')}</b><span>${L('Brick front facade, fiber cement sides, granite countertops and low-flow fixtures.','Fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo.')}</span></div></button>`;
 }
-$('#xtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;xroom=0;renderX()}});
-$('#xmode').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xmode=b.dataset.m;renderX()}});
+['#xtabs','#xtabs2'].forEach(t=>$(t).addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;xroom=0;renderX()}}));
 $('#rooms').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xroom=+b.dataset.r;renderX();setX(18)}});
 $('#xspec').addEventListener('mouseover',e=>{const b=e.target.closest('[data-i]');if(b&&+b.dataset.i!==xon){xon=+b.dataset.i;document.querySelectorAll('#xhs .hs').forEach((h,i)=>h.classList.toggle('on',i===xon))}});
 $('#xspec').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)specDlg(+b.dataset.i)});
-let setX;
-{const xr=$('#xr'),xh=$('#xh');let drag=false,v=50;
- setX=n=>{v=Math.max(0,Math.min(100,n));xr.style.setProperty('--x',v+'%');xh.setAttribute('aria-valuenow',Math.round(v))};
+function revealer(xr,xh){let drag=false,v=50;
+ const setX=n=>{v=Math.max(0,Math.min(100,n));xr.style.setProperty('--x',v+'%');xh.setAttribute('aria-valuenow',Math.round(v))};
  const mv=e=>{if(!drag)return;const r=xr.getBoundingClientRect();setX((e.clientX-r.left)/r.width*100)};
  xr.addEventListener('pointerdown',e=>{drag=true;xr.setPointerCapture(e.pointerId);mv(e)});xr.addEventListener('pointermove',mv);xr.addEventListener('pointerup',()=>drag=false);
  xh.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){setX(v-5);e.preventDefault()}if(e.key==='ArrowRight'){setX(v+5);e.preventDefault()}});
- if(!RM){const xo=new IntersectionObserver(es=>{if(es[0].isIntersecting){xo.disconnect();const t0=performance.now();const a=now=>{const k=Math.min(1,(now-t0)/1800);setX(50+40*Math.sin(k*Math.PI*2)*(1-k));if(k<1&&!drag)requestAnimationFrame(a)};requestAnimationFrame(a)}},{threshold:.5});xo.observe(xr)}}
+ if(!RM){const xo=new IntersectionObserver(es=>{if(es[0].isIntersecting){xo.disconnect();const t0=performance.now();const a=now=>{const k=Math.min(1,(now-t0)/1800);setX(50+40*Math.sin(k*Math.PI*2)*(1-k));if(k<1&&!drag)requestAnimationFrame(a)};requestAnimationFrame(a)}},{threshold:.5});xo.observe(xr)}
+ return setX}
+const setX=revealer($('#xr'),$('#xh'));revealer($('#xr2'),$('#xh2'));
 
 /* lot map on the team's site plan (image coordinates) */
 const lots=[];
@@ -1101,12 +1109,11 @@ function renderTL(){
  const c=counts();$('#tlCap').innerHTML=`<b>${lang==='es'?cur[5]:cur[4]}</b><div class="cnt3"><span><i style="background:${ST.av.c}"></i><b>${c.av}</b>${L('available','disponibles')}</span><span><i style="background:${ST.build.c}"></i><b>${c.build}</b>${L('being built','en obra')}</span><span><i style="background:${ST.home.c};box-shadow:0 0 0 2px #fff"></i><b>${c.home}</b>${L('families moved in','familias viviendo')}</span></div>`;
  $('#pbars').innerHTML=[1,2,3].map(p=>{const ls=lots.filter(l=>l.ph===p),n=ls.length,k=x=>ls.filter(l=>stat(l,tm)===x).length;const h=k('home'),b=k('build')+k('model'),a=k('av');
   return `<div><b>${L('Phase','Fase')} ${p}</b> · ${tm<REL[p]?L('opens','abre')+' '+mname(REL[p]):Math.round((h+b)/n*100)+'% '+L('sold','vendido')}<div class="tr"><i style="width:${h/n*100}%;background:${ST.home.c}"></i><i style="width:${b/n*100}%;background:${ST.build.c}"></i><i style="width:${a/n*100}%;background:${ST.av.c}"></i></div></div>`}).join('');
- $('#tlbox').style.display=view==='status'?'':'none';
 }
-function renderViews(){$('#views').innerHTML=[['type',L('Home types','Tipos de casa')],['phase',L('Phases','Fases')],['status','▶ '+L('Time-lapse 2027–2031','Time-lapse 2027–2031')]].map(([k,t])=>`<button data-v="${k}" aria-pressed="${view===k}">${t}</button>`).join('')}
+function renderViews(){$('#views').innerHTML=[['type',L('Home types','Tipos de casa')],['phase',L('Phases','Fases')],['status','▶ '+L('Sales over time','Ventas en el tiempo')]].map(([k,t])=>`<button data-v="${k}" aria-pressed="${view===k}">${t}</button>`).join('')}
 function renderMap(){renderViews();renderTL();drawMap();renderKey();renderPlaces();if(selAm!==null)amInfo(selAm);else lotInfo()}
 function renderTools(){renderKey()}
-function setTm(v){tm=v;$('#tlR').value=v;renderTL();drawMap();renderKey();lotInfo()}
+function setTm(v){tm=v;if(view!=='status'){view='status';filt=null;renderViews()}$('#tlR').value=v;renderTL();drawMap();renderKey();lotInfo()}
 $('#tlR').addEventListener('input',e=>{stop();setTm(+e.target.value)});
 $('#mticks').addEventListener('click',e=>{const b=e.target.closest('button');if(b){stop();setTm(+b.dataset.m)}});
 function stop(){if(playing){clearInterval(playing);playing=null;$('#tlPlay').textContent='▶'}}
@@ -1145,18 +1152,19 @@ function renderTours(){
  <ul>${h.f[lang].map(x=>`<li>${x}</li>`).join('')}</ul>
  <div style="margin-top:auto;display:flex;gap:8px;flex-wrap:wrap"><a class="btn o" href="#inside" data-in="${k}">${L('See inside','Ver interior')}</a><a class="btn o" href="#lots" data-show="${k}">${L('See lots','Ver lotes')}</a><span style="align-self:center;font-size:14px;color:var(--mute)">${money(calc(k).total)}/${L('mo','mes')}</span></div></div></article>`}).join('');watch()}
 $('#tourCards').addEventListener('click',e=>{const p=e.target.closest('.play');if(p){const h=H[p.dataset.t];openDlg(`<img src="${h.img}" alt="" style="width:100%;border-radius:12px;margin-bottom:12px"><h3>${L('Virtual tour','Tour virtual')}: ${h[lang]}</h3><p>${L('The full 3D walkthrough goes live here and on our YouTube channel. Join the interest list and we’ll send it the day it launches.','El recorrido 3D completo se publicará aquí y en YouTube. Únete a la lista y te lo enviamos el día que salga.')}</p><a class="btn" href="#join" data-close>${L('Join the list','Unirme a la lista')}</a>`)}
- const ins=e.target.closest('[data-in]');if(ins){xk=ins.dataset.in;xroom=0;xmode='room';renderX()}
+ const ins=e.target.closest('[data-in]');if(ins){xk=ins.dataset.in;xroom=0;renderX()}
  const s=e.target.closest('[data-show]');if(s){filt=s.dataset.show;renderTools();drawMap()}});
 const AM=[['img/center_r.jpg','a','Service center, pools & courts','Centro de servicios, piscinas y canchas','The heart of the community, steps from every street.','El corazón de la comunidad, a pasos de cada calle.','Amenity','Amenidad'],
  ['img/cafe_r.jpg','b','Café & neighborhood market','Café y mercado de barrio','Morning coffee and groceries on the lake, without the car.','Café y compras junto al lago, sin usar el carro.','Service center','Centro de servicios'],
  ['img/play_r.jpg','c','Playground & sports courts','Parque infantil y canchas','Basketball, pickleball and a nature playground.','Baloncesto, pickleball y un parque natural.','Recreation','Recreación'],
  ['img/lake.jpg','d','Lake trail','Sendero del lago','A loop trail through native gardens.','Un sendero entre jardines nativos.','Trails','Senderos'],
  ['img/street_r.jpg','e','Tree-lined streets','Calles arboladas','Sidewalks connect every home to trails and services.','Aceras que conectan cada casa con senderos y servicios.','Neighborhood','Vecindario'],
- ['img/int_pre_l.jpg','g6','Bright, open interiors','Interiores abiertos y luminosos','Vaulted great rooms that open to the backyard. Concept render.','Grandes salones con techo alto que abren al patio. Render conceptual.','Homes','Casas']];
+ ['img/int_pre_l.jpg','','Bright, open interiors','Interiores abiertos y luminosos','Open kitchens and flexible living areas. Concept image.','Cocinas abiertas y áreas flexibles. Imagen conceptual.','Homes','Casas'],
+ ['img/spec_6.jpg','','Native gardens','Jardines nativos','Drought-tolerant yards on drip irrigation. Concept image.','Jardines resistentes a la sequía con riego por goteo. Imagen conceptual.','Landscaping','Paisajismo']];
 function renderAmen(){$('#life').innerHTML=AM.map(a=>`<figure class="${a[1]} rv"><img src="${a[0]}" alt="" loading="lazy"${a[0].includes('/c_')?' class="cc"':''}><span class="tg">${lang==='es'?a[7]:a[6]}</span><figcaption><b>${lang==='es'?a[3]:a[2]}</b><span>${lang==='es'?a[5]:a[4]}</span></figcaption></figure>`).join('');watch()}
 
 /* instagram */
-const HLs=[['img/eco.jpg','Homes','Casas'],['img/lake.jpg','Lake','Lago'],['img/int_eco_b.jpg','Interiors','Interiores'],['img/center_r.jpg','Amenities','Amenidades'],['img/mid.jpg','Slab→Keys','Losa→Llaves'],['img/hero_hd.jpg','Drone','Dron']];
+const HLs=[['img/eco.jpg','Homes','Casas'],['img/lake.jpg','Lake','Lago'],['img/int_eco_b.jpg','Interiors','Interiores'],['img/spec_6.jpg','Gardens','Jardines'],['img/center_r.jpg','Amenities','Amenidades'],['img/mid.jpg','Slab→Keys','Losa→Llaves'],['img/hero_hd.jpg','Drone','Dron']];
 const IG=[['img/hero_hd.jpg','Drone flight: the lake, courts and service center at the heart of Wellspring. #WylieTX','Vuelo de dron: el lago, las canchas y el centro de servicios en el corazón de Wellspring. #WylieTX','r'],
  [null,'From Slab to Keys · Episode 1','De la Losa a las Llaves · Episodio 1','t'],
  ['img/mid.jpg','Meet the Mid-size: a study for remote work and 4 bedrooms from $520K.','Conoce la Mediana: estudio para trabajo remoto y 4 habitaciones desde $520K.','c'],
@@ -1165,7 +1173,10 @@ const IG=[['img/hero_hd.jpg','Drone flight: the lake, courts and service center 
  ['img/pre.jpg','Premium: a first-floor suite so grandparents live with you, not far away.','Premium: suite en planta baja para que los abuelos vivan contigo.','c'],
  ['img/center_r.jpg','Neighbor Nights at the pavilion start with Phase 1. Save the date.','Las Noches de Vecinos en el pabellón empiezan con la Fase 1. Reserva la fecha.','i'],
  ['img/eco.jpg','Renting in Wylie? The Economy could cost about the same each month. Run the numbers on our site.','¿Rentas en Wylie? La Económica podría costar casi lo mismo cada mes. Haz los números en el sitio.','r'],
- ['img/cafe_r.jpg','Coffee by the water: the café & neighborhood market opens with Phase 1.','Café junto al agua: el café y mercado de barrio abre con la Fase 1.','i']];
+ ['img/cafe_r.jpg','Coffee by the water: the café & neighborhood market opens with Phase 1.','Café junto al agua: el café y mercado de barrio abre con la Fase 1.','i'],
+ ['img/spec_6.jpg','Native gardens: less water, less mowing, more weekends.','Jardines nativos: menos agua, menos corte, más fines de semana.','i'],
+ ['img/mid_patio.jpg','Evenings on the Mid-size patio, made for family dinners.','Tardes en el patio de la Mediana, hecho para cenas en familia.','i'],
+ ['img/pre_primary.jpg','Wake up to the lake: the Premium primary suite.','Despierta frente al lago: la suite principal de la Premium.','c']];
 const ico={r:'<svg class="ty" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>',c:'<svg class="ty" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>',i:'',t:''};
 function renderIG(){
  $('#igHl').innerHTML=HLs.map(h=>`<button type="button"><span><img src="${h[0]}" alt=""></span>${lang==='es'?h[2]:h[1]}</button>`).join('');
