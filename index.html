@@ -443,7 +443,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 .xspec b{display:block}.xspec span{color:var(--mute);font-size:14px}
 .xsum{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:14px;font-size:15px;color:var(--mute)}
 .xsum b{color:var(--ink)}
-.xrhead{margin-top:56px;scroll-margin-top:90px}.xrhead h3{font-size:clamp(26px,3vw,34px);margin:0}.xrhead .lead{margin-top:8px}
+.xfl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;margin-top:18px}.xfl div{background:#fff;border-radius:16px;padding:14px 18px}.xfl b{display:block;color:var(--red);font-size:14px}.xfl span{font-size:15.5px}
 /* v4: map */
 .views{display:inline-flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px;margin-top:22px;flex-wrap:wrap}
 .views button{min-height:42px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:#fff;font:700 14px Inter;cursor:pointer}
@@ -535,14 +535,13 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 <header id="hdr"><div class="w">
   <a class="brand" href="#top" aria-label="Wellspring"><img class="bemb" src="img/logo_emblem.png" alt=""><span class="logo">Well<br>Spring</span></a>
   <nav class="links" aria-label="Sections">
-    <a href="#tours"><span class="en">Homes</span><span class="es">Casas</span></a>
-    <a href="#why"><span class="en">Community</span><span class="es">Comunidad</span></a>
     <a href="#match"><span class="en">Find your home</span><span class="es">Tu casa ideal</span></a>
     <a href="#payment"><span class="en">Payments</span><span class="es">Pagos</span></a>
     <a href="#lots"><span class="en">Lot map</span><span class="es">Lotes</span></a>
+    <a href="#tours"><span class="en">Homes</span><span class="es">Casas</span></a>
     <a href="#portal"><span class="en">Buyer portal</span><span class="es">Portal</span></a>
     <a href="#neighbors"><span class="en">Neighbors</span><span class="es">Vecinos</span></a>
-    <a href="#join" class="cta"><span class="en">Join the list</span><span class="es">Únete</span></a>
+    <a href="#join" class="cta"><span class="en">Interest list</span><span class="es">Lista</span></a>
   </nav>
   <div class="lang" role="group" aria-label="Language"><button id="bEN" aria-pressed="true">EN</button><button id="bES" aria-pressed="false">ES</button></div>
 </div></header>
@@ -582,41 +581,14 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 
 <div class="marq" aria-hidden="true"><div id="mq"></div></div>
 
-<!-- HOMES -->
-<section id="tours"><div class="w">
-  <div class="kick"><span class="en">Homes &amp; 3D virtual tours</span><span class="es">Casas y tours virtuales 3D</span></div>
-  <h2><span class="en">Three homes for three stages of life</span><span class="es">Tres casas para tres etapas de vida</span></h2>
-  <p class="lead"><span class="en">Every home is two stories on a post-tensioned slab designed for North Texas clay. Walk through each one in 3D before you visit.</span><span class="es">Todas son de dos plantas sobre losa postensada diseñada para la arcilla del norte de Texas. Recórrelas en 3D antes de visitarnos.</span></p>
-  <div class="tours" id="tourCards"></div>
-</div></section>
-
-<!-- XRAY -->
-<section id="inside" class="xray"><div class="w">
-  <div class="kick"><span class="en">Behind the walls</span><span class="es">Detrás de las paredes</span></div>
-  <h2><span class="en">Step inside your future home</span><span class="es">Entra a tu futura casa</span></h2>
-  <p class="lead"><span class="en">Pick a home and drag the red handle to walk from the street into the rooms. Scroll down for the x-ray of the same home.</span><span class="es">Elige una casa y arrastra el control rojo para pasar de la calle a sus espacios. Más abajo está la radiografía de la misma casa.</span></p>
-  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><div class="xtabs" id="xtabs"></div></div>
-  <div class="xsum" id="xsum"></div>
-  <div class="xr2 rv" id="xr">
-    <img id="xbase" src="img/eco.jpg" alt="" draggable="false">
-    <div class="in"><img id="xroom" src="img/int_eco_k.jpg" alt="" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
-    <span class="lab" style="left:14px;background:#fff;color:var(--red)"><span class="en">Outside</span><span class="es">Afuera</span></span>
-    <span class="lab" style="right:14px;background:var(--red);color:#fff"><span class="en">Inside</span><span class="es">Adentro</span></span>
-    <div class="handle" role="slider" tabindex="0" aria-label="Reveal inside" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="xh"><b>⇆</b></div>
+<!-- QUIZ -->
+<section id="match" class="quiz"><div class="w">
+  <div class="kick" style="color:var(--pink)"><span class="en">Home match</span><span class="es">Tu casa ideal</span></div>
+  <h2><span class="en">Three questions. Your home, your lot, your payment.</span><span class="es">Tres preguntas. Tu casa, tu lote, tu pago.</span></h2>
+  <div class="qwrap">
+    <div class="qcard rv"><div class="qbar"><i id="qbar"></i></div><div id="quiz"></div></div>
+    <div class="qres rv" id="qres"></div>
   </div>
-  <div class="rooms" id="rooms"></div>
-  <div class="xrhead" id="xray"><h3><span class="en">X-ray your future home</span><span class="es">Mira tu futura casa en rayos X</span></h3>
-  <p class="lead"><span class="en">The outside is the real render; the inside is an x-ray of that home's rooms and the systems that keep bills low for decades. Each number on the house matches a card below.</span><span class="es">Afuera ves el render real; adentro, una radiografía de los espacios de esa casa y de los sistemas que mantienen bajas las facturas por décadas. Cada número de la casa corresponde a una tarjeta de abajo.</span></p>
-  <div class="xtabs" id="xtabs2"></div></div>
-  <div class="xr2 rv" id="xr2">
-    <img id="xbase2" src="img/eco.jpg" alt="" draggable="false">
-    <div class="in"><svg id="xsec" viewBox="0 0 1000 438" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%" role="img" aria-label="X-ray section of the selected home"></svg><div id="xhs"></div></div>
-    <span class="lab" style="left:14px;background:#fff;color:var(--red)"><span class="en">Outside</span><span class="es">Afuera</span></span>
-    <span class="lab" style="right:14px;background:var(--red);color:#fff"><span class="en">X-ray</span><span class="es">Rayos X</span></span>
-    <div class="handle" role="slider" tabindex="0" aria-label="Reveal x-ray" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="xh2"><b>⇆</b></div>
-  </div>
-  <h3 style="margin:34px 0 0;font-size:22px"><span class="en">What every home hides behind the walls</span><span class="es">Lo que cada casa esconde detrás de las paredes</span> <small style="font:600 14px Inter;color:var(--mute)"><span class="en">· tap a feature</span><span class="es">· toca una característica</span></small></h3>
-  <div class="xspec" id="xspec"></div>
 </div></section>
 
 <!-- BENTO -->
@@ -627,20 +599,24 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   <div class="bento" id="bento"></div>
 </div></section>
 
-<!-- LIFE -->
-<section id="life-sec" style="background:var(--blush)"><div class="w">
-  <div><div class="kick"><span class="en">Life at Wellspring</span><span class="es">La vida en Wellspring</span></div><h2><span class="en">Everything within a short walk</span><span class="es">Todo a una corta caminata</span></h2><p class="lead"><span class="en">A lake loop, pools, courts and a service center with a café, market and clinic, all inside the community.</span><span class="es">Un circuito alrededor del lago, piscinas, canchas y un centro de servicios con café, mercado y clínica, todo dentro de la comunidad.</span></p></div>
-  <div class="life" id="life"></div>
-</div></section>
-
-<!-- QUIZ -->
-<section id="match" class="quiz"><div class="w">
-  <div class="kick" style="color:var(--pink)"><span class="en">Home match</span><span class="es">Tu casa ideal</span></div>
-  <h2><span class="en">Three questions. Your home, your lot, your payment.</span><span class="es">Tres preguntas. Tu casa, tu lote, tu pago.</span></h2>
-  <div class="qwrap">
-    <div class="qcard rv"><div class="qbar"><i id="qbar"></i></div><div id="quiz"></div></div>
-    <div class="qres rv" id="qres"></div>
+<!-- XRAY -->
+<section id="inside" class="xray"><div class="w">
+  <div class="kick"><span class="en">Behind the walls</span><span class="es">Detrás de las paredes</span></div>
+  <h2><span class="en">Step inside your future home</span><span class="es">Entra a tu futura casa</span></h2>
+  <p class="lead"><span class="en">Pick a home and drag the red handle. The outside is the real render; the inside shows that home's rooms. Below are the systems that keep bills low for decades.</span><span class="es">Elige una casa y arrastra el control rojo. Afuera está el render real; adentro, los espacios de esa casa. Debajo están los sistemas que mantienen las facturas bajas por décadas.</span></p>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><div class="xtabs" id="xtabs"></div></div>
+  <div class="xsum" id="xsum"></div>
+  <div class="xr2 rv" id="xr">
+    <img id="xbase" src="img/eco.jpg" alt="" draggable="false">
+    <div class="in"><img id="xroom" src="img/int_eco_k.jpg" alt="" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+    <span class="lab" style="left:14px;background:#fff;color:var(--red)"><span class="en">Outside</span><span class="es">Afuera</span></span>
+    <span class="lab" style="right:14px;background:var(--red);color:#fff"><span class="en">Inside</span><span class="es">Adentro</span></span>
+    <div class="handle" role="slider" tabindex="0" aria-label="Reveal inside" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="xh"><b>⇆</b></div>
   </div>
+  <div class="rooms" id="rooms"></div>
+  <div class="xfl" id="xfl"></div>
+  <h3 style="margin:34px 0 0;font-size:22px"><span class="en">What every home hides behind the walls</span><span class="es">Lo que cada casa esconde detrás de las paredes</span> <small style="font:600 14px Inter;color:var(--mute)"><span class="en">· tap a feature</span><span class="es">· toca una característica</span></small></h3>
+  <div class="xspec" id="xspec"></div>
 </div></section>
 
 <!-- PAYMENT -->
@@ -672,9 +648,9 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 <section id="lots" class="mapsec"><div class="w">
   <div class="kick" style="color:var(--pink)"><span class="en">Interactive lot map</span><span class="es">Mapa interactivo de lotes</span></div>
   <h2><span class="en">Find your lot on the real site plan</span><span class="es">Encuentra tu lote en el site plan real</span></h2>
-  <p class="lead"><span class="en">This is the team's real site plan: 125 homes around a lake, pools, courts and a service center. Pecan Drive runs along the west side and Parker Road along the south.</span><span class="es">Este es el site plan real del equipo: 125 casas alrededor de un lago, piscinas, canchas y un centro de servicios. Pecan Drive pasa por el lado oeste y Parker Road por el sur.</span></p>
+  <p class="lead"><span class="en">This is the team's real site plan: 125 homes around a lake, pools, courts and a service center. Pecan Drive runs along the west side and Parker Road along the south. Choose a view. Sales shows which lots are open on any date from 2027 to 2031; Phases and Home types explain how the community is built.</span><span class="es">Este es el site plan real del equipo: 125 casas alrededor de un lago, piscinas, canchas y un centro de servicios. Pecan Drive pasa por el lado oeste y Parker Road por el sur. Elige una vista. Ventas muestra qué lotes están abiertos en cualquier fecha de 2027 a 2031; Fases y Tipos de casa explican cómo se construye la comunidad.</span></p>
   <div class="msteps">
-    <div><i>1</i><span><b><span class="en">Pick a view</span><span class="es">Elige una vista</span></b><span class="en">Home types, phases, or sales on any date.</span><span class="es">Tipos de casa, fases o ventas en cualquier fecha.</span></span></div>
+    <div><i>1</i><span><b><span class="en">Pick a view</span><span class="es">Elige una vista</span></b><span class="en">Sales on any date, phases, or home types.</span><span class="es">Ventas en cualquier fecha, fases o tipos de casa.</span></span></div>
     <div><i>2</i><span><b><span class="en">Tap a lot</span><span class="es">Toca un lote</span></b><span class="en">See its home, price and monthly payment.</span><span class="es">Mira su casa, precio y pago mensual.</span></span></div>
     <div><i>3</i><span><b><span class="en">Tap a gold number</span><span class="es">Toca un número dorado</span></b><span class="en">Find the lake, pools, courts and shops.</span><span class="es">Ubica el lago, piscinas, canchas y tiendas.</span></span></div>
   </div>
@@ -704,36 +680,18 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   </div>
 </div></section>
 
-<!-- JOIN -->
-<section id="join" class="join">
-  <div class="ribbons" aria-hidden="true" style="opacity:.5"><svg viewBox="0 0 1600 300" style="bottom:-40px"><g class="drift" id="rb3"></g></svg></div>
-  <div class="w">
-  <div>
-    <div class="flogo"><img class="embw" src="img/logo_emblem_w.jpg" alt=""><div class="logo">Well<br>Spring</div></div>
-    <h2><span class="en">Join the list. Choose your lot first.</span><span class="es">Únete a la lista. Elige tu lote primero.</span></h2>
-    <p class="lead"><span class="en">Interest list members get one week of early access before presales open to the public on September 24, 2027.</span><span class="es">Quienes estén en la lista tienen una semana de acceso anticipado antes de que la preventa abra al público el 24 de septiembre de 2027.</span></p>
-    <div class="count" id="cd"></div>
-    <ol class="steps">
-      <li><span class="n">1</span><div><b><span class="en">Join the list</span><span class="es">Únete a la lista</span></b><span><span class="en">Get plans, prices and launch dates first.</span><span class="es">Recibe primero planos, precios y fechas.</span></span></div></li>
-      <li><span class="n">2</span><div><b><span class="en">Reserve with a refundable deposit</span><span class="es">Reserva con un depósito reembolsable</span></b><span><span class="en">Hold your lot while you get prequalified.</span><span class="es">Aparta tu lote mientras te precalificas.</span></span></div></li>
-      <li><span class="n">3</span><div><b><span class="en">Sign and design</span><span class="es">Firma y diseña</span></b><span><span class="en">Pick finishes in our Digital Design Studio and follow your home in the portal.</span><span class="es">Elige acabados en el Estudio de Diseño Digital y sigue tu casa en el portal.</span></span></div></li>
-    </ol>
-  </div>
-  <form class="form rv" id="leadF" novalidate>
-    <div class="two">
-      <label><span class="en">First name</span><span class="es">Nombre</span><input class="f" name="fn" autocomplete="given-name"></label>
-      <label><span class="en">Last name</span><span class="es">Apellido</span><input class="f" name="ln" autocomplete="family-name"></label>
-    </div>
-    <label><span class="en">Email</span><span class="es">Correo</span><input class="f" name="em" type="email" autocomplete="email"></label>
-    <label><span class="en">Phone / WhatsApp</span><span class="es">Teléfono / WhatsApp</span><input class="f" name="ph" type="tel" autocomplete="tel"></label>
-    <div class="two">
-      <label><span class="en">Home of interest</span><span class="es">Casa de interés</span><select name="ht" id="leadHome"></select></label>
-      <label><span class="en">Move-in timing</span><span class="es">Fecha de mudanza</span><select name="tm" id="leadTime"></select></label>
-    </div>
-    <label><span class="en">Preferred language</span><span class="es">Idioma preferido</span><select name="lg"><option>English</option><option>Español</option></select></label>
-    <button class="btn"><span class="en">Join the interest list</span><span class="es">Unirme a la lista</span></button>
-    <div id="leadMsg" aria-live="polite"></div>
-  </form>
+<!-- HOMES -->
+<section id="tours"><div class="w">
+  <div class="kick"><span class="en">Homes &amp; 3D virtual tours</span><span class="es">Casas y tours virtuales 3D</span></div>
+  <h2><span class="en">Three homes for three stages of life</span><span class="es">Tres casas para tres etapas de vida</span></h2>
+  <p class="lead"><span class="en">Every home is two stories on a post-tensioned slab designed for North Texas clay. Walk through each one in 3D before you visit.</span><span class="es">Todas son de dos plantas sobre losa postensada diseñada para la arcilla del norte de Texas. Recórrelas en 3D antes de visitarnos.</span></p>
+  <div class="tours" id="tourCards"></div>
+</div></section>
+
+<!-- LIFE -->
+<section id="life-sec" style="padding-top:0"><div class="w">
+  <div><div class="kick"><span class="en">Life at Wellspring</span><span class="es">La vida en Wellspring</span></div><h2><span class="en">Everything within a short walk</span><span class="es">Todo a una corta caminata</span></h2><p class="lead"><span class="en">A lake loop, pools, courts and a service center with a café, market and clinic, all inside the community.</span><span class="es">Un circuito alrededor del lago, piscinas, canchas y un centro de servicios con café, mercado y clínica, todo dentro de la comunidad.</span></p></div>
+  <div class="life" id="life"></div>
 </div></section>
 
 <!-- PORTAL -->
@@ -791,6 +749,38 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   </div>
 </div></section>
 
+<!-- JOIN -->
+<section id="join" class="join">
+  <div class="ribbons" aria-hidden="true" style="opacity:.5"><svg viewBox="0 0 1600 300" style="bottom:-40px"><g class="drift" id="rb3"></g></svg></div>
+  <div class="w">
+  <div>
+    <div class="flogo"><img class="embw" src="img/logo_emblem_w.jpg" alt=""><div class="logo">Well<br>Spring</div></div>
+    <h2><span class="en">Join the list. Choose your lot first.</span><span class="es">Únete a la lista. Elige tu lote primero.</span></h2>
+    <p class="lead"><span class="en">Interest list members get one week of early access before presales open to the public on September 24, 2027.</span><span class="es">Quienes estén en la lista tienen una semana de acceso anticipado antes de que la preventa abra al público el 24 de septiembre de 2027.</span></p>
+    <div class="count" id="cd"></div>
+    <ol class="steps">
+      <li><span class="n">1</span><div><b><span class="en">Join the list</span><span class="es">Únete a la lista</span></b><span><span class="en">Get plans, prices and launch dates first.</span><span class="es">Recibe primero planos, precios y fechas.</span></span></div></li>
+      <li><span class="n">2</span><div><b><span class="en">Reserve with a refundable deposit</span><span class="es">Reserva con un depósito reembolsable</span></b><span><span class="en">Hold your lot while you get prequalified.</span><span class="es">Aparta tu lote mientras te precalificas.</span></span></div></li>
+      <li><span class="n">3</span><div><b><span class="en">Sign and design</span><span class="es">Firma y diseña</span></b><span><span class="en">Pick finishes in our Digital Design Studio and follow your home in the portal.</span><span class="es">Elige acabados en el Estudio de Diseño Digital y sigue tu casa en el portal.</span></span></div></li>
+    </ol>
+  </div>
+  <form class="form rv" id="leadF" novalidate>
+    <div class="two">
+      <label><span class="en">First name</span><span class="es">Nombre</span><input class="f" name="fn" autocomplete="given-name"></label>
+      <label><span class="en">Last name</span><span class="es">Apellido</span><input class="f" name="ln" autocomplete="family-name"></label>
+    </div>
+    <label><span class="en">Email</span><span class="es">Correo</span><input class="f" name="em" type="email" autocomplete="email"></label>
+    <label><span class="en">Phone / WhatsApp</span><span class="es">Teléfono / WhatsApp</span><input class="f" name="ph" type="tel" autocomplete="tel"></label>
+    <div class="two">
+      <label><span class="en">Home of interest</span><span class="es">Casa de interés</span><select name="ht" id="leadHome"></select></label>
+      <label><span class="en">Move-in timing</span><span class="es">Fecha de mudanza</span><select name="tm" id="leadTime"></select></label>
+    </div>
+    <label><span class="en">Preferred language</span><span class="es">Idioma preferido</span><select name="lg"><option>English</option><option>Español</option></select></label>
+    <button class="btn"><span class="en">Join the interest list</span><span class="es">Unirme a la lista</span></button>
+    <div id="leadMsg" aria-live="polite"></div>
+  </form>
+</div></section>
+
 <!-- CONTACT -->
 <section id="contact"><div class="w">
   <div class="kick"><span class="en">Visit us</span><span class="es">Visítanos</span></div>
@@ -811,7 +801,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
     <p><span class="en">125 homes in the St. Paul ETJ, Wylie ISD. All-electric, ENERGY STAR v3.2 and NGBS Silver certified, around a private lake.</span><span class="es">125 casas en el ETJ de St. Paul, Wylie ISD. Totalmente eléctricas, certificadas ENERGY STAR v3.2 y NGBS Silver, alrededor de un lago privado.</span></p>
     <div class="bacard"><span class="en">Developed by</span><span class="es">Desarrollado por</span><img src="img/logo_blueamber.png" alt="Blue Amber Development"></div>
     <p style="opacity:.7;margin-top:16px">© 2027 Blue Amber Development · Wellspring · <span class="en">Concept by Team INTEC, NAHB Student Competition</span><span class="es">Concepto del Equipo INTEC, Competencia Estudiantil NAHB</span></p></div>
-  <div><b style="color:#fff"><span class="en">Explore</span><span class="es">Explorar</span></b><br><a href="#tours"><span class="en">Homes &amp; tours</span><span class="es">Casas y tours</span></a><br><a href="#inside"><span class="en">Step inside</span><span class="es">Entra a la casa</span></a><br><a href="#why"><span class="en">Why Wellspring</span><span class="es">Por qué Wellspring</span></a><br><a href="#match"><span class="en">Home match</span><span class="es">Tu casa ideal</span></a><br><a href="#payment"><span class="en">Payment Finder</span><span class="es">Calculadora</span></a><br><a href="#lots"><span class="en">Lot map</span><span class="es">Mapa de lotes</span></a></div>
+  <div><b style="color:#fff"><span class="en">Explore</span><span class="es">Explorar</span></b><br><a href="#match"><span class="en">Home match</span><span class="es">Tu casa ideal</span></a><br><a href="#why"><span class="en">Why Wellspring</span><span class="es">Por qué Wellspring</span></a><br><a href="#inside"><span class="en">Step inside</span><span class="es">Entra a la casa</span></a><br><a href="#payment"><span class="en">Payment Finder</span><span class="es">Calculadora</span></a><br><a href="#lots"><span class="en">Lot map</span><span class="es">Mapa de lotes</span></a><br><a href="#tours"><span class="en">Homes &amp; tours</span><span class="es">Casas y tours</span></a></div>
   <div><b style="color:#fff"><span class="en">Community</span><span class="es">Comunidad</span></b><br><a href="#portal"><span class="en">Buyer portal</span><span class="es">Portal</span></a><br><a href="#neighbors"><span class="en">Neighbors &amp; storage</span><span class="es">Vecinos y storage</span></a><br><a href="#instagram">Instagram</a><br><span><span class="en">HOA $80/month</span><span class="es">HOA $80/mes</span></span></div>
 </div></footer>
 
@@ -933,61 +923,24 @@ const XS=[[.30,.30,'R-49 vented attic','Ático ventilado R-49','R-49 insulation 
  [.20,.60,'Garage: heat pump water heater + EV 240V','Garaje: calentador con bomba de calor + EV 240V','Heat pump water heater and a 240 V circuit for your electric car; pre-wired for solar.','Calentador de agua con bomba de calor y circuito de 240 V para tu auto eléctrico; listo para solar.'],
  [.47,.77,'Post-tensioned slab','Losa postensada','Built on conditioned soil to control movement in expansive clay.','Sobre suelo acondicionado para controlar el movimiento de la arcilla expansiva.'],
  [.89,.70,'Native prairie + drip','Pradera nativa + goteo','Native landscaping on drip irrigation uses less water.','Paisajismo nativo con riego por goteo que usa menos agua.']];
-const SEC={
- eco:{x0:190,x1:770,g:.30,top:150,mid:268,roof:'shed',L1:[['Garage','Garaje',.30],['Kitchen & dining','Cocina y comedor',.36],['Living','Sala',.34]],L2:[['Primary suite','Suite principal',.40],['Bath','Baño',.14],['Bedroom 2','Hab. 2',.23],['Bedroom 3','Hab. 3',.23]],st:.42},
- mid:{x0:160,x1:800,g:.27,top:138,mid:262,roof:'split',L1:[['Garage','Garaje',.27],['Study','Estudio',.18],['Kitchen','Cocina',.25],['Family','Familia',.30]],L2:[['Primary suite','Suite principal',.30],['Bed 2','Hab. 2',.17],['Bed 3','Hab. 3',.17],['Flex hall','Pasillo flex',.16],['Bed 4','Hab. 4',.20]],st:.50},
- pre:{x0:150,x1:840,g:.24,top:120,mid:256,roof:'gable',L1:[['Garage','Garaje',.24],['Guest suite','Suite huésped',.22],['Kitchen','Cocina',.24],['Family','Familia',.30]],L2:[['Primary suite','Suite principal',.26],['Bed 2','Hab. 2',.15],['Bed 3','Hab. 3',.15],['Loft','Loft',.18],['Bed 4','Hab. 4',.26]],st:.55}};
-function sec(k){const P=SEC[k],h=H[k],x0=P.x0,x1=P.x1,W=x1-x0,G=385,T=P.top,M=P.mid,ln='#cfe6ff',acc='#f4c9cc',gd='#e7b04a';
- let s=`<defs><pattern id="gr" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#1d4a78" stroke-width="1"/></pattern></defs><rect width="1000" height="438" fill="#0d2a4a"/><rect width="1000" height="438" fill="url(#gr)"/>`;
- s+=`<text x="22" y="104" fill="#fff" font-family="Fraunces,serif" font-size="22" font-weight="650">${h[lang]}</text><text x="22" y="126" fill="#9cc7f0" font-family="Inter" font-size="13">${h.sf.toLocaleString('en-US')} sf</text><text x="22" y="144" fill="#9cc7f0" font-family="Inter" font-size="13">${h.bd} ${L('bd','hab')} / ${h.ba} ${L('ba','baños')}</text>`;
- // ground + soil
- s+=`<path d="M0 ${G}H1000" stroke="${ln}" stroke-width="2"/>`;for(let x=0;x<1000;x+=18)s+=`<path d="M${x} ${G+4}l-10 12" stroke="#3d6c9a" stroke-width="1.5"/>`;
- // slab with tendons
- s+=`<rect x="${x0-12}" y="${G-6}" width="${W+24}" height="14" fill="#1f4f80" stroke="${ln}" stroke-width="1.5"/><path d="M${x0-6} ${G+1}H${x1+6}" stroke="${gd}" stroke-width="2" stroke-dasharray="10 6"/>`;
- // roof
- let roof,att;
- if(P.roof==='shed'){roof=`M${x0-24} ${T+6}L${x1+26} ${T-56}`;att=`M${x0} ${T}L${x1} ${T-50}`}
- else if(P.roof==='split'){const xm=x0+W*.52;roof=`M${x0-22} ${T-8}L${xm+10} ${T-46}M${xm-14} ${T-10}L${x1+24} ${T-62}`;att=`M${x0} ${T}L${xm} ${T-34}M${xm} ${T}L${x1} ${T-50}`}
- else{const xm=x0+W*.58;roof=`M${x0-24} ${T+4}L${xm} ${T-74}L${x1+24} ${T+4}`;att=`M${x0} ${T}L${xm} ${T-66}L${x1} ${T}`}
- s+=`<path d="${roof}" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`;
- // attic insulation (zigzag) along ceiling
- let z=`M${x0} ${T-4}`;for(let x=x0;x<x1;x+=12)z+=`l6 -8l6 8`;s+=`<path d="${z}" fill="none" stroke="${acc}" stroke-width="2"/>`;
- // walls + floors
- s+=`<rect x="${x0}" y="${T}" width="${W}" height="${G-6-T}" fill="rgba(127,209,255,.06)" stroke="#fff" stroke-width="3"/><path d="M${x0} ${M}H${x1}" stroke="#fff" stroke-width="3"/>`;
- // wall insulation hatch (R-19) on exterior walls
- for(let y=T+8;y<G-12;y+=10)s+=`<path d="M${x0+2} ${y}l6 5M${x1-8} ${y}l6 5" stroke="${acc}" stroke-width="1.3"/>`;
- let win1=null;const rooms=(arr,yt,yb,up)=>{let x=x0;arr.forEach((r,i)=>{const w=W*r[2];if(i)s+=`<path d="M${x} ${yt}V${yb}" stroke="${ln}" stroke-width="1.6"/>`;const ok=up?w>=W*.15:(i>0&&!/^Kitchen/.test(r[0]));if(ok){const ww=Math.min(56,w*.5),wx=x+w/2-ww/2,wy=yt+40;s+=`<rect x="${wx}" y="${wy}" width="${ww}" height="36" fill="#7fd1ff" fill-opacity=".35" stroke="#7fd1ff" stroke-width="2"/>`;if(up&&!win1)win1=[wx+ww/2,wy+18]}s+=`<text x="${x+w/2}" y="${yt+24}" text-anchor="middle" fill="#e6f4ff" font-family="Inter" font-size="${w<90?12:14}" font-weight="700">${lang==='es'?r[1]:r[0]}</text>`;x+=w})};
- rooms(P.L1,M,G-6,0);rooms(P.L2,T,M,1);
- // stairs
- const sx=x0+W*P.st;let st=`M${sx} ${G-6}`;for(let i=0;i<7;i++)st+=`h12v-${(G-6-M)/7}`;s+=`<path d="${st}" fill="none" stroke="${ln}" stroke-width="1.6"/>`;
- // garage: car, HPWH, EV charger
- const gx=x0+10,gw=W*P.g-20;s+=`<path d="M${gx+gw*.12} ${G-14}h${gw*.76}l-6 -26h-${gw*.2}l-14 -18h-${gw*.26}l-16 18h-${gw*.14}z" fill="none" stroke="${ln}" stroke-width="2"/><circle cx="${gx+gw*.28}" cy="${G-14}" r="9" fill="#0d2a4a" stroke="${ln}" stroke-width="2"/><circle cx="${gx+gw*.72}" cy="${G-14}" r="9" fill="#0d2a4a" stroke="${ln}" stroke-width="2"/>`;
- s+=`<rect x="${gx}" y="${G-78}" width="22" height="66" rx="8" fill="none" stroke="${gd}" stroke-width="2.5"/><rect x="${gx+gw-8}" y="${G-74}" width="12" height="18" rx="2" fill="${gd}"/><path d="M${gx+gw-2} ${G-56}q-12 20 -30 26" stroke="${gd}" stroke-width="2" fill="none"/>`;
- // heat pump outside
- const hx=x1+22;s+=`<rect x="${hx}" y="${G-46}" width="52" height="40" rx="4" fill="none" stroke="${gd}" stroke-width="2.5"/><circle cx="${hx+26}" cy="${G-26}" r="13" fill="none" stroke="${gd}" stroke-width="2"/><path d="M${hx} ${G-30}H${x1}" stroke="${gd}" stroke-width="2"/>`;
- // native prairie
- for(let i=0;i<9;i++){const px=Math.max(905,x1+84)+i*8;s+=`<path d="M${px} ${G}q${i%2?-6:6} -22 ${i%2?-2:4} -${28+(i*7)%16}" stroke="#7fd39a" stroke-width="2" fill="none"/>`}
- s+=`<path d="M880 ${G+10}H990" stroke="#7fd39a" stroke-width="1.5" stroke-dasharray="3 5"/>`;
- const pts=[[x0+W*.35,T-14],[x0+W*.7,(P.roof==='gable'?T-70:T-48)],win1,[hx+26,G-60],[gx+gw*.55,G-58],[x0+W*.62,G+12],[935,G-40]];
- return {svg:s,pts:pts.map(p=>[p[0]/1000,p[1]/438])}}
-
-let xk='eco',xon=-1,XP=[],xroom=0;
+const FLOORS={eco:[['Garage · Kitchen & dining · Living','Garaje · Cocina y comedor · Sala'],['Primary suite · Bath · Bedroom 2 · Bedroom 3','Suite principal · Baño · Habitación 2 · Habitación 3']],
+ mid:[['Garage · Study · Kitchen · Family room','Garaje · Estudio · Cocina · Sala familiar'],['Primary suite · Bedroom 2 · Bedroom 3 · Flex hall · Bedroom 4','Suite principal · Habitación 2 · Habitación 3 · Pasillo flexible · Habitación 4']],
+ pre:[['Garage · Guest suite · Kitchen · Family room','Garaje · Suite de huéspedes · Cocina · Sala familiar'],['Primary suite · Bedroom 2 · Bedroom 3 · Loft · Bedroom 4','Suite principal · Habitación 2 · Habitación 3 · Loft · Habitación 4']]};
+let xk='eco',xon=-1,xroom=0;
 const ROOMS={eco:[['img/int_eco_k.jpg','Kitchen & living','Cocina y sala'],['img/int_eco_b.jpg','Primary suite','Suite principal'],['img/eco_patio.jpg','Covered terrace','Terraza techada'],['img/eco_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
  mid:[['img/int_mid_k.jpg','Kitchen & dining for six','Cocina y comedor para seis'],['img/mid_study.jpg','Study for remote work','Estudio para teletrabajo'],['img/mid_primary.jpg','Primary suite with tub','Suite principal con bañera'],['img/mid_patio.jpg','Family patio','Patio familiar'],['img/mid_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
  pre:[['img/int_pre_l.jpg','Great room & fireplace','Gran salón con chimenea'],['img/int_pre_d.jpg','Dining for eight','Comedor para ocho'],['img/pre_guest.jpg','First-floor guest suite','Suite de huéspedes en planta baja'],['img/pre_primary.jpg','Primary suite','Suite principal'],['img/pre_patio.jpg','Pergola patio','Patio con pérgola'],['img/pre_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']]};
 function renderX(){
- $('#xtabs').innerHTML=$('#xtabs2').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${xk===k}">${H[k][lang]}</button>`).join('');
- const h=H[xk];$('#xbase').src=$('#xbase2').src=h.img;
+ $('#xtabs').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${xk===k}">${H[k][lang]}</button>`).join('');
+ const h=H[xk];$('#xbase').src=h.img;
  $('#xsum').innerHTML=`<span><b>${h.sf.toLocaleString('en-US')} sf</b></span><span><b>${h.bd}</b> ${L('beds','hab.')} · <b>${h.ba}</b> ${L('baths','baños')}</span><span><b>2</b> ${L('stories','plantas')}</span><span>${L('From','Desde')} <b>${money(h.price)}</b></span><span>HERS <b>55</b> · ENERGY STAR v3.2</span>`;
- const S=sec(xk);XP=S.pts;$('#xsec').innerHTML=S.svg;
+ $('#xfl').innerHTML=FLOORS[xk].map((f,i)=>`<div><b>${i?L('Second floor','Planta alta'):L('First floor','Planta baja')}</b><span>${f[lang==='es'?1:0]}</span></div>`).join('');
  const R=ROOMS[xk][Math.min(xroom,ROOMS[xk].length-1)];$('#xroom').src=R[0];$('#xroom').alt=lang==='es'?R[2]:R[1];
- $('#xhs').innerHTML=XP.map((p,i)=>`<span class="hs${xon===i?' on':''}" style="left:${p[0]*100}%;top:${p[1]*100}%">${i+1}</span>`).join('');
  $('#rooms').innerHTML=ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${r[0]}" alt="">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('AI concept images · final renders by our architects coming soon','Imágenes conceptuales con IA · pronto los renders finales de nuestros arquitectos')}</span>`;
  $('#xspec').innerHTML=XS.map((p,i)=>`<button data-i="${i}" class="${xon===i?'on':''}"><i>${i+1}</i><div><b>${lang==='es'?p[3]:p[2]}</b><span>${lang==='es'?p[5]:p[4]}</span></div><span class="go">${L('Learn more','Ver más')} →</span></button>`).join('')+`<button data-i="7"><i>✓</i><div><b>${L('Same quality in all 3 homes','Misma calidad en las 3 casas')}</b><span>${L('Brick front facade, fiber cement sides, granite countertops and low-flow fixtures.','Fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo.')}</span></div></button>`;
 }
-['#xtabs','#xtabs2'].forEach(t=>$(t).addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;xroom=0;renderX()}}));
+$('#xtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;xroom=0;renderX()}});
 $('#rooms').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xroom=+b.dataset.r;renderX();setX(18)}});
-$('#xspec').addEventListener('mouseover',e=>{const b=e.target.closest('[data-i]');if(b&&+b.dataset.i!==xon){xon=+b.dataset.i;document.querySelectorAll('#xhs .hs').forEach((h,i)=>h.classList.toggle('on',i===xon))}});
 $('#xspec').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)specDlg(+b.dataset.i)});
 function revealer(xr,xh){let drag=false,v=50;
  const setX=n=>{v=Math.max(0,Math.min(100,n));xr.style.setProperty('--x',v+'%');xh.setAttribute('aria-valuenow',Math.round(v))};
@@ -996,7 +949,7 @@ function revealer(xr,xh){let drag=false,v=50;
  xh.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){setX(v-5);e.preventDefault()}if(e.key==='ArrowRight'){setX(v+5);e.preventDefault()}});
  if(!RM){const xo=new IntersectionObserver(es=>{if(es[0].isIntersecting){xo.disconnect();const t0=performance.now();const a=now=>{const k=Math.min(1,(now-t0)/1800);setX(50+40*Math.sin(k*Math.PI*2)*(1-k));if(k<1&&!drag)requestAnimationFrame(a)};requestAnimationFrame(a)}},{threshold:.5});xo.observe(xr)}
  return setX}
-const setX=revealer($('#xr'),$('#xh'));revealer($('#xr2'),$('#xh2'));
+const setX=revealer($('#xr'),$('#xh'));
 
 /* lot map on the team's site plan (image coordinates) */
 const lots=[];
@@ -1050,7 +1003,7 @@ function setVB(){$('#map').setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.
 function zoom(f,cx,cy){const nw=Math.min(VB0.w,Math.max(VB0.w/4,vb.w*f)),nh=nw*VB0.h/VB0.w;cx=cx??vb.x+vb.w/2;cy=cy??vb.y+vb.h/2;
  vb={x:cx-(cx-vb.x)*nw/vb.w,y:cy-(cy-vb.y)*nh/vb.h,w:nw,h:nh};clampVB();setVB()}
 function clampVB(){vb.x=Math.min(VB0.x+VB0.w-vb.w,Math.max(VB0.x,vb.x));vb.y=Math.min(VB0.y+VB0.h-vb.h,Math.max(VB0.y,vb.y))}
-let tm=9,view='type',filt=null,sel=null,playing=null;
+let tm=9,view='status',filt=null,sel=null,playing=null;
 function drawMap(){
  const svg=$('#map');
  let g=`<image href="img/siteplan_hd.jpg" x="1.5" y="12.7" width="1181.8" height="1060.6" preserveAspectRatio="none"/>
@@ -1110,7 +1063,7 @@ function renderTL(){
  $('#pbars').innerHTML=[1,2,3].map(p=>{const ls=lots.filter(l=>l.ph===p),n=ls.length,k=x=>ls.filter(l=>stat(l,tm)===x).length;const h=k('home'),b=k('build')+k('model'),a=k('av');
   return `<div><b>${L('Phase','Fase')} ${p}</b> · ${tm<REL[p]?L('opens','abre')+' '+mname(REL[p]):Math.round((h+b)/n*100)+'% '+L('sold','vendido')}<div class="tr"><i style="width:${h/n*100}%;background:${ST.home.c}"></i><i style="width:${b/n*100}%;background:${ST.build.c}"></i><i style="width:${a/n*100}%;background:${ST.av.c}"></i></div></div>`}).join('');
 }
-function renderViews(){$('#views').innerHTML=[['type',L('Home types','Tipos de casa')],['phase',L('Phases','Fases')],['status','▶ '+L('Sales over time','Ventas en el tiempo')]].map(([k,t])=>`<button data-v="${k}" aria-pressed="${view===k}">${t}</button>`).join('')}
+function renderViews(){$('#views').innerHTML=[['status',L('Sales over time','Ventas en el tiempo')],['phase',L('Phases','Fases')],['type',L('Home types','Tipos de casa')]].map(([k,t])=>`<button data-v="${k}" aria-pressed="${view===k}">${t}</button>`).join('')}
 function renderMap(){renderViews();renderTL();drawMap();renderKey();renderPlaces();if(selAm!==null)amInfo(selAm);else lotInfo()}
 function renderTools(){renderKey()}
 function setTm(v){tm=v;if(view!=='status'){view='status';filt=null;renderViews()}$('#tlR').value=v;renderTL();drawMap();renderKey();lotInfo()}
@@ -1159,7 +1112,7 @@ const AM=[['img/center_r.jpg','a','Service center, pools & courts','Centro de se
  ['img/play_r.jpg','c','Playground & sports courts','Parque infantil y canchas','Basketball, pickleball and a nature playground.','Baloncesto, pickleball y un parque natural.','Recreation','Recreación'],
  ['img/lake.jpg','d','Lake trail','Sendero del lago','A loop trail through native gardens.','Un sendero entre jardines nativos.','Trails','Senderos'],
  ['img/street_r.jpg','e','Tree-lined streets','Calles arboladas','Sidewalks connect every home to trails and services.','Aceras que conectan cada casa con senderos y servicios.','Neighborhood','Vecindario'],
- ['img/int_pre_l.jpg','','Bright, open interiors','Interiores abiertos y luminosos','Open kitchens and flexible living areas. Concept image.','Cocinas abiertas y áreas flexibles. Imagen conceptual.','Homes','Casas'],
+ ['img/int_pre_l.jpg','','Bright interiors','Interiores luminosos','Open kitchens and flexible living areas. Concept image.','Cocinas abiertas y áreas flexibles. Imagen conceptual.','Homes','Casas'],
  ['img/spec_6.jpg','','Native gardens','Jardines nativos','Drought-tolerant yards on drip irrigation. Concept image.','Jardines resistentes a la sequía con riego por goteo. Imagen conceptual.','Landscaping','Paisajismo']];
 function renderAmen(){$('#life').innerHTML=AM.map(a=>`<figure class="${a[1]} rv"><img src="${a[0]}" alt="" loading="lazy"${a[0].includes('/c_')?' class="cc"':''}><span class="tg">${lang==='es'?a[7]:a[6]}</span><figcaption><b>${lang==='es'?a[3]:a[2]}</b><span>${lang==='es'?a[5]:a[4]}</span></figcaption></figure>`).join('');watch()}
 
@@ -1321,7 +1274,7 @@ setLang(lang);
 
 /* scrollspy: highlight the section you are reading */
 (()=>{const links=[...document.querySelectorAll('nav.links a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
- const extra={inside:'tours','life-sec':'why'};const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const id=extra[e.target.id]||e.target.id;const a=map.get(id);links.forEach(l=>l.classList.toggle('on',l===a));if(a&&innerWidth<=1200){const n=a.parentElement;n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}})},{rootMargin:'-45% 0px -50% 0px'});
+ const extra={'life-sec':'tours'};const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const id=extra[e.target.id]||e.target.id;const a=map.get(id);links.forEach(l=>l.classList.toggle('on',l===a));if(a&&innerWidth<=1200){const n=a.parentElement;n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}})},{rootMargin:'-45% 0px -50% 0px'});
  document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));})();
 </script>
 </body>
