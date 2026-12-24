@@ -130,8 +130,9 @@ nav.links a:hover{background:var(--blush);color:var(--red)}
 .bx p{color:var(--mute);margin:0;font-size:14.5px}
 .bx.dk{background:var(--red);color:#fff}.bx.dk svg{color:var(--pink)}.bx.dk p{color:#f3d6d8}
 .bx.im{background:#000 center/cover;color:#fff;justify-content:flex-end}
-.bx.im::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(30,6,8,.85))}
+.bx.im::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(30,6,8,.15),rgba(30,6,8,.55) 40%,rgba(30,6,8,.92))}
 .bx.im>*{position:relative}.bx.im p{color:#f3e3e3}
+.bx.im h3,.bx.im p{text-shadow:0 1px 8px rgba(0,0,0,.5)}
 .bx .num{font:650 44px Fraunces,serif;line-height:1;color:var(--red);margin-bottom:auto}
 .bx.dk .num{color:#fff}
 @media(max-width:560px){.bento{gap:10px}.bx{padding:16px;min-height:170px}.bx h3{font-size:16px}.bx p{font-size:13.5px}.bx .num{font-size:34px}}
@@ -374,6 +375,44 @@ footer .logo{font-size:clamp(28px,4vw,44px);color:#fff;text-shadow:.07em .07em 0
 .fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28);color:#fff}
 .fab svg{width:26px;height:26px}
 dialog{border:0;border-radius:22px;padding:0;max-width:min(460px,92vw);background:#fff;color:var(--ink)}
+dialog.wide{max-width:min(680px,94vw)}
+dialog::backdrop{background:rgba(28,8,10,.55);backdrop-filter:blur(3px)}
+dialog[open]{animation:dlgIn .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlgIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.dx{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--deep);font:700 20px Inter;cursor:pointer;z-index:2;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.dhead{background:var(--deep);color:#fff;padding:26px 26px 22px;position:relative;overflow:hidden}
+.dhead.img{min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;background:#000 center/cover}
+.dhead.img::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,rgba(30,6,8,.9))}
+.dhead>*{position:relative}.dhead small{color:var(--pink);font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.dhead h3{font-size:28px;margin:6px 0 0}.dhead .big{font:650 56px Fraunces,serif;line-height:1;color:#fff}
+.dbody{padding:22px 26px 26px}.dbody p{color:#3d2e30}
+.dgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.dgrid div{background:var(--blush);border-radius:14px;padding:12px 14px;font-size:14px}.dgrid b{display:block;font:650 22px Fraunces,serif;color:var(--red)}
+.why{border-left:3px solid var(--gold);background:#fff8ea;border-radius:0 12px 12px 0;padding:10px 14px;font-size:14.5px;margin:12px 0}
+.why b{color:var(--deep)}
+.hscale{position:relative;height:46px;margin:30px 4px 34px;border-radius:999px;background:linear-gradient(90deg,#2f8a57,#9bc45a 35%,#e7b04a 62%,#d9534f)}
+.hscale .mk{position:absolute;top:-30px;transform:translateX(-50%);font:700 12px Inter;white-space:nowrap;text-align:center;color:var(--ink)}
+.hscale .mk::after{content:"";display:block;width:2px;height:20px;background:var(--ink);margin:3px auto 0}
+.hscale .us{top:auto;bottom:-34px}.hscale .us::after{display:none}.hscale .us::before{content:"";display:block;width:0;height:0;border:8px solid transparent;border-bottom-color:var(--red);margin:0 auto}
+.hscale .us{color:var(--red);font-size:13px}
+.rng{display:grid;gap:6px;margin:12px 0}.rng output{font:650 26px Fraunces,serif;color:var(--red)}
+.chk{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}.chk li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
+.chk li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:800 12px Inter}
+.wbar{display:grid;grid-template-columns:1fr 1fr 8fr;gap:4px;margin:16px 0 6px}.wbar div{border-radius:8px;padding:10px 8px;color:#fff;font:700 13px Inter;text-align:center}
+.bx{cursor:pointer}.bx .plus{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--red);font:700 18px Inter;box-shadow:0 2px 8px rgba(0,0,0,.12);transition:transform .3s}
+.bx:hover .plus{transform:rotate(90deg)}.bx.dk .plus{background:rgba(255,255,255,.2);color:#fff}
+.bx .more{font-size:13px;font-weight:700;color:var(--red);margin-top:6px}.bx.dk .more,.bx.im .more{color:var(--pink)}
+.xmode{display:inline-flex;background:#fff;border-radius:999px;padding:4px;margin-left:auto;box-shadow:0 2px 8px rgba(58,11,16,.08)}
+.xmode button{border:0;background:none;border-radius:999px;padding:0 16px;min-height:38px;font:700 14px Inter;color:var(--red);cursor:pointer}
+.xmode button[aria-pressed=true]{background:var(--red);color:#fff}
+.rooms{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center}
+.rooms button{display:flex;gap:10px;align-items:center;border:2px solid transparent;background:#fff;border-radius:14px;padding:6px 14px 6px 6px;cursor:pointer;font:600 14px Inter;color:var(--ink);box-shadow:0 2px 8px rgba(58,11,16,.06)}
+.rooms button img{width:64px;height:40px;object-fit:cover;border-radius:9px}
+.rooms button[aria-pressed=true]{border-color:var(--red)}
+.rooms .cn{font-size:12.5px;color:var(--mute);margin-left:auto}
+.xspec button{position:relative}.xspec button .go{position:absolute;right:12px;bottom:10px;font-size:12px;font-weight:700;color:var(--red);opacity:0;transition:opacity .2s}
+.xspec button:hover .go,.xspec button:focus-visible .go{opacity:1}
+.ill{display:block;width:100%;height:auto;border-radius:14px;background:#0d2a4a;margin:4px 0 12px}
 dialog::backdrop{background:rgba(30,6,8,.6)}
 @media(max-width:700px){.xr .pl{display:none}}
 
@@ -414,6 +453,12 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 .mticks button.on{background:#fff;color:var(--deep);border-color:#fff}.mticks button.on b{color:var(--red)}
 @media(max-width:760px){.mticks{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mcap{font-size:15px;color:#f3d6d8}.mcap b{color:#fff}
+.pbars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pbars>div{background:rgba(255,255,255,.08);border-radius:12px;padding:8px 10px;font-size:12.5px;color:#f3d6d8}
+.pbars b{color:#fff;font-size:13px}.pbars .tr{height:8px;border-radius:99px;background:rgba(255,255,255,.12);display:flex;overflow:hidden;margin-top:6px}
+.pbars .tr i{display:block;height:100%;transition:width .4s}
+.tnow .pl{display:block;font-size:12px;color:var(--pink);font-weight:700;margin-top:4px}
+.cnt3{display:flex;gap:14px;flex-wrap:wrap;margin-top:2px}.cnt3 span{display:flex;align-items:center;gap:6px;font-size:14px}.cnt3 i{width:12px;height:12px;border-radius:50%;display:inline-block}.cnt3 b{font:650 20px Fraunces,serif;color:#fff}
 .yrs{display:flex;justify-content:space-between;font-size:12px;color:#e3c9cb;margin-top:-4px}
 .mapwrap2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:20px;margin-top:18px}
 @media(max-width:960px){.mapwrap2{grid-template-columns:minmax(0,1fr)}}
@@ -516,7 +561,7 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
       <div class="byba"><span class="en">A community by</span><span class="es">Una comunidad de</span><img src="img/logo_blueamber.png" alt="Blue Amber Development"></div>
     </div>
     <div class="frame">
-      <div class="ph"><img id="heroImg" src="img/aerial.jpg" alt="Aerial render of Wellspring with the lake, courts and homes"></div>
+      <div class="ph"><img id="heroImg" src="img/hero_hd.jpg" alt="Aerial render of Wellspring with the lake, courts and homes"></div>
       <div class="pin" style="top:22%;right:6%"><i></i><span class="en">Lake &amp; trails</span><span class="es">Lago y senderos</span></div>
       <div class="pin" style="top:46%;left:8%"><i></i><span class="en">Service center</span><span class="es">Centro de servicios</span></div>
       <div class="pin" style="top:66%;right:10%"><i></i><span class="en">Courts &amp; playground</span><span class="es">Canchas y juegos</span></div>
@@ -548,17 +593,18 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
 <!-- XRAY -->
 <section class="xray"><div class="w">
   <div class="kick"><span class="en">Behind the walls</span><span class="es">Detrás de las paredes</span></div>
-  <h2><span class="en">X-ray your future home</span><span class="es">Mira tu futura casa en rayos X</span></h2>
-  <p class="lead"><span class="en">Pick a home and drag the red handle. The outside is the real render; the inside is an x-ray of that home's rooms and the systems that keep bills low for decades.</span><span class="es">Elige una casa y arrastra el control rojo. Afuera está el render real; adentro, los rayos X de los cuartos de esa casa y los sistemas que mantienen las facturas bajas por décadas.</span></p>
-  <div class="xtabs" id="xtabs"></div>
+  <h2><span class="en">Step inside your future home</span><span class="es">Entra a tu futura casa</span></h2>
+  <p class="lead"><span class="en">Pick a home and drag the red handle to walk from the street into the rooms. Switch to the x-ray to see the systems that keep bills low for decades.</span><span class="es">Elige una casa y arrastra el control rojo para pasar de la calle a sus espacios. Cambia a rayos X para ver los sistemas que mantienen las facturas bajas por décadas.</span></p>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><div class="xtabs" id="xtabs"></div><div class="xmode" id="xmode" role="group" aria-label="View"><button data-m="room" aria-pressed="true"><span class="en">Rooms</span><span class="es">Espacios</span></button><button data-m="xray" aria-pressed="false"><span class="en">X-ray</span><span class="es">Rayos X</span></button></div></div>
   <div class="xsum" id="xsum"></div>
   <div class="xr2 rv" id="xr">
     <img id="xbase" src="img/eco.jpg" alt="" draggable="false">
-    <div class="in"><svg id="xsec" viewBox="0 0 1000 438" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%" role="img" aria-label="X-ray section of the selected home"></svg><div id="xhs"></div></div>
+    <div class="in"><img id="xroom" src="img/int_eco_k.jpg" alt="" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><svg id="xsec" viewBox="0 0 1000 438" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;display:none" role="img" aria-label="X-ray section of the selected home"></svg><div id="xhs"></div></div>
     <span class="lab" style="left:14px;background:#fff;color:var(--red)"><span class="en">Outside</span><span class="es">Afuera</span></span>
     <span class="lab" style="right:14px;background:var(--red);color:#fff"><span class="en">Inside</span><span class="es">Adentro</span></span>
     <div class="handle" role="slider" tabindex="0" aria-label="Reveal inside" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="xh"><b>⇆</b></div>
   </div>
+  <div class="rooms" id="rooms"></div>
   <div class="xspec" id="xspec"></div>
 </div></section>
 
@@ -599,12 +645,13 @@ dialog::backdrop{background:rgba(30,6,8,.6)}
   </div>
   <div class="views" id="views"></div>
   <div class="tlbox" id="tlbox">
-    <div class="tnow"><button id="tlPlay" aria-label="Play">▶</button><div><small><span class="en">Showing the community in</span><span class="es">Mostrando la comunidad en</span></small><b id="tlO"></b></div></div>
+    <div class="tnow"><button id="tlPlay" aria-label="Play the 2027 to 2031 time-lapse">▶</button><div><small><span class="en">Showing the community in</span><span class="es">Mostrando la comunidad en</span></small><b id="tlO"></b><span class="pl"><span class="en">▶ Press play: 2027 → 2031</span><span class="es">▶ Dale play: 2027 → 2031</span></span></div></div>
     <div class="mtrack">
       <div class="mticks" id="mticks"></div>
       <input type="range" id="tlR" min="0" max="46" value="9" aria-label="Month" style="accent-color:var(--pink)">
       <div class="yrs"><span>2027</span><span>2028</span><span>2029</span><span>2030</span><span>2031</span></div>
       <div class="mcap" id="tlCap" aria-live="polite"></div>
+      <div class="pbars" id="pbars"></div>
     </div>
   </div>
   <div class="mapwrap2">
@@ -831,7 +878,7 @@ function renderQuiz(){
  let k='mid';
  if(qi>=3){const sz=qa[0],wk=qa[1],bg=qa[2];k=(sz===2||wk===2)?'pre':(sz===1||wk===1)?'mid':'eco';const order=['eco','mid','pre'];while(order.indexOf(k)>bg&&order.indexOf(k)>0&&calc(k).total>[3500,4200,1e9][bg])k=order[order.indexOf(k)-1];}
  const h=H[k],c=calc(k),avail=lots.filter(l=>l.t===k&&stat(l,tm)==='av').length;
- $('#qres').innerHTML=qi<3?`<img src="img/aerial2.jpg" alt="" style="object-position:50% 30%"><div class="b"><div class="muted">${L('Your match appears here','Tu casa aparecerá aquí')}</div><div class="big" style="font-size:30px">${L('Economy, Mid-size or Premium?','¿Económica, Mediana o Premium?')}</div><div class="muted">${L('Three homes from $434K, all with ENERGY STAR and the lower ETJ tax rate.','Tres casas desde $434K, todas ENERGY STAR y con la tasa ETJ más baja.')}</div></div>`:
+ $('#qres').innerHTML=qi<3?`<img src="img/match_hd.jpg" alt=""><div class="b"><div class="muted">${L('Your match appears here','Tu casa aparecerá aquí')}</div><div class="big" style="font-size:30px">${L('Economy, Mid-size or Premium?','¿Económica, Mediana o Premium?')}</div><div class="muted">${L('Three homes from $434K, all with ENERGY STAR and the lower ETJ tax rate.','Tres casas desde $434K, todas ENERGY STAR y con la tasa ETJ más baja.')}</div></div>`:
  `<img src="${h.img}" alt="${h[lang]} home render"><div class="b"><div class="muted">${L('Your best match','Tu mejor opción')}</div><h3 style="font-size:30px;margin:0">${h[lang]} · ${h.bd} ${L('bd','hab')} / ${h.ba} ${L('ba','baños')}</h3><div class="big">${money(c.total)}<span style="font-size:18px;color:var(--mute)"> /${L('mo','mes')}</span></div><div class="muted">${h.who[lang]} · ${h.sf.toLocaleString('en-US')} sf · ${L('from','desde')} ${money(h.price)}</div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn" href="#lots" id="qLots">${L('See '+avail+' available lots','Ver '+avail+' lotes disponibles')}</a><a class="btn o" href="#tours">${L('Tour this home','Ver esta casa')}</a></div></div>`;
  const ql=$('#qLots');if(ql)ql.addEventListener('click',()=>{filt=k;renderTools();drawMap()});
 }
@@ -843,13 +890,15 @@ $('#quiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 const BX=[
  {c:'dk',n:'55',en:['HERS target','ENERGY STAR v3.2, verified with blower door and duct tests.'],es:['Meta HERS','ENERGY STAR v3.2, verificada con blower door y pruebas de ductos.']},
  {i:'<path d="M12 2l3 6 6.5 1-4.7 4.6 1.1 6.4L12 17l-5.9 3 1.1-6.4L2.5 9 9 8z"/>',en:['ICC 700 NGBS Silver','Third-party green certification for every home.'],es:['ICC 700 NGBS Silver','Certificación verde de terceros en cada casa.']},
- {c:'im',img:'img/center_r.jpg',en:['Private lake & trails','Walk the loop, fish the pond, meet neighbors at the pavilion.'],es:['Lago privado y senderos','Camina el circuito, pesca y conoce a tus vecinos en el pabellón.']},
+ {c:'im',img:'img/lake.jpg',en:['Private lake & trails','Walk the loop, fish the pond, meet neighbors at the pavilion.'],es:['Lago privado y senderos','Camina el circuito, pesca y conoce a tus vecinos en el pabellón.']},
  {i:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',en:['All-electric','Heat pump HVAC and water heating: one predictable bill.'],es:['Totalmente eléctrica','Bomba de calor para clima y agua: una sola factura predecible.']},
  {i:'<rect x="3" y="9" width="14" height="8" rx="2"/><path d="M6 17v2M14 17v2M17 12h2a2 2 0 0 1 2 2v1M7 9l2-4h4l2 4"/>',en:['EV-ready','NEMA 14-50 outlet in every garage.'],es:['Listo para auto eléctrico','Toma NEMA 14-50 en cada garaje.']},
  {c:'im',img:'img/cafe_r.jpg',en:['Walkable service center','Café, market, pharmacy and primary care inside the community.'],es:['Centro de servicios a pie','Café, mercado, farmacia y atención primaria dentro de la comunidad.']},
  {i:'<path d="M12 22V12M12 12c0-5 4-8 8-8 0 5-3 8-8 8zM12 15c0-4-3-6-7-6 0 4 3 6 7 6z"/>',en:['Native landscaping','Drought-tolerant yards that need less water and mowing.'],es:['Paisajismo nativo','Jardines resistentes a la sequía, con menos agua y corte.']},
  {c:'dk',n:'1-2-10',en:['Year warranty','Workmanship, systems and structure, with Wylie ISD schools.'],es:['Años de garantía','Mano de obra, sistemas y estructura, con escuelas de Wylie ISD.']}];
-function renderBento(){$('#bento').innerHTML=BX.map(b=>{const t=b[lang];return `<div class="bx rv ${b.c||''}"${b.img?` style="background-image:url(${b.img})"`:''}>${b.n?`<div class="num">${b.n}</div>`:''}${b.i?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">${b.i}</svg>`:''}<h3>${t[0]}</h3><p>${t[1]}</p></div>`}).join('');watch()}
+function renderBento(){$('#bento').innerHTML=BX.map((b,bi)=>{const t=b[lang];return `<div class="bx rv ${b.c||''}" role="button" tabindex="0" data-b="${bi}" aria-label="${t[0]}: ${L('learn more','ver más')}"${b.img?` style="background-image:url(${b.img})"`:''}><span class="plus" aria-hidden="true">+</span>${b.n?`<div class="num">${b.n}</div>`:''}${b.i?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">${b.i}</svg>`:''}<h3>${t[0]}</h3><p>${t[1]}</p><span class="more">${L('Tap to learn more','Toca para ver más')} →</span></div>`}).join('');watch()}
+$('#bento').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(b)bentoDlg(+b.dataset.b)});
+$('#bento').addEventListener('keydown',e=>{const b=e.target.closest('[data-b]');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();bentoDlg(+b.dataset.b)}});
 
 /* xray */
 const XS=[[.30,.30,'R-49 vented attic','Ático ventilado R-49','R-49 insulation in the attic and R-19 in the walls.','Aislamiento R-49 en el ático y R-19 en las paredes.'],
@@ -897,18 +946,26 @@ function sec(k){const P=SEC[k],h=H[k],x0=P.x0,x1=P.x1,W=x1-x0,G=385,T=P.top,M=P.
  const pts=[[x0+W*.35,T-14],[x0+W*.7,(P.roof==='gable'?T-70:T-48)],win1,[hx+26,G-60],[gx+gw*.55,G-58],[x0+W*.62,G+12],[935,G-40]];
  return {svg:s,pts:pts.map(p=>[p[0]/1000,p[1]/438])}}
 
-let xk='eco',xon=-1,XP=[];
+let xk='eco',xon=-1,XP=[],xmode='room',xroom=0;
+const ROOMS={eco:[['img/int_eco_k.jpg','Kitchen & living','Cocina y sala'],['img/int_eco_b.jpg','Primary suite','Suite principal']],
+ mid:[['img/int_mid_k.jpg','Kitchen & dining for six','Cocina y comedor para seis'],['img/int_eco_b.jpg','Primary suite','Suite principal']],
+ pre:[['img/int_mid_k.jpg','Kitchen & dining','Cocina y comedor'],['img/int_eco_b.jpg','Primary suite','Suite principal']]};
 function renderX(){
  $('#xtabs').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${xk===k}">${H[k][lang]}</button>`).join('');
  const h=H[xk];$('#xbase').src=h.img;
  $('#xsum').innerHTML=`<span><b>${h.sf.toLocaleString('en-US')} sf</b></span><span><b>${h.bd}</b> ${L('beds','hab.')} · <b>${h.ba}</b> ${L('baths','baños')}</span><span><b>2</b> ${L('stories','plantas')}</span><span>${L('From','Desde')} <b>${money(h.price)}</b></span><span>HERS <b>55</b> · ENERGY STAR v3.2</span>`;
- const S=sec(xk);XP=S.pts;$('#xsec').innerHTML=S.svg;
- $('#xhs').innerHTML=XP.map((p,i)=>`<span class="hs${xon===i?' on':''}" style="left:${p[0]*100}%;top:${p[1]*100}%">${i+1}</span>`).join('');
- $('#xspec').innerHTML=XS.map((p,i)=>`<button data-i="${i}" class="${xon===i?'on':''}"><i>${i+1}</i><div><b>${lang==='es'?p[3]:p[2]}</b><span>${lang==='es'?p[5]:p[4]}</span></div></button>`).join('')+`<button style="cursor:default"><i>✓</i><div><b>${L('Same quality in all 3 homes','Misma calidad en las 3 casas')}</b><span>${L('Brick front facade, fiber cement sides, granite countertops and low-flow fixtures.','Fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo.')}</span></div></button>`;
+ const S=sec(xk);XP=S.pts;$('#xsec').innerHTML=S.svg;const xr=xmode==='xray';
+ $('#xsec').style.display=xr?'':'none';$('#xroom').style.display=xr?'none':'';const R=ROOMS[xk][Math.min(xroom,ROOMS[xk].length-1)];$('#xroom').src=R[0];$('#xroom').alt=lang==='es'?R[2]:R[1];
+ document.querySelectorAll('#xmode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===xmode)));
+ $('#xhs').innerHTML=xr?XP.map((p,i)=>`<span class="hs${xon===i?' on':''}" style="left:${p[0]*100}%;top:${p[1]*100}%">${i+1}</span>`).join(''):'';
+ $('#rooms').innerHTML=xr?'':ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${r[0]}" alt="">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('Concept interiors · final renders by our architects coming soon','Interiores conceptuales · pronto los renders finales de nuestros arquitectos')}</span>`;
+ $('#xspec').innerHTML=XS.map((p,i)=>`<button data-i="${i}" class="${xon===i?'on':''}"><i>${i+1}</i><div><b>${lang==='es'?p[3]:p[2]}</b><span>${lang==='es'?p[5]:p[4]}</span></div><span class="go">${L('Learn more','Ver más')} →</span></button>`).join('')+`<button data-i="7"><i>✓</i><div><b>${L('Same quality in all 3 homes','Misma calidad en las 3 casas')}</b><span>${L('Brick front facade, fiber cement sides, granite countertops and low-flow fixtures.','Fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo.')}</span></div></button>`;
 }
-$('#xtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;renderX()}});
+$('#xtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;xroom=0;renderX()}});
+$('#xmode').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xmode=b.dataset.m;renderX()}});
+$('#rooms').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xroom=+b.dataset.r;renderX();setX(18)}});
 $('#xspec').addEventListener('mouseover',e=>{const b=e.target.closest('[data-i]');if(b&&+b.dataset.i!==xon){xon=+b.dataset.i;document.querySelectorAll('#xhs .hs').forEach((h,i)=>h.classList.toggle('on',i===xon))}});
-$('#xspec').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){xon=+b.dataset.i;setX(Math.min(XP[xon][0]*100-8,30));renderX()}});
+$('#xspec').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)specDlg(+b.dataset.i)});
 let setX;
 {const xr=$('#xr'),xh=$('#xh');let drag=false,v=50;
  setX=n=>{v=Math.max(0,Math.min(100,n));xr.style.setProperty('--x',v+'%');xh.setAttribute('aria-valuenow',Math.round(v))};
@@ -923,13 +980,13 @@ const add=(t,xs,y,w,h,r)=>xs.forEach(x=>lots.push({t,x,y,w,h,r:r||0}));
 const st=(x0,n,d)=>Array.from({length:n},(_,i)=>x0+i*d);
 add('pre',st(175,6,41.6),136,36,48);add('pre',st(175,6,41.6),204,36,48);
 add('pre',st(480,5,41.6),136,36,48);add('pre',st(480,5,41.6),204,36,48);
-add('pre',[706,748,790],146,36,48,-14);add('pre',[706,748,790],212,36,48,-14);
-add('pre',[830,872],118,36,48);add('pre',[830,872],186,36,48);
-lots.push(...st(512,11,33.6).map(y=>({t:'mid',x:160,y,w:50,h:29,r:0})));
-lots.push(...st(508,5,33.6).map(y=>({t:'mid',x:258,y,w:50,h:29,r:0})));
-lots.push(...st(726,5,33.6).map(y=>({t:'mid',x:258,y,w:50,h:29,r:0})));
+[[710.3,160],[750.4,153.1],[791.3,146.8],[720.3,230.5],[760,225],[801.5,218]].forEach(([cx,cy])=>lots.push({t:'pre',x:cx-15.5,y:cy-23.5,w:31,h:47,r:-8}));
+add('pre',[830,872],118,36,48);add('pre',[830,872],191,36,48);
+lots.push(...st(505,11,33.6).map(y=>({t:'mid',x:160,y,w:50,h:30,r:0})));
+lots.push(...st(504,5,33.6).map(y=>({t:'mid',x:258,y,w:50,h:30,r:0})));
+lots.push(...st(719,5,33.6).map(y=>({t:'mid',x:258,y,w:50,h:30,r:0})));
 add('mid',st(186,7,33),300,29,50);add('mid',st(186,7,33),370,29,50);
-add('mid',[474,507,540,573,606,639],300,29,50);add('mid',[474,507,540,573,606,639],370,29,50);
+add('mid',[474,507,540,573,606,639],300,29,50);add('mid',[474,507,540,573,606],370,29,50);add('mid',[684],370,25,50);
 add('mid',[712,745,778],300,29,50);add('mid',[712,745,778],370,29,50);
 add('eco',[442,476,510],470,31,40);add('eco',[598,632,666,700],470,31,40);
 add('eco',[388,422,456,490],528,31,40);add('eco',[564,598,632,666],528,31,40);
@@ -940,10 +997,10 @@ add('eco',st(384,8,34),752,31,40);
 lots.forEach(l=>{
  if(l.t==='mid')l.ph=l.w===50?1:(l.x<460?2:3);
  else if(l.t==='eco')l.ph=l.y===470?3:1;
- else l.ph=l.x<460?2:((l.y===136||l.y===146||l.y===118)?2:3)});
+ else l.ph=l.x<460?2:(l.y<175?2:3)});
 lots.sort((a,b)=>a.ph-b.ph);
 {const cnt={1:0,2:0,3:0};lots.forEach(l=>{cnt[l.ph]++;l.id=l.ph+'-'+String(cnt[l.ph]).padStart(2,'0')})}
-const models=[lots.find(l=>l.t==='mid'&&l.x===258&&l.y===508),lots.find(l=>l.t==='eco'&&l.x===388),lots.find(l=>l.t==='pre'&&l.x===175&&l.y===136)];
+const models=[lots.find(l=>l.t==='mid'&&l.x===258&&l.y===504),lots.find(l=>l.t==='eco'&&l.x===388),lots.find(l=>l.t==='pre'&&l.x===175&&l.y===136)];
 models.forEach(l=>l.model=1);models[2].open=26;models[0].open=13;models[1].open=13;
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const mname=m=>{const a=2+m,y=2027+Math.floor(a/12);return (lang==='es'?MES:MON)[a%12]+' '+y};
@@ -960,8 +1017,8 @@ const AMN=[
  {k:3,pts:[[945,378],[1030,135]],en:'Pools',es:'Piscinas',den:'Two resort-style pools with sun decks, steps from the service center.',des:'Dos piscinas tipo resort con terraza, a pasos del centro de servicios.',img:'img/center_r.jpg'},
  {k:4,pts:[[1022,262],[957,455]],en:'Sports courts',es:'Canchas deportivas',den:'Basketball and pickleball courts.',des:'Canchas de baloncesto y pickleball.',img:'img/play_r.jpg'},
  {k:5,pts:[[762,664],[1005,212]],en:'Nature playgrounds',es:'Parques infantiles',den:'Two playgrounds with wood play structures and shade trees.',des:'Dos parques infantiles con juegos de madera y árboles de sombra.',img:'img/play_r.jpg'},
- {k:6,pts:[[668,362],[562,492]],en:'Pocket parks',es:'Parques de bolsillo',den:'Small green spaces between the homes, so every street has a park nearby.',des:'Pequeñas áreas verdes entre las casas, para que cada calle tenga un parque cerca.',img:'img/street_r.jpg'},
- {k:7,pts:[[905,705]],en:'Linear park & trail',es:'Parque lineal y sendero',den:'Native landscaping and a trail that links every block to the lake.',des:'Paisajismo nativo y un sendero que une cada cuadra con el lago.',img:'img/aerial2.jpg'},
+ {k:6,pts:[[692,318],[562,492]],en:'Pocket parks',es:'Parques de bolsillo',den:'Small green spaces between the homes, so every street has a park nearby.',des:'Pequeñas áreas verdes entre las casas, para que cada calle tenga un parque cerca.',img:'img/street_r.jpg'},
+ {k:7,pts:[[905,705]],en:'Linear park & trail',es:'Parque lineal y sendero',den:'Native landscaping and a trail that links every block to the lake.',des:'Paisajismo nativo y un sendero que une cada cuadra con el lago.',img:'img/hero_hd.jpg'},
  {k:'E',pts:[[132,452],[345,948]],en:'Entrances',es:'Entradas',den:'One entrance from Pecan Drive (west) and one from Parker Road (south).',des:'Una entrada por Pecan Drive (oeste) y otra por Parker Road (sur).',img:'img/street_r.jpg'}];
 let showAm=true,selAm=null;
 const VB0={x:20,y:20,w:1170,h:1050};let vb={...VB0};
@@ -1025,10 +1082,12 @@ function renderTL(){
  $('#tlO').textContent=mname(tm);
  const cur=[...MS_T].reverse().find(x=>x[0]<=tm);
  $('#mticks').innerHTML=MS_T.map(x=>`<button data-m="${x[0]}" class="${x===cur?'on':''}"><b>${mname(x[0])}</b>${lang==='es'?x[3]:x[2]}</button>`).join('');
- const c=counts();$('#tlCap').innerHTML=`<b>${lang==='es'?cur[5]:cur[4]}</b> ${L(`${c.av} lots available, ${c.build} homes being built, ${c.home} families moved in.`,`${c.av} lotes disponibles, ${c.build} casas en obra, ${c.home} familias ya viven aquí.`)}`;
+ const c=counts();$('#tlCap').innerHTML=`<b>${lang==='es'?cur[5]:cur[4]}</b><div class="cnt3"><span><i style="background:${ST.av.c}"></i><b>${c.av}</b>${L('available','disponibles')}</span><span><i style="background:${ST.build.c}"></i><b>${c.build}</b>${L('being built','en obra')}</span><span><i style="background:${ST.home.c};box-shadow:0 0 0 2px #fff"></i><b>${c.home}</b>${L('families moved in','familias viviendo')}</span></div>`;
+ $('#pbars').innerHTML=[1,2,3].map(p=>{const ls=lots.filter(l=>l.ph===p),n=ls.length,k=x=>ls.filter(l=>stat(l,tm)===x).length;const h=k('home'),b=k('build')+k('model'),a=k('av');
+  return `<div><b>${L('Phase','Fase')} ${p}</b> · ${tm<REL[p]?L('opens','abre')+' '+mname(REL[p]):Math.round((h+b)/n*100)+'% '+L('sold','vendido')}<div class="tr"><i style="width:${h/n*100}%;background:${ST.home.c}"></i><i style="width:${b/n*100}%;background:${ST.build.c}"></i><i style="width:${a/n*100}%;background:${ST.av.c}"></i></div></div>`}).join('');
  $('#tlbox').style.display=view==='status'?'':'none';
 }
-function renderViews(){$('#views').innerHTML=[['type',L('Home types','Tipos de casa')],['phase',L('Phases','Fases')],['status',L('Sales over time','Ventas en el tiempo')]].map(([k,t])=>`<button data-v="${k}" aria-pressed="${view===k}">${t}</button>`).join('')}
+function renderViews(){$('#views').innerHTML=[['type',L('Home types','Tipos de casa')],['phase',L('Phases','Fases')],['status','▶ '+L('Time-lapse 2027–2031','Time-lapse 2027–2031')]].map(([k,t])=>`<button data-v="${k}" aria-pressed="${view===k}">${t}</button>`).join('')}
 function renderMap(){renderViews();renderTL();drawMap();renderKey();renderPlaces();if(selAm!==null)amInfo(selAm);else lotInfo()}
 function renderTools(){renderKey()}
 function setTm(v){tm=v;$('#tlR').value=v;renderTL();drawMap();renderKey();lotInfo()}
@@ -1076,15 +1135,15 @@ const AM=[['img/center_r.jpg','a','Service center, pools & courts','Centro de se
  ['img/play_r.jpg','c','Playground & sports courts','Parque infantil y canchas','Basketball, pickleball and a nature playground.','Baloncesto, pickleball y un parque natural.','Recreation','Recreación'],
  ['img/lake.jpg','d','Lake trail','Sendero del lago','A loop trail through native gardens.','Un sendero entre jardines nativos.','Trails','Senderos'],
  ['img/street_r.jpg','e','Tree-lined streets','Calles arboladas','Sidewalks connect every home to trails and services.','Aceras que conectan cada casa con senderos y servicios.','Neighborhood','Vecindario'],
- ['img/interior.jpg','f','Bright interiors','Interiores luminosos','Open kitchens, flexible living areas and native, drip-irrigated yards outside.','Cocinas abiertas, áreas flexibles y jardines nativos con riego por goteo.','Homes','Casas']];
+ ['img/int_mid_k.jpg','f','Bright, open interiors','Interiores abiertos y luminosos','Kitchens made for gathering, with room for the whole family. Concept render.','Cocinas hechas para reunirse, con espacio para toda la familia. Render conceptual.','Homes','Casas']];
 function renderAmen(){$('#life').innerHTML=AM.map(a=>`<figure class="${a[1]} rv"><img src="${a[0]}" alt="" loading="lazy"${a[0].includes('/c_')?' class="cc"':''}><span class="tg">${lang==='es'?a[7]:a[6]}</span><figcaption><b>${lang==='es'?a[3]:a[2]}</b><span>${lang==='es'?a[5]:a[4]}</span></figcaption></figure>`).join('');watch()}
 
 /* instagram */
-const HLs=[['img/eco.jpg','Homes','Casas'],['img/lake.jpg','Lake','Lago'],['img/interior.jpg','Interiors','Interiores'],['img/center_r.jpg','Amenities','Amenidades'],['img/mid.jpg','Slab→Keys','Losa→Llaves'],['img/aerial.jpg','Drone','Dron']];
-const IG=[['img/aerial.jpg','Drone flight: the lake, courts and service center at the heart of Wellspring. #WylieTX','Vuelo de dron: el lago, las canchas y el centro de servicios en el corazón de Wellspring. #WylieTX','r'],
+const HLs=[['img/eco.jpg','Homes','Casas'],['img/lake.jpg','Lake','Lago'],['img/int_eco_b.jpg','Interiors','Interiores'],['img/center_r.jpg','Amenities','Amenidades'],['img/mid.jpg','Slab→Keys','Losa→Llaves'],['img/hero_hd.jpg','Drone','Dron']];
+const IG=[['img/hero_hd.jpg','Drone flight: the lake, courts and service center at the heart of Wellspring. #WylieTX','Vuelo de dron: el lago, las canchas y el centro de servicios en el corazón de Wellspring. #WylieTX','r'],
  [null,'From Slab to Keys · Episode 1','De la Losa a las Llaves · Episodio 1','t'],
  ['img/mid.jpg','Meet the Mid-size: a study for remote work and 4 bedrooms from $520K.','Conoce la Mediana: estudio para trabajo remoto y 4 habitaciones desde $520K.','c'],
- ['img/interior.jpg','Open kitchen with a peninsula: the heart of every home. Which finish would you choose?','Cocina abierta con península: el corazón de cada casa. ¿Qué acabado elegirías?','c'],
+ ['img/int_eco_k.jpg','Open kitchen with a peninsula: the heart of every home. Which finish would you choose?','Cocina abierta con península: el corazón de cada casa. ¿Qué acabado elegirías?','c'],
  ['img/play_r.jpg','Courts and a nature playground, steps from your door.','Canchas y parque infantil a pasos de tu puerta.','i'],
  ['img/pre.jpg','Premium: a first-floor suite so grandparents live with you, not far away.','Premium: suite en planta baja para que los abuelos vivan contigo.','c'],
  ['img/center_r.jpg','Neighbor Nights at the pavilion start with Phase 1. Save the date.','Las Noches de Vecinos en el pabellón empiezan con la Fase 1. Reserva la fecha.','i'],
@@ -1168,7 +1227,49 @@ $('#chatL').addEventListener('click',e=>{e.preventDefault();openDlg(`<h3>${L('Ch
 
 /* dialog */
 const dlg=$('#dlg');
-function openDlg(h){$('#dlgBody').innerHTML=h;try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}
+function openDlg(h,wide){dlg.classList.toggle('wide',!!wide);$('#dlgBody').style.padding=wide?'0':'24px';$('#dlgBody').innerHTML=(wide?`<button class="dx" data-close aria-label="${L('Close','Cerrar')}">×</button>`:'')+h;try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}const r=$('#dlgBody').querySelector('input[type=range]');if(r)r.dispatchEvent(new Event('input',{bubbles:true}))}
+const dh=(k,t,big,img)=>`<div class="dhead${img?' img':''}"${img?` style="background-image:url(${img})"`:''}><small>${k}</small>${big?`<div class="big">${big}</div>`:''}<h3>${t}</h3></div>`;
+const why=t=>`<div class="why"><b>${L('What it means for you:','Qué significa para ti:')}</b> ${t}</div>`;
+const mapBtn=a=>`<a class="btn o" href="#lots" data-close data-am="${a}" style="margin-top:6px">${L('See it on the site plan','Verlo en el site plan')}</a>`;
+function bentoDlg(i){let h='';
+ if(i===0){h=dh(L('Energy rating','Calificación energética'),L('HERS index target','Meta de índice HERS'),'55')+`<div class="dbody"><p>${L('The HERS index is like a miles-per-gallon sticker for homes. A certified rater tests each home with a blower door and duct test. Lower is better.','El índice HERS es como la etiqueta de consumo de un carro, pero para casas. Un evaluador certificado prueba cada casa con blower door y prueba de ductos. Más bajo es mejor.')}</p>
+ <div class="hscale"><span class="mk" style="left:0%">0<br><small>${L('Net zero','Cero neto')}</small></span><span class="mk" style="left:66.6%">100<br><small>${L('New home to code','Casa nueva a código')}</small></span><span class="mk" style="left:86.6%">130<br><small>${L('Typical resale','Usada típica')}</small></span><span class="mk us" style="left:36.6%">Wellspring 55</span></div>
+ <div class="rng"><label for="hb">${L('Your current monthly energy bill','Tu factura mensual de energía actual')}: <b id="hbv"></b></label><input id="hb" type="range" min="120" max="400" step="10" value="220" style="accent-color:var(--red)"><div>${L('A HERS 55 home uses about 45% less energy than a standard new home. Estimated savings:','Una casa HERS 55 usa cerca de 45% menos energía que una casa nueva estándar. Ahorro estimado:')} <output id="hbo"></output> ${L('per year','al año')}</div></div>
+ ${why(L('Lower bills every month, and a certified number you can show an appraiser or a future buyer.','Facturas más bajas cada mes y un número certificado que puedes mostrar a un tasador o a un futuro comprador.'))}<p class="demo">${L('Estimate for comparison only; actual use depends on the household.','Estimado solo para comparar; el consumo real depende de cada familia.')}</p></div>`}
+ if(i===1){h=dh(L('Green certification','Certificación verde'),'ICC 700 NGBS Silver')+`<div class="dbody"><p>${L('The National Green Building Standard is checked by an independent verifier on every home, in six areas:','El National Green Building Standard lo revisa un verificador independiente en cada casa, en seis áreas:')}</p><ul class="chk">
+ <li>${L('Energy efficiency: ENERGY STAR v3.2 and HERS 55','Eficiencia energética: ENERGY STAR v3.2 y HERS 55')}</li><li>${L('Water efficiency: low-flow fixtures and drip irrigation','Eficiencia de agua: grifería de bajo consumo y riego por goteo')}</li><li>${L('Indoor air: fresh-air ventilation and MERV-13 filters','Aire interior: ventilación con aire fresco y filtros MERV-13')}</li><li>${L('Resource efficiency: durable materials and less job-site waste','Uso de recursos: materiales durables y menos desperdicio en obra')}</li><li>${L('Site design: native plants, trees and stormwater control','Diseño del sitio: plantas nativas, árboles y control pluvial')}</li><li>${L('Owner education: a home manual and walk-through at closing','Educación del dueño: manual de la casa y recorrido al cierre')}</li></ul>${why(L('Proof from a third party, not just a promise from the builder.','Prueba de un tercero, no solo una promesa del constructor.'))}</div>`}
+ if(i===2){h=dh(L('Amenity','Amenidad'),L('Private lake & trails','Lago privado y senderos'),'','img/lake.jpg')+`<div class="dbody"><div class="dgrid"><div><b>${L('3 min','3 min')}</b>${L('average walk from your door to the lake','caminata promedio de tu puerta al lago')}</div><div><b>2</b>${L('pools next to the service center','piscinas junto al centro de servicios')}</div><div><b>2</b>${L('playgrounds and sports courts','parques infantiles y canchas')}</div><div><b>${L('Loop','Circuito')}</b>${L('trail through native gardens','sendero entre jardines nativos')}</div></div>${why(L('Your weekend plan is a short walk away, with no car and no club fees beyond the $80/month HOA.','Tu plan de fin de semana está a una caminata, sin carro y sin cuotas extra más allá del HOA de $80/mes.'))}${mapBtn(0)}</div>`}
+ if(i===3){h=dh(L('No gas line','Sin línea de gas'),L('All-electric homes','Casas totalmente eléctricas'))+`<div class="dbody"><p>${L('Heat pumps move heat instead of burning fuel to make it, so they deliver about 2 to 3 units of heating or cooling for every unit of electricity.','Las bombas de calor mueven el calor en vez de quemar combustible para producirlo, así que entregan cerca de 2 a 3 unidades de clima por cada unidad de electricidad.')}</p><ul class="chk"><li>${L('One utility bill instead of two','Una sola factura en vez de dos')}</li><li>${L('No combustion inside the home: cleaner indoor air','Sin combustión dentro de la casa: aire interior más limpio')}</li><li>${L('Ready for rooftop solar when you want it','Lista para paneles solares cuando quieras')}</li></ul>${why(L('A simpler, more predictable monthly budget.','Un presupuesto mensual más simple y predecible.'))}</div>`}
+ if(i===4){h=dh(L('Every garage','Cada garaje'),L('EV-ready: NEMA 14-50 outlet','Listo para auto eléctrico: toma NEMA 14-50'))+`<div class="dbody"><p>${L('A 240-volt outlet lets you charge at Level 2 overnight, several times faster than a normal wall outlet.','Una toma de 240 voltios permite cargar en Nivel 2 durante la noche, varias veces más rápido que un enchufe normal.')}</p><div class="rng"><label for="evh">${L('Hours plugged in overnight','Horas conectado en la noche')}: <b id="evhv"></b></label><input id="evh" type="range" min="2" max="10" value="8" style="accent-color:var(--red)"><div>${L('Range added, about','Autonomía agregada, cerca de')} <output id="evo"></output> ${L('miles','millas')}</div></div>${why(L('Wake up with a full battery. No adapter, no electrician visit after you move in.','Despierta con la batería llena. Sin adaptadores ni electricista después de mudarte.'))}<p class="demo">${L('Estimate: about 25 miles of range per hour; depends on the car.','Estimado: unas 25 millas de autonomía por hora; depende del carro.')}</p></div>`}
+ if(i===5){h=dh(L('Inside the community','Dentro de la comunidad'),L('Walkable service center','Centro de servicios a pie'),'','img/cafe_r.jpg')+`<div class="dbody"><div class="dgrid"><div><b>${L('Café','Café')}</b>${L('and neighborhood market on the water','y mercado de barrio junto al agua')}</div><div><b>${L('Clinic','Clínica')}</b>${L('pharmacy and primary care','farmacia y atención primaria')}</div><div><b>${L('Flex','Flex')}</b>${L('offices for remote workers','oficinas para trabajo remoto')}</div><div><b>HOA</b>${L('office and community events','oficina y eventos comunitarios')}</div></div>${why(L('Coffee, a prescription or a quiet desk without getting in the car.','Café, una receta o un escritorio tranquilo sin subirte al carro.'))}${mapBtn(1)}</div>`}
+ if(i===6){h=dh(L('Landscaping','Paisajismo'),L('Native and adapted plants','Plantas nativas y adaptadas'))+`<div class="dbody"><p>${L('The team chose species that handle North Texas heat, drought and clay soil:','El equipo eligió especies que aguantan el calor, la sequía y el suelo arcilloso del norte de Texas:')}</p><div class="dgrid"><div><b>${L('Shade','Sombra')}</b>Bur oak · Cedar elm · Chinkapin oak</div><div><b>${L('Evergreen','Perennes')}</b>Eastern red cedar · Yaupon holly · Wax myrtle</div><div><b>${L('Color','Color')}</b>Crape myrtle · Redbud · Lantana</div><div><b>${L('Grasses','Pastos')}</b>${L('Native prairie grasses','Pastos de pradera nativa')}</div></div>${why(L('Less watering and mowing, more shade, and yards that stay green in August.','Menos riego y corte, más sombra y jardines que siguen verdes en agosto.'))}</div>`}
+ if(i===7){h=dh(L('Peace of mind','Tranquilidad'),L('1-2-10 year warranty','Garantía 1-2-10 años'),'1-2-10')+`<div class="dbody"><div class="wbar"><div style="background:var(--gold);color:var(--deep)">1</div><div style="background:var(--mid)">2</div><div style="background:var(--red)">10 ${L('years','años')}</div></div><ul class="chk"><li>${L('1 year: workmanship and materials','1 año: mano de obra y materiales')}</li><li>${L('2 years: plumbing, electrical and HVAC systems','2 años: sistemas de plomería, electricidad y clima')}</li><li>${L('10 years: structural elements, including the post-tensioned slab','10 años: estructura, incluida la losa postensada')}</li></ul>${why(L('Requests go through your buyer portal, and Wylie ISD schools come with the address.','Las solicitudes se hacen en tu portal del comprador, y la dirección incluye escuelas de Wylie ISD.'))}</div>`}
+ openDlg(h,1)}
+const ILLf=()=>({
+ 0:`<svg class="ill" viewBox="0 0 600 200"><path d="M40 120L300 30L560 120" fill="none" stroke="#fff" stroke-width="6"/><path d="M80 118H520" stroke="#cfe6ff" stroke-width="3"/>${Array.from({length:36},(_,i)=>`<path d="M${86+i*12} 116l6 -${18+(i%3)*4}l6 ${18+(i%3)*4}" stroke="#f4c9cc" stroke-width="2" fill="none"/>`).join('')}<rect x="80" y="118" width="440" height="70" fill="rgba(127,209,255,.08)" stroke="#fff" stroke-width="3"/><text x="300" y="160" fill="#e6f4ff" font-family="Inter" font-size="16" font-weight="700" text-anchor="middle">R-49 ${L('above the ceiling','sobre el techo')} · R-19 ${L('in the walls','en las paredes')}</text><g fill="#e7b04a"><path d="M300 0v22m-8-8 8 8 8-8" stroke="#e7b04a" stroke-width="3" fill="none"/></g><text x="318" y="16" fill="#e7b04a" font-family="Inter" font-size="13" font-weight="700">${L('Summer heat','Calor de verano')}</text></svg>`,
+ 1:`<svg class="ill" viewBox="0 0 600 200"><path d="M60 170L300 50L540 170" fill="none" stroke="#fff" stroke-width="8"/>${[150,230,330,420].map((x,i)=>`<circle cx="${x}" cy="${40+i*6}" r="${7+i%2*3}" fill="#cfe6ff"/><path d="M${x} ${50+i*6}v${30-i*4}" stroke="#cfe6ff" stroke-dasharray="4 5" stroke-width="2"/>`).join('')}<text x="300" y="190" fill="#e6f4ff" font-family="Inter" font-size="16" font-weight="700" text-anchor="middle">UL 2218 Class 4 · ${L('highest hail rating','máxima resistencia al granizo')}</text></svg>`,
+ 2:`<svg class="ill" viewBox="0 0 600 200"><rect x="250" y="30" width="22" height="150" fill="#7fd1ff" fill-opacity=".35" stroke="#7fd1ff" stroke-width="2"/><rect x="286" y="30" width="22" height="150" fill="#7fd1ff" fill-opacity=".35" stroke="#7fd1ff" stroke-width="2"/><path d="M60 70H245" stroke="#e7b04a" stroke-width="4"/><path d="M245 70L150 120" stroke="#e7b04a" stroke-width="4" stroke-dasharray="8 6"/><path d="M60 120H245M313 120H520" stroke="#fff" stroke-width="3"/><text x="70" y="58" fill="#e7b04a" font-family="Inter" font-size="14" font-weight="700">${L('Heat reflected','Calor reflejado')}</text><text x="330" y="110" fill="#fff" font-family="Inter" font-size="14" font-weight="700">${L('Daylight comes in','Entra la luz')}</text></svg>`,
+ 3:`<svg class="ill" viewBox="0 0 600 200"><rect x="60" y="60" width="140" height="100" rx="10" fill="none" stroke="#e7b04a" stroke-width="4"/><circle cx="130" cy="110" r="32" fill="none" stroke="#e7b04a" stroke-width="3"/><path d="M200 110H380" stroke="#e7b04a" stroke-width="4"/><rect x="380" y="40" width="170" height="140" rx="8" fill="rgba(127,209,255,.08)" stroke="#fff" stroke-width="3"/><text x="465" y="100" fill="#fff" font-family="Inter" font-size="15" font-weight="700" text-anchor="middle">${L('Fresh air','Aire fresco')}</text><text x="465" y="124" fill="#9cc7f0" font-family="Inter" font-size="14" text-anchor="middle">MERV-13</text><text x="290" y="96" fill="#e7b04a" font-family="Inter" font-size="14" font-weight="700" text-anchor="middle">2–3×</text></svg>`,
+ 4:`<svg class="ill" viewBox="0 0 600 200"><rect x="70" y="40" width="44" height="130" rx="16" fill="none" stroke="#e7b04a" stroke-width="4"/><text x="92" y="190" fill="#e7b04a" font-family="Inter" font-size="13" font-weight="700" text-anchor="middle">HPWH</text><path d="M240 160h240l-12 -40h-50l-26 -30h-80l-30 30h-42z" fill="none" stroke="#cfe6ff" stroke-width="3"/><circle cx="290" cy="160" r="16" fill="#0d2a4a" stroke="#cfe6ff" stroke-width="3"/><circle cx="430" cy="160" r="16" fill="#0d2a4a" stroke="#cfe6ff" stroke-width="3"/><rect x="520" y="70" width="26" height="36" rx="4" fill="#e7b04a"/><path d="M533 106q-10 40 -60 40" stroke="#e7b04a" stroke-width="3" fill="none"/><text x="533" y="60" fill="#e7b04a" font-family="Inter" font-size="13" font-weight="700" text-anchor="middle">240 V</text></svg>`,
+ 5:`<svg class="ill" viewBox="0 0 600 200"><rect x="60" y="70" width="480" height="40" fill="#1f4f80" stroke="#cfe6ff" stroke-width="2"/><path d="M60 90H540" stroke="#e7b04a" stroke-width="3" stroke-dasharray="14 8"/><path d="M40 90h20M540 90h20" stroke="#e7b04a" stroke-width="5"/><path d="M30 80l10 10-10 10M570 80l-10 10 10 10" stroke="#e7b04a" stroke-width="4" fill="none"/>${Array.from({length:30},(_,i)=>`<path d="M${30+i*19} 130l-10 14" stroke="#3d6c9a" stroke-width="2"/>`).join('')}<text x="300" y="175" fill="#9cc7f0" font-family="Inter" font-size="14" font-weight="700" text-anchor="middle">${L('Expansive clay: moisture-conditioned before the pour','Arcilla expansiva: acondicionada con humedad antes del vaciado')}</text><text x="300" y="58" fill="#e7b04a" font-family="Inter" font-size="14" font-weight="700" text-anchor="middle">${L('Steel tendons pulled tight after the concrete cures','Tendones de acero tensados después del fraguado')}</text></svg>`,
+ 6:`<svg class="ill" viewBox="0 0 600 200"><path d="M40 150H560" stroke="#cfe6ff" stroke-width="2"/>${Array.from({length:22},(_,i)=>`<path d="M${70+i*22} 150q${i%2?-8:8} -40 ${i%2?-2:4} -${50+(i*13)%40}" stroke="#7fd39a" stroke-width="3" fill="none"/>`).join('')}<path d="M40 165H560" stroke="#7fd1ff" stroke-width="3" stroke-dasharray="4 10"/>${Array.from({length:12},(_,i)=>`<circle cx="${70+i*44}" cy="172" r="3" fill="#7fd1ff"/>`).join('')}<text x="300" y="194" fill="#9cc7f0" font-family="Inter" font-size="13" font-weight="700" text-anchor="middle">${L('Drip line waters the roots, not the sidewalk','La línea de goteo riega las raíces, no la acera')}</text></svg>`,
+ 7:''});
+const SPECf=()=>[
+ [L('Roughly a foot or more of insulation sits above every ceiling, and the walls get R-19. It keeps the Texas attic heat, often above 130°F in summer, out of the bedrooms.','Más de un pie de aislamiento sobre cada techo y R-19 en las paredes. Mantiene fuera de las habitaciones el calor del ático, que en verano pasa de 130°F.'),L('Upstairs bedrooms stay cooler and the AC runs less.','Las habitaciones de arriba se mantienen frescas y el aire trabaja menos.')],
+ [L('Class 4 is the highest impact rating for shingles (UL 2218). North Texas gets frequent hail, and many insurers offer a discount for Class 4 roofs.','Clase 4 es la máxima clasificación de impacto para tejas (UL 2218). En el norte de Texas graniza a menudo y muchas aseguradoras dan descuento por techos Clase 4.'),L('Fewer roof claims and a possible insurance discount; ask your insurer.','Menos reclamos por techo y un posible descuento en el seguro; consulta a tu aseguradora.')],
+ [L('An invisible low-E coating reflects the sun\'s heat while letting daylight through, and two panes of glass with a sealed gap block outside temperatures.','Una capa low-E invisible refleja el calor del sol y deja pasar la luz, y el doble vidrio con cámara sellada bloquea la temperatura exterior.'),L('Bright rooms without the afternoon heat, and less fading of floors and furniture.','Espacios luminosos sin el calor de la tarde y menos decoloración de pisos y muebles.')],
+ [L('One electric heat pump heats and cools the home. A fresh-air system brings in filtered outside air, and MERV-13 filters catch fine dust and pollen.','Una bomba de calor eléctrica calienta y enfría la casa. Un sistema de aire fresco trae aire exterior filtrado y los filtros MERV-13 atrapan polvo fino y polen.'),L('Comfort all year and cleaner air, a big plus for allergy season in North Texas.','Confort todo el año y aire más limpio, una gran ventaja en temporada de alergias.')],
+ [L('The water heater is a heat pump too: it pulls heat from the garage air, using about a third of the electricity of a standard electric tank. The garage also has a 240 V circuit for an electric car and conduit for future solar.','El calentador de agua también es bomba de calor: toma calor del aire del garaje y usa cerca de un tercio de la electricidad de un tanque eléctrico normal. El garaje tiene circuito de 240 V para auto eléctrico y tubería para solar futura.'),L('Lower water-heating bills and no upgrade cost when you buy an EV.','Menos gasto en agua caliente y cero costo extra cuando compres un auto eléctrico.')],
+ [L('North Texas clay swells when wet and shrinks when dry. The soil is conditioned first, then steel cables inside the slab are pulled tight after the concrete cures, so the foundation acts as one strong plate.','La arcilla del norte de Texas se hincha con agua y se encoge al secarse. Primero se acondiciona el suelo y luego se tensan cables de acero dentro de la losa, para que la fundación trabaje como una sola placa.'),L('Fewer cracks in floors and drywall over the years, backed by the 10-year structural warranty.','Menos grietas en pisos y paredes con los años, con garantía estructural de 10 años.')],
+ [L('Front yards use native prairie plants and adapted shrubs. A drip system delivers water at the roots, where sprinklers lose much of it to wind and evaporation.','Los jardines usan plantas de pradera nativa y arbustos adaptados. El riego por goteo lleva el agua a las raíces, mientras los aspersores pierden mucha por viento y evaporación.'),L('Lower water bills and a yard that looks good with little work.','Factura de agua más baja y un jardín que se ve bien con poco trabajo.')],
+ [L('Every home type gets the same envelope and systems. The difference between them is size and layout, not quality: brick front facades, fiber cement sides, granite countertops and low-flow fixtures in all three.','Las tres casas tienen la misma envolvente y sistemas. La diferencia es tamaño y distribución, no calidad: fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo en las tres.'),L('The Economy home is not a lesser home, just a smaller one.','La Económica no es una casa de menor calidad, solo más pequeña.')]];
+function specDlg(i){const t=i<7?XS[i]:[0,0,'Same quality in all 3 homes','Misma calidad en las 3 casas'];const S=SPECf()[i],ILL=ILLf();
+ openDlg(dh(`${L('Behind the walls','Detrás de las paredes')} · ${i<7?i+1:'✓'}`,lang==='es'?t[3]:t[2])+`<div class="dbody">${ILL[i]||''}<p>${S[0]}</p>${why(S[1])}<button class="btn" data-close style="margin-top:6px">${L('Got it','Entendido')}</button></div>`,1)}
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='hb'){$('#hbv').textContent='$'+t.value;$('#hbo').textContent=money(Math.round(t.value*12*.45/10)*10)}
+ if(t.id==='evh'){$('#evhv').textContent=t.value+' h';$('#evo').textContent=t.value*25}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-am]');if(a){setTimeout(()=>{amInfo(+a.dataset.am,0)},500)}});
+
 dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
 dlg.addEventListener('submit',e=>{e.preventDefault();e.target.innerHTML=`<div class="ok">${L('Preview: in the live site this goes to the superintendent, with a reply within one business day.','Vista previa: en el sitio real esto llega al superintendente, con respuesta en un día hábil.')}</div>`});
 
