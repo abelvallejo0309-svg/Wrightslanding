@@ -414,7 +414,11 @@ dialog[open]{animation:dlgIn .28s cubic-bezier(.2,.8,.2,1)}
 .rooms button{display:flex;gap:10px;align-items:center;border:2px solid transparent;background:#fff;border-radius:14px;padding:6px 14px 6px 6px;cursor:pointer;font:600 14px Inter;color:var(--ink);box-shadow:0 2px 8px rgba(58,11,16,.06)}
 .rooms button img{width:64px;height:40px;object-fit:cover;border-radius:9px}
 .rooms button[aria-pressed=true]{border-color:var(--red)}
+.sph{margin:0 0 14px;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#eee}.sph img{width:100%;height:100%;object-fit:cover;display:block}.sph figcaption{position:absolute;right:10px;bottom:8px;font-size:11px;font-weight:700;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:999px}
+.sst{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}.sst div{background:var(--blush);border-radius:12px;padding:10px 12px}.sst b{display:block;font:650 20px Fraunces,serif;color:var(--red);line-height:1.1}.sst span{font-size:12.5px;color:var(--mute);line-height:1.3;display:block;margin-top:3px}
+@media(max-width:520px){.sst{grid-template-columns:1fr}.sst div{display:flex;gap:10px;align-items:baseline}}
 .rooms .cn{font-size:12.5px;color:var(--mute);margin-left:auto}
+@media(max-width:700px){.rooms{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.rooms::-webkit-scrollbar{display:none}.rooms button{flex:none;font-size:13px}.rooms .cn{flex:none;white-space:normal;width:220px}}
 .xspec button{position:relative}.xspec button .go{position:absolute;right:12px;bottom:10px;font-size:12px;font-weight:700;color:var(--red);opacity:.55;transition:opacity .2s}
 .xspec button:hover .go,.xspec button:focus-visible .go{opacity:1}
 .ill{display:block;width:100%;height:auto;border-radius:14px;background:#0d2a4a;margin:4px 0 12px}
@@ -959,9 +963,9 @@ function sec(k){const P=SEC[k],h=H[k],x0=P.x0,x1=P.x1,W=x1-x0,G=385,T=P.top,M=P.
  return {svg:s,pts:pts.map(p=>[p[0]/1000,p[1]/438])}}
 
 let xk='eco',xon=-1,XP=[],xmode='room',xroom=0;
-const ROOMS={eco:[['img/int_eco_k.jpg','Kitchen & living','Cocina y sala'],['img/int_eco_b.jpg','Primary suite','Suite principal']],
- mid:[['img/int_mid_k.jpg','Kitchen & dining for six','Cocina y comedor para seis'],['img/int_mid_i.jpg','Island kitchen','Cocina con isla']],
- pre:[['img/int_pre_l.jpg','Great room & fireplace','Gran salón con chimenea'],['img/int_pre_d.jpg','Dining & open stair','Comedor y escalera abierta']]};
+const ROOMS={eco:[['img/int_eco_k.jpg','Kitchen & living','Cocina y sala'],['img/int_eco_b.jpg','Primary suite','Suite principal'],['img/eco_patio.jpg','Covered terrace','Terraza techada'],['img/eco_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
+ mid:[['img/int_mid_k.jpg','Kitchen & dining for six','Cocina y comedor para seis'],['img/mid_study.jpg','Study for remote work','Estudio para teletrabajo'],['img/mid_primary.jpg','Primary suite with tub','Suite principal con bañera'],['img/mid_patio.jpg','Family patio','Patio familiar'],['img/mid_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']],
+ pre:[['img/int_pre_l.jpg','Great room & fireplace','Gran salón con chimenea'],['img/int_pre_d.jpg','Dining for eight','Comedor para ocho'],['img/pre_guest.jpg','First-floor guest suite','Suite de huéspedes en planta baja'],['img/pre_primary.jpg','Primary suite','Suite principal'],['img/pre_patio.jpg','Pergola patio','Patio con pérgola'],['img/pre_garage.jpg','2-car garage + EV','Garaje de 2 autos + EV']]};
 function renderX(){
  $('#xtabs').innerHTML=K.map(k=>`<button data-k="${k}" aria-pressed="${xk===k}">${H[k][lang]}</button>`).join('');
  const h=H[xk];$('#xbase').src=h.img;
@@ -970,7 +974,7 @@ function renderX(){
  $('#xsec').style.display=xr?'':'none';$('#xroom').style.display=xr?'none':'';const R=ROOMS[xk][Math.min(xroom,ROOMS[xk].length-1)];$('#xroom').src=R[0];$('#xroom').alt=lang==='es'?R[2]:R[1];
  document.querySelectorAll('#xmode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===xmode)));
  $('#xhs').innerHTML=xr?XP.map((p,i)=>`<span class="hs${xon===i?' on':''}" style="left:${p[0]*100}%;top:${p[1]*100}%">${i+1}</span>`).join(''):'';
- $('#rooms').innerHTML=xr?'':ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${r[0]}" alt="">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('Concept interiors · final renders by our architects coming soon','Interiores conceptuales · pronto los renders finales de nuestros arquitectos')}</span>`;
+ $('#rooms').innerHTML=xr?'':ROOMS[xk].map((r,i)=>`<button type="button" data-r="${i}" aria-pressed="${i===xroom}"><img src="${r[0]}" alt="">${lang==='es'?r[2]:r[1]}</button>`).join('')+`<span class="cn">${L('AI concept images · final renders by our architects coming soon','Imágenes conceptuales con IA · pronto los renders finales de nuestros arquitectos')}</span>`;
  $('#xspec').innerHTML=XS.map((p,i)=>`<button data-i="${i}" class="${xon===i?'on':''}"><i>${i+1}</i><div><b>${lang==='es'?p[3]:p[2]}</b><span>${lang==='es'?p[5]:p[4]}</span></div><span class="go">${L('Learn more','Ver más')} →</span></button>`).join('')+`<button data-i="7"><i>✓</i><div><b>${L('Same quality in all 3 homes','Misma calidad en las 3 casas')}</b><span>${L('Brick front facade, fiber cement sides, granite countertops and low-flow fixtures.','Fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo.')}</span></div></button>`;
 }
 $('#xtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xk=b.dataset.k;xroom=0;renderX()}});
@@ -1276,8 +1280,18 @@ const SPECf=()=>[
  [L('North Texas clay swells when wet and shrinks when dry. The soil is conditioned first, then steel cables inside the slab are pulled tight after the concrete cures, so the foundation acts as one strong plate.','La arcilla del norte de Texas se hincha con agua y se encoge al secarse. Primero se acondiciona el suelo y luego se tensan cables de acero dentro de la losa, para que la fundación trabaje como una sola placa.'),L('Fewer cracks in floors and drywall over the years, backed by the 10-year structural warranty.','Menos grietas en pisos y paredes con los años, con garantía estructural de 10 años.')],
  [L('Front yards use native prairie plants and adapted shrubs. A drip system delivers water at the roots, where sprinklers lose much of it to wind and evaporation.','Los jardines usan plantas de pradera nativa y arbustos adaptados. El riego por goteo lleva el agua a las raíces, mientras los aspersores pierden mucha por viento y evaporación.'),L('Lower water bills and a yard that looks good with little work.','Factura de agua más baja y un jardín que se ve bien con poco trabajo.')],
  [L('Every home type gets the same envelope and systems. The difference between them is size and layout, not quality: brick front facades, fiber cement sides, granite countertops and low-flow fixtures in all three.','Las tres casas tienen la misma envolvente y sistemas. La diferencia es tamaño y distribución, no calidad: fachada frontal de ladrillo, laterales de fibrocemento, topes de granito y grifería de bajo consumo en las tres.'),L('The Economy home is not a lesser home, just a smaller one.','La Económica no es una casa de menor calidad, solo más pequeña.')]];
+const SPIMG=['img/spec_0.jpg','img/spec_1.jpg','img/spec_2.jpg','img/spec_3.jpg','img/spec_4.jpg','img/spec_5.jpg','img/spec_6.jpg','img/spec_7.jpg'];
+const SST=()=>[
+ [['R-49',L('attic insulation','aislamiento del ático')],['R-19',L('walls','paredes')],['~16 in',L('of blown-in insulation','de aislamiento soplado')]],
+ [['Class 4',L('highest impact rating (UL 2218)','máxima resistencia al impacto (UL 2218)')],[L('Hail','Granizo'),L('built for North Texas storms','hecho para las tormentas del norte de Texas')],['$',L('possible insurance discount','posible descuento en el seguro')]],
+ [['2',L('panes of glass','vidrios')],['Low-E',L('invisible heat-reflecting coat','capa invisible que refleja el calor')],['UV',L('less fading inside','menos decoloración adentro')]],
+ [['1',L('system heats and cools','sistema calienta y enfría')],['MERV-13',L('fine-dust filters','filtros de polvo fino')],['0',L('gas lines in the home','líneas de gas en la casa')]],
+ [['240 V',L('EV circuit in every garage','circuito EV en cada garaje')],['~25 mi',L('of range per hour of charge','de autonomía por hora de carga')],['HPWH',L('heat pump water heater','calentador con bomba de calor')]],
+ [['PT',L('steel tendons in the slab','cables de acero en la losa')],[L('Clay','Arcilla'),L('designed for expansive soil','diseñada para suelo expansivo')],[L('Less','Menos'),L('risk of cracking','riesgo de grietas')]],
+ [[L('Native','Nativas'),L('prairie plants','plantas de pradera')],[L('Drip','Goteo'),L('water goes to the roots','el agua va a la raíz')],[L('Less','Menos'),L('mowing and watering','corte y riego')]],
+ [[L('Brick','Ladrillo'),L('front facade','fachada frontal')],[L('Fiber cement','Fibrocemento'),L('sides and back','laterales y trasera')],[L('Granite','Granito'),L('countertops','encimeras')]]];
 function specDlg(i){const t=i<7?XS[i]:[0,0,'Same quality in all 3 homes','Misma calidad en las 3 casas'];const S=SPECf()[i],ILL=ILLf();
- openDlg(dh(`${L('Behind the walls','Detrás de las paredes')} · ${i<7?i+1:'✓'}`,lang==='es'?t[3]:t[2])+`<div class="dbody">${ILL[i]||''}<p>${S[0]}</p>${why(S[1])}<button class="btn" data-close style="margin-top:6px">${L('Got it','Entendido')}</button></div>`,1)}
+ openDlg(dh(`${L('Behind the walls','Detrás de las paredes')} · ${i<7?i+1:'✓'}`,lang==='es'?t[3]:t[2])+`<div class="dbody">${SPIMG[i]?`<figure class="sph"><img src="${SPIMG[i]}" alt=""><figcaption>${L('AI concept image','Imagen conceptual con IA')}</figcaption></figure>`:(ILL[i]||'')}<div class="sst">${SST()[i].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><p>${S[0]}</p>${why(S[1])}<button class="btn" data-close style="margin-top:6px">${L('Got it','Entendido')}</button></div>`,1)}
 document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='hb'){$('#hbv').textContent='$'+t.value;$('#hbo').textContent=money(Math.round(t.value*12*.45/10)*10)}
  if(t.id==='evh'){$('#evhv').textContent=t.value+' h';$('#evo').textContent=t.value*25}});
